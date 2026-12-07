@@ -1798,7 +1798,7 @@
       "notes": "ChamberMaster (GrowthZone) calendar for the Gem County Chamber (emmettidaho.com). robots.txt allows /events/calendar/, /events/details/ and /events/ical/ and disallows ?rendermode=, /events/search and /events/searchscroll, with no crawl delay (checked 2026-11-05). The month page /events/calendar/YYYY-MM-01 links each event to /events/details/<slug>-<id>; each event's iCal file is /events/ical/<slug>-<id>.ics. November 2026 had 58 events, many of them weekly church services and recurring classes. Church services, meetings, closures, deadlines and the election are skipped by title. Caldwell, Meridian and Nampa chambers run the same platform. Configured 2026-11-05. Terms not read"
     },
     {
-      "notes": "Added 2026-11-05. gardencitylibrary.org does not resolve; the library site is notaquietlibrary.org (WordPress, robots.txt allows all but /wp-admin/). It has The Events Calendar installed but the tribe API returns 0 events, even from 2024-01-01. The real calendar (/cal-test/, linked as Event Calendar) is a LocalHop widget (calendar object LkAATMRkto, organization FcBtesurVS) that loads with JavaScript from api.getlocalhop.com, a Parse server (robots.txt 404, so not disallowed). events.getlocalhop.com (robots Crawl-delay 10) organization pages fill their event lists with JavaScript and carry no schema.org Event data (checked 2026-11-06). No LibCal. Boise Mom (boise-mom) lists its programs, 53 events as of 2026-11-05",
+      "notes": "Added 2026-11-05. gardencitylibrary.org does not resolve; the library site is notaquietlibrary.org (WordPress, robots.txt allows all but /wp-admin/). It has The Events Calendar installed but the tribe API returns 0 events, even from 2024-01-01. The real calendar (/cal-test/, linked as Event Calendar) is a LocalHop widget (calendar object LkAATMRkto, organization FcBtesurVS) that loads with JavaScript from api.getlocalhop.com, a Parse server (robots.txt 404, so not disallowed). events.getlocalhop.com (robots Crawl-delay 10) organization pages fill their event lists with JavaScript and carry no schema.org Event data (checked 2026-11-06). No LibCal. Boise Mom (boise-mom) lists its programs, 53 events as of 2026-11-05 2026-12-02: the tribe API now has 20 upcoming, but they are school class visits (Learning Lab, Future School, Strive Academy) at 6 to 8 AM, not public programs. Not configured.",
       "venue": "Garden City Public Library",
       "robotsChecked": "2026-11-06",
       "city": "Garden City",
@@ -1964,7 +1964,7 @@
       "status": "investigating",
       "url": "https://www.idahoptv.org/events/",
       "robotsChecked": "2026-11-14",
-      "notes": "TV station, found 2026-11-14 under station calendars. robots.txt answers 404 (no rules). /events/ lists the station's own occasional events, statewide: on 2026-11-14 one, a free screening of an Idaho Experience episode at The Bengal Theatre on November 21. Server-rendered HTML, no schema.org Event data and no feed. Too few Treasure Valley events to configure yet."
+      "notes": "TV station, found 2026-11-14 under station calendars. robots.txt answers 404 (no rules). /events/ lists the station's own occasional events, statewide: on 2026-11-14 one, a free screening of an Idaho Experience episode at The Bengal Theatre on November 21. Server-rendered HTML, no schema.org Event data and no feed. Too few Treasure Valley events to configure yet. 2026-12-02: the events page embeds a public Google Calendar (ni2qotlm1mgol03tpf1a51fjts@group.calendar.google.com); the Calendar API returns 4 upcoming, all broadcast premieres ('On air'), not in-person events. Not configured."
     },
     {
       "name": "meetup-idaho-running-company-meetup",
@@ -2183,11 +2183,20 @@
       "notes": "Radio station. Commercial group. Group site links no events page; station sites (riverboise.com, xrock.com, jackboise.com, crankthehankboise.com) returned 403 to a fetch. Suggested 2026-11-22 to investigate later; page looked at, not probed"
     },
     {
+      "name": "ktsy-community-events",
       "displayName": "KTSY 89.5 (with KAVY 89.1 and KGSY 88.3 McCall)",
-      "status": "idea",
-      "url": "https://ktsy.org/community-events/",
-      "city": "Caldwell",
-      "notes": "Radio station. Seventh-day Adventist contemporary Christian. Community calendar with about 10 upcoming events (Nampa, Boise, Eagle, Parma) and a submit-an-event form. Best radio lead. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "status": "running",
+      "url": "https://ktsy.org/wp-json/tribe/events/v1/events",
+      "city": "Other",
+      "adapter": "tribe",
+      "category": "community-civic",
+      "inferCategory": true,
+      "venue": "Treasure Valley",
+      "venueKey": "various-treasure-valley",
+      "priority": 80,
+      "excludeTitlePattern": "(?i)\\bzoom\\b|re-share only",
+      "robotsChecked": "2026-12-02",
+      "notes": "Radio station. Seventh-day Adventist contemporary Christian. Community calendar with about 10 upcoming events (Nampa, Boise, Eagle, Parma) and a submit-an-event form. Best radio lead. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-02: The Events Calendar REST API answers, 19 upcoming (live nativities, food pantry, Zoo Boise breakfast with Santa), venues and cities per event. Zoom meetings and RE-SHARE ONLY posts skipped. Set running as an aggregator (priority 80)."
     },
     {
       "displayName": "Project 88.7 KOAY",
@@ -2380,11 +2389,21 @@
       "notes": "Church. Assemblies of God multisite (Nampa, Caldwell, Middleton, Emmett), about 2,000 weekly. Events and registrations on Church Center. Suggested 2026-11-22 to investigate later; page looked at, not probed"
     },
     {
+      "name": "nampa-first-church",
       "displayName": "Nampa First Church of the Nazarene",
-      "status": "idea",
-      "url": "https://nampafirst.org/events/",
+      "status": "running",
+      "url": "https://nampafirst.org/wp-json/tribe/events/v1/events",
       "city": "Nampa",
-      "notes": "Church. Nazarene since 1913. WordPress The Events Calendar (tribe adapter likely works): Christmas Concert, community dinners, Parents Night Out. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "adapter": "tribe",
+      "category": "community-civic",
+      "inferCategory": true,
+      "venue": "Nampa First Church of the Nazarene",
+      "venueKey": "nampa-first-church-of-the-nazarene",
+      "priority": 20,
+      "fixedVenue": true,
+      "excludeTitlePattern": "(?i)^(basketball|pickleball|volleyball|heritage service|newcomers|retired clergy|wednesday night community groups|men.s breakfast|membership class|baptism sunday|church office)\\b",
+      "robotsChecked": "2026-12-02",
+      "notes": "Church. Nazarene since 1913. WordPress The Events Calendar (tribe adapter likely works): Christmas Concert, community dinners, Parents Night Out. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-02: tribe API answers with 344 upcoming, most of them weekly gym nights, worship services, and prayer meetings, skipped by title; 30-odd left (community dinners, Parents Night Out, Christmas services). Rooms are given as venues, so fixedVenue. Set running."
     },
     {
       "displayName": "St. Paul's Catholic Church Nampa",
@@ -2422,11 +2441,21 @@
       "notes": "Church. Nondenominational megachurch, about 4,500, campuses in Eagle, Boise, West Valley, Kuna, Garden City. SnapPages calendar loaded dynamically, campus filter. Suggested 2026-11-22 to investigate later; page looked at, not probed"
     },
     {
+      "name": "calvary-chapel-eagle",
       "displayName": "Calvary Chapel Eagle",
-      "status": "idea",
-      "url": "https://cceagle.com/events/",
+      "status": "running",
+      "url": "https://cceagle.com/wp-json/tribe/events/v1/events",
       "city": "Eagle",
-      "notes": "Church. Calvary Chapel. WordPress site; calendar and registration via Church Center (cceagle.churchcenter.com). Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "adapter": "tribe",
+      "category": "community-civic",
+      "inferCategory": true,
+      "venue": "Calvary Chapel Eagle",
+      "venueKey": "calvary-chapel-eagle",
+      "priority": 20,
+      "fixedVenue": true,
+      "excludeTitlePattern": "(?i)^rocked sessions",
+      "robotsChecked": "2026-12-02",
+      "notes": "Church. Calvary Chapel. WordPress site; calendar and registration via Church Center (cceagle.churchcenter.com). Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-02: tribe API answers (57 upcoming, 53 of them the weekly Rocked Sessions, skipped). Venues are rooms ('Church'), so fixedVenue. Set running."
     },
     {
       "displayName": "Sacred Heart Catholic Church",
@@ -2548,11 +2577,20 @@
       "notes": "Theater. College theater at Langroise, public season, TouchNet uStores tickets; only spring 2026 shows listed. Suggested 2026-11-22 to investigate later; page looked at, not probed"
     },
     {
+      "name": "nnu-events",
       "displayName": "Northwest Nazarene University (theater, music, College Church)",
-      "status": "idea",
-      "url": "https://nnu.edu/events/",
+      "status": "running",
+      "url": "https://nnu.edu/wp-json/tribe/events/v1/events",
       "city": "Nampa",
-      "notes": "Theater. University calendar on WordPress The Events Calendar (tribe adapter likely works): theater, music, and concerts and conferences at College Church of the Nazarene next door. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "adapter": "tribe",
+      "category": "performing-arts",
+      "inferCategory": true,
+      "venue": "Northwest Nazarene University",
+      "venueKey": "northwest-nazarene-university",
+      "priority": 20,
+      "excludeTitlePattern": "(?i)student event|appreciation reception",
+      "robotsChecked": "2026-12-02",
+      "notes": "Theater. University calendar on WordPress The Events Calendar (tribe adapter likely works): theater, music, and concerts and conferences at College Church of the Nazarene next door. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-02: tribe API answers (11 upcoming: NOEL concerts, recitals, spring musical). Student-only events and donor receptions skipped by title. Set running."
     },
     {
       "displayName": "Sound & Stage Academy",
@@ -2611,11 +2649,19 @@
       "notes": "Bike shop or riding group. Women's MTB group, Squarespace events; very active: rides, clinics, festivals into Mar 2027. Suggested 2026-11-22 to investigate later; page looked at, not probed"
     },
     {
+      "name": "swimba",
       "displayName": "SWIMBA (Southwest Idaho Mountain Biking Association)",
-      "status": "idea",
-      "url": "https://swimba.org/events",
+      "status": "running",
+      "url": "https://swimba.org/wp-json/tribe/events/v1/events",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Riding group, WordPress The Events Calendar; trail work days and rides, next ones in Dec 2026. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "adapter": "tribe",
+      "category": "outdoors-recreation",
+      "inferCategory": false,
+      "venue": "SWIMBA",
+      "venueKey": "swimba",
+      "priority": 20,
+      "robotsChecked": "2026-12-02",
+      "notes": "Bike shop or riding group. Riding group, WordPress The Events Calendar; trail work days and rides, next ones in Dec 2026. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-02: tribe API answers (1 upcoming, the annual member meeting at Barbarian Brewing). Set running."
     },
     {
       "displayName": "Boise Bicycle Project",
@@ -2632,11 +2678,18 @@
       "notes": "Bike shop or riding group. Trail group, GoDaddy site; plain list with 2027 dates: 50K, Wagon Train, June bike event. Suggested 2026-11-22 to investigate later; page looked at, not probed"
     },
     {
+      "name": "idaho-trails-association",
       "displayName": "Idaho Trails Association",
-      "status": "idea",
-      "url": "https://idahotrailsassociation.org/events/",
-      "city": "Boise",
-      "notes": "Bike shop or riding group. Trail group, WordPress The Events Calendar with iCal; trail work days, empty until 2027 dates post. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "status": "running",
+      "url": "https://idahotrailsassociation.org/wp-json/tribe/events/v1/events",
+      "city": "Other",
+      "adapter": "tribe",
+      "category": "outdoors-recreation",
+      "venue": "Idaho Trails Association",
+      "venueKey": "idaho-trails-association",
+      "priority": 20,
+      "robotsChecked": "2026-12-02",
+      "notes": "Bike shop or riding group. Trail group, WordPress The Events Calendar with iCal; trail work days, empty until 2027 dates post. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-02: tribe API answers (1 upcoming). Statewide, so fallback city Other. Set running."
     },
     {
       "displayName": "Idaho Adaptive Mountain Bike Club",
@@ -2661,10 +2714,10 @@
     },
     {
       "displayName": "Idaho Mountain Touring",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.idahomountaintouring.com/pages/imt-events",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Bike and ski shop, Shopify; events page empty, points to Instagram and Facebook. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Bike and ski shop, Shopify; events page empty, points to Instagram and Facebook. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-02: the events page embeds a public Google Calendar (idahomountaintouring.com_7mbvhpqk04r749o7vfqqpr5674@group.calendar.google.com); the Calendar API returns 0 upcoming. A googlecalendar entry would work once events are posted."
     },
     {
       "displayName": "Ridgeline Bike & Ski",
@@ -2758,10 +2811,10 @@
     },
     {
       "displayName": "Idaho Walk Bike Alliance",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://idahowalkbike.org/events/",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Advocacy, WordPress; events page had no listings. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Advocacy, WordPress; events page had no listings. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-02: the events page embeds a public Google Calendar (c_8d179036d73c7a68ab9e1432eee25db49120e008dc9087a214ede882116418c0@group.calendar.google.com); the Calendar API returns 19 upcoming, mostly school PE programs around the state (Idaho Falls, Malad, Montpelier) and board meetings. Not configured."
     },
     {
       "displayName": "Idaho Mt Biking and Outdoor Adventurers (Meetup)",
@@ -3733,10 +3786,10 @@
     {
       "name": "boise-hawks",
       "displayName": "Boise Hawks",
-      "status": "ready",
+      "status": "running",
       "adapter": "ics",
-      "url": "https://www.boisehawks.com/sports/bsb/2026/schedule?print=ical",
-      "robotsChecked": "2026-11-09",
+      "url": "https://www.boisehawks.com/sports/bsb/2027/schedule?print=ical",
+      "robotsChecked": "2026-12-02",
       "category": "sports",
       "city": "Garden City",
       "venue": "Memorial Stadium",
@@ -3744,7 +3797,7 @@
       "priority": 20,
       "locationFilter": "Garden City",
       "fixedVenue": true,
-      "notes": "Pioneer League baseball at Memorial Stadium, Garden City. Checked 2026-11-06: the site is PrestoSports (milb.com/boise redirects to www.boisehawks.com). robots.txt allows /sports/ with a 10 second crawl delay. The schedule page links an iCal feed, /sports/bsb/2026/schedule?print=ical (text/calendar, 97 games, home and away). Home games have LOCATION '5600 N Glenwood Street, Garden City, ID', so locationFilter Garden City keeps them (52, plus 2 promotion and Memorial Stadium variants). The year-less /sports/bsb/schedule?print=ical redirects to 2022, so the url must name the season and be updated each spring (the 2027 schedule is not posted yet). Times are UTC and convert correctly (7:05 pm games). Dry run 2026-11-06: every event failed schema validation because the feed's URL is relative (/links/wnbo19); see needsCode. The 2026 season is over, so nothing is upcoming until spring. Titles look like '(Baseball) Ogden Raptors vs. Boise Hawks (9-4)'. Terms not read 2026-11-09 (suggested again as https://www.boisehawks.com/sports/bsb/2026/schedule, home games only): the relative-URL problem is gone (the ics adapter now resolves relative links), and a dry run reads 53 home games with no warnings, all past. Left ready because the 2026 season is over and /sports/bsb/2027/schedule?print=ical answers 404. When the 2027 schedule is posted, change the url to 2027 and set status running. Titles still carry \"(Baseball) \" and the final score, such as \"(Baseball) Ogden Raptors vs. Boise Hawks (9-4)\"; future games have no score."
+      "notes": "Pioneer League baseball at Memorial Stadium, Garden City. Checked 2026-11-06: the site is PrestoSports (milb.com/boise redirects to www.boisehawks.com). robots.txt allows /sports/ with a 10 second crawl delay. The schedule page links an iCal feed, /sports/bsb/2026/schedule?print=ical (text/calendar, 97 games, home and away). Home games have LOCATION '5600 N Glenwood Street, Garden City, ID', so locationFilter Garden City keeps them (52, plus 2 promotion and Memorial Stadium variants). The year-less /sports/bsb/schedule?print=ical redirects to 2022, so the url must name the season and be updated each spring (the 2027 schedule is not posted yet). Times are UTC and convert correctly (7:05 pm games). Dry run 2026-11-06: every event failed schema validation because the feed's URL is relative (/links/wnbo19); see needsCode. The 2026 season is over, so nothing is upcoming until spring. Titles look like '(Baseball) Ogden Raptors vs. Boise Hawks (9-4)'. Terms not read 2026-11-09 (suggested again as https://www.boisehawks.com/sports/bsb/2026/schedule, home games only): the relative-URL problem is gone (the ics adapter now resolves relative links), and a dry run reads 53 home games with no warnings, all past. Left ready because the 2026 season is over and /sports/bsb/2027/schedule?print=ical answers 404. When the 2027 schedule is posted, change the url to 2027 and set status running. Titles still carry \"(Baseball) \" and the final score, such as \"(Baseball) Ogden Raptors vs. Boise Hawks (9-4)\"; future games have no score. 2026-12-02: the 2027 feed (/sports/bsb/2027/schedule?print=ical) now answers text/calendar with no games yet; url moved to 2027 and set running so games appear when posted. Change the year each spring."
     },
     {
       "displayName": "Boise Little Theater",
@@ -4456,10 +4509,10 @@
     {
       "name": "meridian-speedway",
       "displayName": "Meridian Speedway",
-      "status": "ready",
+      "status": "running",
       "adapter": "scrape",
       "url": "https://www.meridianspeedway.com/schedules/2027",
-      "robotsChecked": "2026-11-06",
+      "robotsChecked": "2026-12-02",
       "category": "sports",
       "city": "Meridian",
       "venue": "Meridian Speedway",
@@ -4468,9 +4521,9 @@
       "fixedVenue": true,
       "scrapeMode": "cards",
       "itemPattern": "(?s)<div class=\"mrp-rowCardWrap\">.*?</h3>",
-      "datePattern": "<span>(?<month>[A-Za-z]{3})</span><span>(?<day>\\d{1,2})</span>",
+      "datePattern": "(?s)<span>(?<month>[A-Za-z]{3})</span><span>(?<day>\\d{1,2})</span>.*?\\b(?<year>20\\d\\d)\\b",
       "titlePattern": "(?s)<h3><a [^>]*>(?<title>.*?)</a></h3>",
-      "notes": "Oval track season schedule, March to September. MyRacePass site. 2026-11-06: robots.txt allows /schedules (it disallows /profile/schedule/*, /images/ and others). /schedules is the current season (43 events in 2026, all past now); /schedules/2027 had 1 event (Cars Tour NW Pro Latemodel, 2027-05-22), shown twice on the page (same id, so it dedupes). Server-rendered cards: <span>Mon</span><span>Day</span>, a 'Saturday, May 22, 2027' line, and an h3 link to /schedules/event/<id>. No schema.org data and no ICS. Event pages give no start time. Dry run with cards mode on /schedules/2027 worked. Left ready because cards mode guesses the year: a date more than 2 months back is moved to next year, so from about June every past race on the season page would reappear a year later. Needs a datePattern year group that accepts a month name; then url can be /schedules. Terms not read"
+      "notes": "Oval track season schedule, March to September. MyRacePass site. 2026-11-06: robots.txt allows /schedules (it disallows /profile/schedule/*, /images/ and others). /schedules is the current season (43 events in 2026, all past now); /schedules/2027 had 1 event (Cars Tour NW Pro Latemodel, 2027-05-22), shown twice on the page (same id, so it dedupes). Server-rendered cards: <span>Mon</span><span>Day</span>, a 'Saturday, May 22, 2027' line, and an h3 link to /schedules/event/<id>. No schema.org data and no ICS. Event pages give no start time. Dry run with cards mode on /schedules/2027 worked. Left ready because cards mode guesses the year: a date more than 2 months back is moved to next year, so from about June every past race on the season page would reappear a year later. Needs a datePattern year group that accepts a month name; then url can be /schedules. Terms not read 2026-12-02: datePattern now has a year group read from the card's 'Saturday, May 22, 2027' line, so past races no longer move to next year; set running on /schedules/2027 (change the year each season). Dry run: 1 race (listed twice, merged by id)."
     },
     {
       "name": "mike-brown-group",
@@ -5850,7 +5903,7 @@
       "url": "https://visitnampa.org/events/",
       "category": "community-civic",
       "city": "Nampa",
-      "notes": "Visitor bureau events, added 2026-11-05. 2026-11-06: www redirects to visitnampa.org; robots.txt allows all but /wp-admin/ and /search/. No tribe route. The site uses the Eventastic plugin (Madden Media): /events/ embeds every event as JSON (post_title, start_date, start_time, end_date, end_time, venue terms, permalink), and event pages have no schema.org Event data. All 17 events on 2026-11-06 were at the Ford Idaho Center (Arena and Horse Park), which ford-idaho-center already reads. Low value unless other Nampa events get added",
+      "notes": "Visitor bureau events, added 2026-11-05. 2026-11-06: www redirects to visitnampa.org; robots.txt allows all but /wp-admin/ and /search/. No tribe route. The site uses the Eventastic plugin (Madden Media): /events/ embeds every event as JSON (post_title, start_date, start_time, end_date, end_time, venue terms, permalink), and event pages have no schema.org Event data. All 17 events on 2026-11-06 were at the Ford Idaho Center (Arena and Horse Park), which ford-idaho-center already reads. Low value unless other Nampa events get added 2026-12-02: the eventastic adapter reads it (24 upcoming), but every event is at the Ford Idaho Center and its venue terms are bare 'Arena' and 'Amphitheater', which would become new venues; ford-idaho-center already covers them. Not configured.",
       "robotsChecked": "2026-11-06",
       "status": "investigating"
     },
