@@ -79580,164 +79580,35 @@
       ]
     },
     "eventbrite-emmett": {
-      "fetchedAt": "2026-11-10T17:37:18Z",
+      "fetchedAt": "2026-12-11T18:45:06Z",
       "events": [
         {
-          "id": "119c7849e668",
-          "title": "WCR Installation of Officers",
-          "start": "2026-11-12T16:00:00-07:00",
-          "end": "2026-11-12T19:00:00-07:00",
+          "id": "d0c1d6f9fbb4",
+          "title": "A Very Merry Bing Comedy Hour",
+          "start": "2026-12-11T18:30:00-07:00",
+          "end": "2026-12-11T21:00:00-07:00",
           "allDay": false,
-          "venue": "7497 W Whisper Rdg Dr",
-          "venueKey": "7497-w-whisper-rdg-dr",
-          "city": "Meridian",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$",
-          "url": "https://www.eventbrite.com/e/wcr-installation-of-officers-tickets-2003786717011",
-          "sources": [
-            {
-              "name": "eventbrite-emmett",
-              "url": "https://www.eventbrite.com/e/wcr-installation-of-officers-tickets-2003786717011",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "2cfe8771c9f5",
-          "title": "Meridian Thanksgiving pie and roll tasting class",
-          "start": "2026-11-12T18:00:00-07:00",
-          "end": "2026-11-12T19:00:00-07:00",
-          "allDay": false,
-          "venue": "Kneaders Bakery and Cafe",
-          "venueKey": "kneaders-bakery-and-cafe",
-          "city": "Meridian",
-          "category": "holiday-seasonal",
+          "venue": "Brown Beard Brewing Company",
+          "venueKey": "brown-beard-brewing-company",
+          "city": "Garden City",
+          "category": "performing-arts",
           "tags": [
-            "holiday-event"
+            "comedy"
           ],
           "size": "M",
           "costTier": "$$",
-          "url": "https://www.eventbrite.com/e/meridian-thanksgiving-pie-and-roll-tasting-class-tickets-1999589354587",
+          "url": "https://www.eventbrite.com/e/a-very-merry-bing-comedy-hour-tickets-2003434462408",
+          "description": "The Bing Comedy Hour brings its most festive show of the year to Brown Beard Brewing!",
+          "location": {
+            "lat": 43.6454311,
+            "lon": -116.2720423,
+            "address": "5270 W Chinden Blvd, Garden City, ID 83714"
+          },
           "sources": [
             {
               "name": "eventbrite-emmett",
-              "url": "https://www.eventbrite.com/e/meridian-thanksgiving-pie-and-roll-tasting-class-tickets-1999589354587",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "08df6292b00c",
-          "title": "a Courtly Book Club",
-          "start": "2026-11-12T19:00:00-07:00",
-          "end": "2026-11-12T21:00:00-07:00",
-          "allDay": false,
-          "venue": "Shared Stories",
-          "venueKey": "shared-stories",
-          "city": "Caldwell",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "costTier": "free",
-          "url": "https://www.eventbrite.com/e/a-courtly-book-club-tickets-1992585804781",
-          "sources": [
-            {
-              "name": "eventbrite-emmett",
-              "url": "https://www.eventbrite.com/e/a-courtly-book-club-tickets-1992585804781",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "b4faff0d6bce",
-          "title": "Boise Cozy Fall Reading Retreat",
-          "start": "2026-11-15T10:00:00-07:00",
-          "end": "2026-11-15T14:00:00-07:00",
-          "allDay": false,
-          "venue": "8000 W Deerfawn Ln",
-          "venueKey": "8000-w-deerfawn-ln",
-          "city": "Eagle",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.eventbrite.com/e/boise-cozy-fall-reading-retreat-tickets-2003369105925",
-          "sources": [
-            {
-              "name": "eventbrite-emmett",
-              "url": "https://www.eventbrite.com/e/boise-cozy-fall-reading-retreat-tickets-2003369105925",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "d4b0cc60a861",
-          "title": "Mike Zito",
-          "start": "2026-11-15T19:00:00-07:00",
-          "end": "2026-11-15T21:15:00-07:00",
-          "allDay": false,
-          "venue": "The Sapphire Room at The Riverside Hotel",
-          "venueKey": "the-sapphire-room-at-the-riverside-hotel",
-          "city": "Boise",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "costTier": "$$",
-          "url": "https://www.eventbrite.com/e/mike-zito-tickets-1993170802525",
-          "sources": [
-            {
-              "name": "eventbrite-emmett",
-              "url": "https://www.eventbrite.com/e/mike-zito-tickets-1993170802525",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "0570da3bb629",
-          "title": "Black Friday Birding at Hyatt Hidden Lakes",
-          "start": "2026-11-27T10:00:00-07:00",
-          "end": "2026-11-27T12:00:00-07:00",
-          "allDay": false,
-          "venue": "Hyatt Hidden Lakes Reserve",
-          "venueKey": "hyatt-hidden-lakes-reserve",
-          "city": "Boise",
-          "category": "outdoors-recreation",
-          "tags": [
-            "nature-program"
-          ],
-          "size": "S",
-          "costTier": "free",
-          "url": "https://www.eventbrite.com/e/black-friday-birding-at-hyatt-hidden-lakes-registration-2003378899217",
-          "sources": [
-            {
-              "name": "eventbrite-emmett",
-              "url": "https://www.eventbrite.com/e/black-friday-birding-at-hyatt-hidden-lakes-registration-2003378899217",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "ca64f456b7bf",
-          "title": "CEO Summit/Power Lunch - Boise, Idaho",
-          "start": "2026-12-03T12:00:00-07:00",
-          "end": "2026-12-03T15:00:00-07:00",
-          "allDay": false,
-          "venue": "The Club at Spurwing",
-          "venueKey": "the-club-at-spurwing",
-          "city": "Meridian",
-          "category": "learning-business",
-          "tags": [
-            "conference"
-          ],
-          "size": "S",
-          "costTier": "free",
-          "url": "https://www.eventbrite.com/e/ceo-summitpower-lunch-boise-idaho-tickets-1993482731513",
-          "sources": [
-            {
-              "name": "eventbrite-emmett",
-              "url": "https://www.eventbrite.com/e/ceo-summitpower-lunch-boise-idaho-tickets-1993482731513",
-              "fetchedAt": "2026-11-10T17:37:18Z"
+              "url": "https://www.eventbrite.com/e/a-very-merry-bing-comedy-hour-tickets-2003434462408",
+              "fetchedAt": "2026-12-11T18:45:06Z"
             }
           ]
         },
@@ -79755,11 +79626,73 @@
           "size": "S",
           "costTier": "$$",
           "url": "https://www.eventbrite.com/e/cantus-youth-choirs-presents-light-of-the-world-tickets-2002311258876",
+          "description": "Celebrate Christmas with Cantus Youth Choirs. Join us for an evening of sacred, secular, and seasonal music. Featuring Kacee Cambron.",
+          "location": {
+            "lat": 43.56245,
+            "lon": -116.5615123,
+            "address": "707 Fern St, Nampa, ID 83686"
+          },
           "sources": [
             {
               "name": "eventbrite-emmett",
               "url": "https://www.eventbrite.com/e/cantus-youth-choirs-presents-light-of-the-world-tickets-2002311258876",
               "fetchedAt": "2026-11-10T17:37:18Z"
+            }
+          ]
+        },
+        {
+          "id": "11ef65d67e29",
+          "title": "Andrew Chappell & The Bitterroot Revival",
+          "start": "2027-01-20T19:00:00-07:00",
+          "end": "2027-01-20T21:15:00-07:00",
+          "allDay": false,
+          "venue": "The Sapphire Room at The Riverside Hotel",
+          "venueKey": "the-sapphire-room-at-the-riverside-hotel",
+          "city": "Boise",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "costTier": "$$",
+          "url": "https://www.eventbrite.com/e/andrew-chappell-the-bitterroot-revival-tickets-2004407023364",
+          "description": "Boise-based country artist Andrew Chappell delivers gritty, heartland-inspired country rock fueled by raw storytelling, relentless touring,",
+          "location": {
+            "lat": 43.619921,
+            "lon": -116.2339848,
+            "address": "2900 Chinden Blvd, Boise, ID 83714"
+          },
+          "sources": [
+            {
+              "name": "eventbrite-emmett",
+              "url": "https://www.eventbrite.com/e/andrew-chappell-the-bitterroot-revival-tickets-2004407023364",
+              "fetchedAt": "2026-12-11T18:45:06Z"
+            }
+          ]
+        },
+        {
+          "id": "9ae6a47f20d8",
+          "title": "Craig Morgan @ The Roadhouse at the Mill",
+          "start": "2027-04-24T17:30:00-06:00",
+          "end": "2027-04-24T23:30:00-06:00",
+          "allDay": false,
+          "venue": "Roadhouse at The Mill",
+          "venueKey": "roadhouse-at-the-mill",
+          "city": "Emmett",
+          "category": "community-civic",
+          "tags": [],
+          "size": "S",
+          "costTier": "$$",
+          "url": "https://www.eventbrite.com/e/craig-morgan-the-roadhouse-at-the-mill-tickets-2004833101776",
+          "description": "Get ready to kick back and enjoy some killer country vibes with Craig Morgan live and loud!",
+          "location": {
+            "lat": 43.8729963,
+            "lon": -116.5129372,
+            "address": "520 West Main Street, Emmett, ID 83617"
+          },
+          "sources": [
+            {
+              "name": "eventbrite-emmett",
+              "url": "https://www.eventbrite.com/e/craig-morgan-the-roadhouse-at-the-mill-tickets-2004833101776",
+              "fetchedAt": "2026-12-11T18:45:06Z"
             }
           ]
         }
@@ -87887,176 +87820,8 @@
       ]
     },
     "idaho-steelheads": {
-      "fetchedAt": "2026-11-10T17:37:18Z",
+      "fetchedAt": "2026-12-11T18:45:06Z",
       "events": [
-        {
-          "id": "568b38c8d8ad",
-          "title": "Maine Mariners @ Idaho Steelheads",
-          "start": "2026-11-18T19:10:00-07:00",
-          "end": "2026-11-18T22:10:00-07:00",
-          "allDay": false,
-          "venue": "Idaho Central Arena",
-          "venueKey": "idaho-central-arena",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://idahosteelheads.com/games/2026/11/18/maine-mariners",
-          "description": "Maine Mariners at Idaho Steelheads",
-          "sources": [
-            {
-              "name": "idaho-steelheads",
-              "url": "https://idahosteelheads.com/games/2026/11/18/maine-mariners",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "d564a6fcb249",
-          "title": "Maine Mariners @ Idaho Steelheads",
-          "start": "2026-11-20T19:10:00-07:00",
-          "end": "2026-11-20T22:10:00-07:00",
-          "allDay": false,
-          "venue": "Idaho Central Arena",
-          "venueKey": "idaho-central-arena",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://idahosteelheads.com/games/2026/11/20/maine-mariners",
-          "description": "Maine Mariners at Idaho Steelheads",
-          "sources": [
-            {
-              "name": "idaho-steelheads",
-              "url": "https://idahosteelheads.com/games/2026/11/20/maine-mariners",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "ff7d5c9ec2d2",
-          "title": "Maine Mariners @ Idaho Steelheads",
-          "start": "2026-11-21T19:10:00-07:00",
-          "end": "2026-11-21T22:10:00-07:00",
-          "allDay": false,
-          "venue": "Idaho Central Arena",
-          "venueKey": "idaho-central-arena",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://idahosteelheads.com/games/2026/11/21/maine-mariners",
-          "description": "Maine Mariners at Idaho Steelheads",
-          "sources": [
-            {
-              "name": "idaho-steelheads",
-              "url": "https://idahosteelheads.com/games/2026/11/21/maine-mariners",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "9e4784cea655",
-          "title": "Rapid City Rush @ Idaho Steelheads",
-          "start": "2026-12-02T19:10:00-07:00",
-          "end": "2026-12-02T22:10:00-07:00",
-          "allDay": false,
-          "venue": "Idaho Central Arena",
-          "venueKey": "idaho-central-arena",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://idahosteelheads.com/games/2026/12/02/rapid-city-rush",
-          "description": "Rapid City Rush at Idaho Steelheads",
-          "sources": [
-            {
-              "name": "idaho-steelheads",
-              "url": "https://idahosteelheads.com/games/2026/12/02/rapid-city-rush",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "eaf2a22b30fb",
-          "title": "Rapid City Rush @ Idaho Steelheads",
-          "start": "2026-12-04T19:10:00-07:00",
-          "end": "2026-12-04T22:10:00-07:00",
-          "allDay": false,
-          "venue": "Idaho Central Arena",
-          "venueKey": "idaho-central-arena",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://idahosteelheads.com/games/2026/12/04/rapid-city-rush",
-          "description": "Rapid City Rush at Idaho Steelheads",
-          "sources": [
-            {
-              "name": "idaho-steelheads",
-              "url": "https://idahosteelheads.com/games/2026/12/04/rapid-city-rush",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "c130581e1762",
-          "title": "Rapid City Rush @ Idaho Steelheads",
-          "start": "2026-12-05T19:10:00-07:00",
-          "end": "2026-12-05T22:10:00-07:00",
-          "allDay": false,
-          "venue": "Idaho Central Arena",
-          "venueKey": "idaho-central-arena",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://idahosteelheads.com/games/2026/12/05/rapid-city-rush",
-          "description": "Rapid City Rush at Idaho Steelheads",
-          "sources": [
-            {
-              "name": "idaho-steelheads",
-              "url": "https://idahosteelheads.com/games/2026/12/05/rapid-city-rush",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "dfcc631a752b",
-          "title": "Tulsa Oilers @ Idaho Steelheads",
-          "start": "2026-12-09T19:10:00-07:00",
-          "end": "2026-12-09T22:10:00-07:00",
-          "allDay": false,
-          "venue": "Idaho Central Arena",
-          "venueKey": "idaho-central-arena",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://idahosteelheads.com/games/2026/12/09/tulsa-oilers",
-          "description": "Tulsa Oilers at Idaho Steelheads",
-          "sources": [
-            {
-              "name": "idaho-steelheads",
-              "url": "https://idahosteelheads.com/games/2026/12/09/tulsa-oilers",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
         {
           "id": "2c739ff577e8",
           "title": "Tulsa Oilers @ Idaho Steelheads",
@@ -88322,8 +88087,32 @@
           ]
         },
         {
-          "id": "3fab8d64a169",
-          "title": "Allen Americans @ Idaho Steelheads",
+          "id": "8ba608bc4b86",
+          "title": "Rapid City Rush @ Idaho Steelheads",
+          "start": "2027-02-24T19:10:00-07:00",
+          "end": "2027-02-24T22:10:00-07:00",
+          "allDay": false,
+          "venue": "Idaho Central Arena",
+          "venueKey": "idaho-central-arena",
+          "city": "Boise",
+          "category": "sports",
+          "tags": [
+            "hockey"
+          ],
+          "size": "L",
+          "url": "https://idahosteelheads.com/games/2027/02/24/rapid-city-rush",
+          "description": "Rapid City Rush at Idaho Steelheads",
+          "sources": [
+            {
+              "name": "idaho-steelheads",
+              "url": "https://idahosteelheads.com/games/2027/02/24/rapid-city-rush",
+              "fetchedAt": "2026-12-11T18:45:06Z"
+            }
+          ]
+        },
+        {
+          "id": "5e3a92b49834",
+          "title": "Rapid City Rush @ Idaho Steelheads",
           "start": "2027-02-26T19:10:00-07:00",
           "end": "2027-02-26T22:10:00-07:00",
           "allDay": false,
@@ -88335,19 +88124,19 @@
             "hockey"
           ],
           "size": "L",
-          "url": "https://idahosteelheads.com/games/2027/02/26/allen-americans",
-          "description": "Allen Americans at Idaho Steelheads",
+          "url": "https://idahosteelheads.com/games/2027/02/26/rapid-city-rush",
+          "description": "Rapid City Rush at Idaho Steelheads",
           "sources": [
             {
               "name": "idaho-steelheads",
-              "url": "https://idahosteelheads.com/games/2027/02/26/allen-americans",
-              "fetchedAt": "2026-11-06T19:12:30Z"
+              "url": "https://idahosteelheads.com/games/2027/02/26/rapid-city-rush",
+              "fetchedAt": "2026-12-11T18:45:06Z"
             }
           ]
         },
         {
-          "id": "713e77ed5e98",
-          "title": "Allen Americans @ Idaho Steelheads",
+          "id": "cdd23cb6038c",
+          "title": "Rapid City Rush @ Idaho Steelheads",
           "start": "2027-02-27T19:10:00-07:00",
           "end": "2027-02-27T22:10:00-07:00",
           "allDay": false,
@@ -88359,13 +88148,37 @@
             "hockey"
           ],
           "size": "L",
-          "url": "https://idahosteelheads.com/games/2027/02/27/allen-americans",
-          "description": "Allen Americans at Idaho Steelheads",
+          "url": "https://idahosteelheads.com/games/2027/02/27/rapid-city-rush",
+          "description": "Rapid City Rush at Idaho Steelheads",
           "sources": [
             {
               "name": "idaho-steelheads",
-              "url": "https://idahosteelheads.com/games/2027/02/27/allen-americans",
-              "fetchedAt": "2026-11-06T19:12:30Z"
+              "url": "https://idahosteelheads.com/games/2027/02/27/rapid-city-rush",
+              "fetchedAt": "2026-12-11T18:45:06Z"
+            }
+          ]
+        },
+        {
+          "id": "e5d887fd0da5",
+          "title": "Rapid City Rush @ Idaho Steelheads",
+          "start": "2027-02-28T16:10:00-07:00",
+          "end": "2027-02-28T19:10:00-07:00",
+          "allDay": false,
+          "venue": "Idaho Central Arena",
+          "venueKey": "idaho-central-arena",
+          "city": "Boise",
+          "category": "sports",
+          "tags": [
+            "hockey"
+          ],
+          "size": "L",
+          "url": "https://idahosteelheads.com/games/2027/02/28/rapid-city-rush",
+          "description": "Rapid City Rush at Idaho Steelheads",
+          "sources": [
+            {
+              "name": "idaho-steelheads",
+              "url": "https://idahosteelheads.com/games/2027/02/28/rapid-city-rush",
+              "fetchedAt": "2026-12-11T18:45:06Z"
             }
           ]
         },
@@ -136460,13 +136273,13 @@
       ]
     },
     "runsignup-treasure-valley": {
-      "fetchedAt": "2026-11-10T17:37:18Z",
+      "fetchedAt": "2026-12-11T18:45:06Z",
       "events": [
         {
-          "id": "c5a4efb16c80",
-          "title": "Boise Half Marathon",
-          "start": "2026-11-14T09:00:00-07:00",
-          "end": "2026-11-14T12:00:59-07:00",
+          "id": "5214ac52f18d",
+          "title": "Race Through Idaho 1M, 5K, 10K, 13.1, 26.2",
+          "start": "2026-02-01T07:00:00-07:00",
+          "end": "2026-12-31T07:00:59-07:00",
           "allDay": false,
           "venue": "Boise",
           "venueKey": "boise",
@@ -136476,238 +136289,20 @@
             "race"
           ],
           "size": "L",
-          "url": "https://runsignup.com/Race/ID/Boise/BoiseHalfMarathon",
-          "description": "Saturday, November 14, 2026All runners will receive a race shirt and race medal. Please note courses utilize the Boise Greenbelt system. Should we run the Greenbelt, the river can be unpredictable. Systems and entities that govern the local Greenbelt are constantly dealing with these challenges....",
+          "costTier": "$$",
+          "url": "https://runsignup.com/Race/ID/Boise/RaceThroughIdahoM5K10K",
+          "description": "Complete this race anytime in 2026! Our Race Through America Virtual Race Series continues! Each month we will race through a different state, until we've race through all of the states in America! For this race we will be racing through the great state of Idaho! What: This is a virtual race. You...",
           "sources": [
             {
               "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Boise/BoiseHalfMarathon",
-              "fetchedAt": "2026-11-10T17:37:18Z"
+              "url": "https://runsignup.com/Race/ID/Boise/RaceThroughIdahoM5K10K",
+              "fetchedAt": "2026-12-11T18:45:06Z"
             }
           ]
         },
         {
-          "id": "632713423dd8",
-          "title": "A Run to InspireKidz",
-          "start": "2026-11-14T10:00:00-07:00",
-          "end": "2026-11-14T12:00:59-07:00",
-          "allDay": false,
-          "venue": "Boise",
-          "venueKey": "boise",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "kids"
-          ],
-          "size": "M",
-          "url": "https://runsignup.com/Race/ID/Boise/ARunToInspireKidz",
-          "description": "A RUN TO INSPIREKIDZ ❤️🏃‍♂️🏃‍♀️ Run with purpose. Every lap. Every mile. Every kid matters. Join us for A Run to InspireKidz, an in-person and virtual running event bringing our community together to help more kids experience sports, fitness, running, and the confidence that comes from being ac...",
-          "sources": [
-            {
-              "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Boise/ARunToInspireKidz",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "c49e1789e1ae",
-          "title": "Vision Charter XC 4th Annual Turkey Trot",
-          "start": "2026-11-14T10:00:00-07:00",
-          "allDay": false,
-          "venue": "Caldwell",
-          "venueKey": "caldwell",
-          "city": "Caldwell",
-          "category": "sports",
-          "tags": [
-            "race"
-          ],
-          "size": "L",
-          "url": "https://runsignup.com/Race/ID/Caldwell/VisionCharterXC4ThAnnualTurkeyTrot",
-          "description": "🦃 Lace Up for the 4th Annual Vision Charter School Turkey Trot 5K! 🏃‍♀️🏃‍♂️ Join us on Saturday, November 14, 2026, at 10:00 AM for a morning of fitness, fun, and holiday spirit! Whether you're chasing a personal record, enjoying a leisurely jog, or walking the course with family and friends,...",
-          "sources": [
-            {
-              "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Caldwell/VisionCharterXC4ThAnnualTurkeyTrot",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "92ad724f0474",
-          "title": "Early Bird Turkey Trot 5K, 10K, 15K, & Half Marathon",
-          "start": "2026-11-21T08:00:00-07:00",
-          "allDay": false,
-          "venue": "Boise",
-          "venueKey": "boise",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "race"
-          ],
-          "size": "L",
-          "costTier": "$",
-          "url": "https://runsignup.com/Race/ID/Boise/EarlyBirdTurkeyTrot5K10K15KHalfMarathonBoise",
-          "description": "This is the EARLY BIRD Turkey Trot...Saturday 11/21/2026 in Boise, ID We are excited to bring a Turkey Trot event to Boise for 2026!~ Guidelines will be the same as prior, please note the specific dates in order to qualify for a complimentary race entry! If you haven't crossed under our finish li...",
-          "sources": [
-            {
-              "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Boise/EarlyBirdTurkeyTrot5K10K15KHalfMarathonBoise",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "a2b2ae5ef83c",
-          "title": "Valnova Turkey Trot",
-          "start": "2026-11-21T09:00:00-07:00",
-          "allDay": false,
-          "venue": "Eagle",
-          "venueKey": "eagle",
-          "city": "Eagle",
-          "category": "sports",
-          "tags": [
-            "kids",
-            "race"
-          ],
-          "size": "L",
-          "costTier": "$",
-          "url": "https://runsignup.com/Race/ID/Eagle/ValnovaCommunityTurkeyTrot",
-          "description": "We invite you to join us at Valnova in Eagle for a Turkey Trot on November 21st, starting at 9:00 AM with the help from our friends at Fleet Feet Treasure Valley Our route will start and end at the Trail Head Pavilion in front of the Glencara Recreation Village at Valnova. Registration starts at...",
-          "sources": [
-            {
-              "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Eagle/ValnovaCommunityTurkeyTrot",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "82a8f51dca77",
-          "title": "Nampa Pumpkin Spice 5K",
-          "start": "2026-11-26T08:00:00-07:00",
-          "end": "2026-11-26T10:30:59-07:00",
-          "allDay": false,
-          "venue": "Nampa",
-          "venueKey": "nampa",
-          "city": "Nampa",
-          "category": "sports",
-          "tags": [
-            "family-friendly",
-            "race"
-          ],
-          "size": "L",
-          "url": "https://runsignup.com/Race/ID/Nampa/NampaPumpkinSpice5K",
-          "description": "Running and walking on Thanksgiving morning! What could be better?? Make room for those second helpings by joining us at 8:00am Thanksgiving morning for an invigorating 5k on the beautiful greenbelt in Nampa! Thanksgiving themed costumes are highly encouraged!! This event is family friendly and r...",
-          "sources": [
-            {
-              "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Nampa/NampaPumpkinSpice5K",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "0c64ed23f43b",
-          "title": "Harvest Hustle 5k Run/Walk",
-          "start": "2026-11-26T09:00:00-07:00",
-          "end": "2026-11-26T10:00:59-07:00",
-          "allDay": false,
-          "venue": "Mountain Home",
-          "venueKey": "mountain-home",
-          "city": "Mountain Home",
-          "category": "sports",
-          "tags": [
-            "free-admission",
-            "race"
-          ],
-          "size": "L",
-          "costTier": "free",
-          "url": "https://runsignup.com/Race/ID/MountainHome/thanksgiving",
-          "description": "What better way to start your Thanksgiving than with a 5k? Come to the Harvest Hustle 5k at Legacy Park in Mountain Home and get a good calorie burn in before your festivities. This is a free event to support Lost Paws TNR and the Idaho Food Bank. Please bring a donation of non-perishable food fo...",
-          "sources": [
-            {
-              "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/MountainHome/thanksgiving",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "9c9f16514150",
-          "title": "Turkey Day 5K Run/Walk",
-          "start": "2026-11-26T09:00:00-07:00",
-          "allDay": false,
-          "venue": "Caldwell",
-          "venueKey": "caldwell",
-          "city": "Caldwell",
-          "category": "sports",
-          "tags": [
-            "family-friendly",
-            "race"
-          ],
-          "size": "L",
-          "url": "https://runsignup.com/Race/ID/Caldwell/TurkeyDayKCaldwell",
-          "description": "Welcome to the annual Turkey Day 5k in Caldwell, Idaho’s favorite Thanksgiving Day tradition. Turkey Day 5K is a whole family fun run designed to kick off your day with fun, energy, and community. Bring the whole \"Flock\" and run or walk together on Thanksgiving morning! 2025 marks the 15th year t...",
-          "sources": [
-            {
-              "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Caldwell/TurkeyDayKCaldwell",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "e74afcbaafd0",
-          "title": "Boise Turkey Day 5K Run/Walk",
-          "start": "2026-11-26T09:00:00-07:00",
-          "allDay": false,
-          "venue": "Boise",
-          "venueKey": "boise",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "family-friendly",
-            "race"
-          ],
-          "size": "L",
-          "url": "https://runsignup.com/Race/ID/Boise/BoiseTurkeyDayK",
-          "description": "Welcome to the 15th annual Turkey Day 5k in Boise, Idaho’s favorite Thanksgiving Day tradition. Turkey Day 5K is a whole family fun run designed to kick off your day with fun, energy, and community. Bring the whole \"Flock\" and run or walk together on Thanksgiving morning! 2026 also marks the 15th...",
-          "sources": [
-            {
-              "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Boise/BoiseTurkeyDayK",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "dd99478c47d8",
-          "title": "YMCA Thanksgiving Leftovers Fun Run",
-          "start": "2026-11-28T10:00:00-07:00",
-          "allDay": false,
-          "venue": "Boise",
-          "venueKey": "boise",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "holiday-event",
-            "race"
-          ],
-          "size": "L",
-          "url": "https://runsignup.com/Race/ID/Boise/YMCAThanksgivingLeftoversFunRun",
-          "description": "The YMCA Thanksgiving Leftovers Fun Run! As part of our race community, you know how special race day gear can be! So here's a fun new twist! We have some awesome leftover swag from past events, and we’re giving you the chance to snag a cool hat, shirt, or even a medal from previous races. If you...",
-          "sources": [
-            {
-              "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Boise/YMCAThanksgivingLeftoversFunRun",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "3fc2c029e1a2",
-          "title": "Holiday Hot Cocoa Hustle 5K",
+          "id": "143d4a90c49c",
+          "title": "Holiday Hot Cocoa Hustle 5K & 1-Miler",
           "start": "2026-12-12T09:30:00-07:00",
           "end": "2026-12-12T10:45:59-07:00",
           "allDay": false,
@@ -136725,7 +136320,7 @@
             {
               "name": "runsignup-treasure-valley",
               "url": "https://runsignup.com/Race/ID/Eagle/holidayhustlerun",
-              "fetchedAt": "2026-11-10T17:37:18Z"
+              "fetchedAt": "2026-12-11T18:45:06Z"
             }
           ]
         },
@@ -136747,6 +136342,31 @@
               "name": "runsignup-treasure-valley",
               "url": "https://runsignup.com/Race/ID/Boise/YMCAChristmasRun",
               "fetchedAt": "2026-11-10T17:37:18Z"
+            }
+          ]
+        },
+        {
+          "id": "eaa7ace876f5",
+          "title": "Race Through Idaho 1M, 5K, 10K, 13.1, 26.2",
+          "start": "2027-02-01T07:00:00-07:00",
+          "end": "2027-12-31T07:00:59-07:00",
+          "allDay": false,
+          "venue": "Boise",
+          "venueKey": "boise",
+          "city": "Boise",
+          "category": "sports",
+          "tags": [
+            "race"
+          ],
+          "size": "L",
+          "costTier": "$$",
+          "url": "https://runsignup.com/Race/ID/Boise/2027ID",
+          "description": "Complete this race anytime in 2027! Our Race Through America Virtual Race Series continues! Each month we will race through a different state, until we've race through all of the states in America! For this race we will be racing through the great state of Idaho! What: This is a virtual race. You...",
+          "sources": [
+            {
+              "name": "runsignup-treasure-valley",
+              "url": "https://runsignup.com/Race/ID/Boise/2027ID",
+              "fetchedAt": "2026-12-11T18:45:06Z"
             }
           ]
         },
@@ -136852,7 +136472,7 @@
           "tags": [],
           "size": "M",
           "url": "https://runsignup.com/Race/ID/Boise/RacetoRobieCreek",
-          "description": "Join us for the next Race to Robie Creek® on Saturday, April 17, 2027 at high noon (MT). Registration begins on Monday, February 15, 2027 at noon (MT). If you have questions, please check out the Frequently Asked Questions & Race Details tabs.",
+          "description": "Registration for the 49th Race to Robie Creek® opens on Monday, February 15, 2027 at noon (MT). If you have questions, please check out the Frequently Asked Questions & Race Details tabs.",
           "sources": [
             {
               "name": "runsignup-treasure-valley",
@@ -136896,7 +136516,7 @@
           "tags": [],
           "size": "M",
           "url": "https://runsignup.com/Race/ID/Boise/BoiseRiverGreenbeltRelays",
-          "description": "Boise Greenbelt Relays | Saturday, April 24, 2027 Run the entire Boise River Greenbelt with your friends at the Treasure Valley’s only relay race! This 45-mile loop starts and finishes at Ann Morrison Park and passes through Garden City, Eagle, and Southeast Boise. Going solo? Take on our 50-mile...",
+          "description": "Boise Greenbelt Relays | Saturday, April 24, 2027 Run the entire Boise River Greenbelt with your friends at the Treasure Valley’s only relay race! This 45-mile loop passes through Garden City, Eagle, and Southeast Boise. Going solo? Take on our 50-mile ultra, one of the fastest and flattest non-l...",
           "sources": [
             {
               "name": "runsignup-treasure-valley",
@@ -136950,6 +136570,27 @@
               "name": "runsignup-treasure-valley",
               "url": "https://runsignup.com/Race/ID/Boise/YMCAFamousIdahoPotato",
               "fetchedAt": "2026-11-10T17:37:18Z"
+            }
+          ]
+        },
+        {
+          "id": "c618f7f37c55",
+          "title": "Southwest Idaho Gravel",
+          "start": "2027-05-22T07:00:00-06:00",
+          "allDay": false,
+          "venue": "Boise",
+          "venueKey": "boise",
+          "city": "Boise",
+          "category": "sports",
+          "tags": [],
+          "size": "M",
+          "url": "https://runsignup.com/Race/ID/Boise/raceboisebackcountry",
+          "description": "High-Desert Gravel. Real Backcountry. Join us for the inaugural SWIG (Southwest Idaho Gravel)—big landscapes, real climbing, and an authentic day on the bike across Southwest Idaho’s public lands. Starting from the Spring Shores Unit, Lucky Peak State Park, the longer routes head toward Prairie,...",
+          "sources": [
+            {
+              "name": "runsignup-treasure-valley",
+              "url": "https://runsignup.com/Race/ID/Boise/raceboisebackcountry",
+              "fetchedAt": "2026-12-11T18:45:06Z"
             }
           ]
         },
@@ -137071,6 +136712,73 @@
           ]
         },
         {
+          "id": "67aa452c30ab",
+          "title": "The Caldwell Classic",
+          "start": "2027-06-05T08:00:00-06:00",
+          "end": "2027-06-05T11:00:59-06:00",
+          "allDay": false,
+          "venue": "Caldwell",
+          "venueKey": "caldwell",
+          "city": "Caldwell",
+          "category": "sports",
+          "tags": [],
+          "size": "M",
+          "url": "https://runsignup.com/Race/ID/Caldwell/TheCaldwellClassic",
+          "description": "Join us Saturday, June 5, 2027 for the 3rd Caldwell Classic 5K & 1-Mile. Fast, fun, and community-driven race that’s perfect for runners of all levels. For course information and a full list of FAQs, click HERE WHY YOU'LL LOVE THIS RACE Scenic & Fast Course – Whether you’re chasing a PR or just o...",
+          "sources": [
+            {
+              "name": "runsignup-treasure-valley",
+              "url": "https://runsignup.com/Race/ID/Caldwell/TheCaldwellClassic",
+              "fetchedAt": "2026-12-11T18:45:06Z"
+            }
+          ]
+        },
+        {
+          "id": "4f17d89651ab",
+          "title": "Treasure Valley Rescue Run",
+          "start": "2027-06-12T08:00:00-06:00",
+          "allDay": false,
+          "venue": "Eagle",
+          "venueKey": "eagle",
+          "city": "Eagle",
+          "category": "sports",
+          "tags": [
+            "kids"
+          ],
+          "size": "M",
+          "url": "https://runsignup.com/Race/ID/Eagle/TreasureValleyRescueRun",
+          "description": "Join us for a beautiful race along the Eagle section of the Greenbelt. The Treasure Valley Rescue Run starts and finishes at Reid Merrill Park. There are 5K & 10K course options with a FREE Kids Dash!",
+          "sources": [
+            {
+              "name": "runsignup-treasure-valley",
+              "url": "https://runsignup.com/Race/ID/Eagle/TreasureValleyRescueRun",
+              "fetchedAt": "2026-12-11T18:45:06Z"
+            }
+          ]
+        },
+        {
+          "id": "76dceceaf5b8",
+          "title": "Freedom For Fighters 10th Annual Event to End Silent Suffering",
+          "start": "2027-06-12T10:00:00-06:00",
+          "end": "2027-06-12T15:00:59-06:00",
+          "allDay": false,
+          "venue": "Mountain Home",
+          "venueKey": "mountain-home",
+          "city": "Mountain Home",
+          "category": "sports",
+          "tags": [],
+          "size": "M",
+          "url": "https://runsignup.com/Race/ID/MountainHome/FreedomForFighters5KWalkRun",
+          "description": "UNFINISHED. UNDEFEATED.Ten Years of Purpose. A Lifetime of Commitment.Freedom For Fighters 10th Annual 5K Walk/Run Ten years. Countless battles. One unwavering mission: End Silent Suffering. What began in memory of Jason Barney, a United States Navy veteran, has grown into a mission of hope, heal...",
+          "sources": [
+            {
+              "name": "runsignup-treasure-valley",
+              "url": "https://runsignup.com/Race/ID/MountainHome/FreedomForFighters5KWalkRun",
+              "fetchedAt": "2026-12-11T18:45:06Z"
+            }
+          ]
+        },
+        {
           "id": "f7947f298a12",
           "title": "Christmas 5K/10K/Half Marathon in July",
           "start": "2027-07-10T07:00:00-06:00",
@@ -137136,6 +136844,54 @@
               "name": "runsignup-treasure-valley",
               "url": "https://runsignup.com/Race/ID/Emmett/sunkencitytrail",
               "fetchedAt": "2026-11-10T17:37:18Z"
+            }
+          ]
+        },
+        {
+          "id": "3601f0250261",
+          "title": "Wild River Dash",
+          "start": "2027-08-21T09:00:00-06:00",
+          "end": "2027-08-21T12:00:59-06:00",
+          "allDay": false,
+          "venue": "Boise",
+          "venueKey": "boise",
+          "city": "Boise",
+          "category": "sports",
+          "tags": [
+            "family-friendly",
+            "kids"
+          ],
+          "size": "M",
+          "url": "https://runsignup.com/Race/ID/Boise/WildRiverDash",
+          "description": "Join Boise Running for the Sixth Annual Wild River Dash, produced in partnership with Wild Hearts Idaho. This family-friendly paddle board-and-run duathlon is open to all ages and celebrates women and the outdoors. The course begins with an out-and-back paddle (on a paddleboard) across Quinn’s Po...",
+          "sources": [
+            {
+              "name": "runsignup-treasure-valley",
+              "url": "https://runsignup.com/Race/ID/Boise/WildRiverDash",
+              "fetchedAt": "2026-12-11T18:45:06Z"
+            }
+          ]
+        },
+        {
+          "id": "add4770766ce",
+          "title": "Popsicle 5K/10K/Half",
+          "start": "2027-08-22T08:00:00-06:00",
+          "allDay": false,
+          "venue": "Boise",
+          "venueKey": "boise",
+          "city": "Boise",
+          "category": "sports",
+          "tags": [
+            "race"
+          ],
+          "size": "L",
+          "url": "https://runsignup.com/Race/ID/Boise/Popsicle5K10KHalfBoise",
+          "description": "Beat the heat and treat yourself at the Popsicle 5K/10K/Half Marathon—a sweet celebration of summer miles and frozen rewards. Whether you’re racing the speedy 5K, cruising through the 10K, or going the distance in the Half Marathon, this event is designed to be fun, festive, and refreshingly cool...",
+          "sources": [
+            {
+              "name": "runsignup-treasure-valley",
+              "url": "https://runsignup.com/Race/ID/Boise/Popsicle5K10KHalfBoise",
+              "fetchedAt": "2026-12-11T18:45:06Z"
             }
           ]
         }
@@ -155349,7 +155105,7 @@
       ]
     },
     "visual-arts-collective": {
-      "fetchedAt": "2026-11-10T17:37:18Z",
+      "fetchedAt": "2026-12-11T18:45:06Z",
       "events": [
         {
           "id": "86fe4af083f1",
