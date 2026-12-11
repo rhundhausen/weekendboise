@@ -498,6 +498,26 @@
     ]
   },
   {
+    "id": "2b1d3f2fc2aa",
+    "title": "Christmas in Color",
+    "start": "2026-12-11",
+    "allDay": true,
+    "venue": "Roaring Springs Water Park",
+    "venueKey": "roaring-springs-water-park",
+    "city": "Meridian",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/christmas-in-color-tickets-meridian-roaring-springs-water-park-12-11-2026--theater-other-theater/production/7906641",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/christmas-in-color-tickets-meridian-roaring-springs-water-park-12-11-2026--theater-other-theater/production/7906641",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "6ac95db17674",
     "title": "Free 4×6 Santa Photo | Cabela’s Boise",
     "start": "2026-12-11",
@@ -632,28 +652,6 @@
     ]
   },
   {
-    "id": "2554bedde48b",
-    "title": "Closed Until 12:00 p.m.",
-    "start": "2026-12-11T10:00:00-07:00",
-    "end": "2026-12-11T12:00:00-07:00",
-    "allDay": false,
-    "venue": "Boise Public Library",
-    "venueKey": "boise-public-library",
-    "city": "Boise",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://boisepubliclibrary.libcal.com/event/18131371",
-    "sources": [
-      {
-        "name": "boise-public-library",
-        "url": "https://boisepubliclibrary.libcal.com/event/18131371",
-        "fetchedAt": "2026-12-02T07:11:45Z"
-      }
-    ],
-    "description": "All four Boise Public Library branch locations will open at 12:00 p.m. instead of 10:00 a.m. on Friday, December 11. The Downtown Library reopens to the public on Saturday, December 12."
-  },
-  {
     "id": "94b6d334fc65",
     "title": "Elf Workshop (Craft Buffet)",
     "start": "2026-12-11T10:00:00-07:00",
@@ -674,123 +672,6 @@
         "name": "ada-library-star",
         "url": "https://www.google.com/calendar/event?eid=MnJvdGZzc2ZyM2FyOG0xODcydmswNjc2OXYgYWRhbGliLm9yZ19xbDFxdDR2ZmgycG52amZmaHQ5OGJma21zb0Bn&ctz=America/Boise",
         "fetchedAt": "2026-11-25T07:04:56Z"
-      }
-    ]
-  },
-  {
-    "id": "95a06c8a183e",
-    "title": "Active Senior Ladies for Coffee & Conversation",
-    "start": "2026-12-11T10:00:00-07:00",
-    "end": "2026-12-11T12:00:00-07:00",
-    "allDay": false,
-    "venue": "Coffee Life Boise",
-    "venueKey": "coffee-life-boise",
-    "city": "Boise",
-    "category": "nightlife-social",
-    "tags": [],
-    "size": "S",
-    "url": "https://www.meetup.com/boise-active-seniors-meetup-group-for-fun-activities/events/317751563/",
-    "description": "Last week was nice at Alchemist on Overland. I expected a small group but had about 18 Gals. It's a nice location. This week we are going back to see Marsela & Jim at Coffee Life Boise. I know it is further East, but it is such a cute place, & I love Marsela... So, hope to see a lot of you there....",
-    "sources": [
-      {
-        "name": "meetup-boise-active-seniors-meetup-group-for-fun-activities",
-        "url": "https://www.meetup.com/boise-active-seniors-meetup-group-for-fun-activities/events/317751563/",
-        "fetchedAt": "2026-12-09T07:06:27Z"
-      }
-    ]
-  },
-  {
-    "id": "f5275e1889ff",
-    "title": "Guided Walk-In Capitol Tours",
-    "start": "2026-12-11T10:30:00-07:00",
-    "end": "2026-12-11T12:00:00-07:00",
-    "allDay": false,
-    "venue": "Idaho State Capital",
-    "venueKey": "idaho-state-capital",
-    "city": "Boise",
-    "category": "outdoors-recreation",
-    "tags": [
-      "free-admission",
-      "tour"
-    ],
-    "size": "S",
-    "costTier": "free",
-    "url": "https://boisemom.com/event/guided-walk-in-capitol-tours/2026-12-11/",
-    "description": "Guided Walk-in Tours Guided tours, on a walk-in basis are available every Friday and Saturday at 10:30 am year-round, except major holidays (New Years Day, Christmas Day, 4th of July). Summer Tours: From June 1st to October 31st we will have extra guided tours, on a walk-in basis available every...",
-    "sources": [
-      {
-        "name": "boise-mom",
-        "url": "https://boisemom.com/event/guided-walk-in-capitol-tours/2026-12-11/",
-        "fetchedAt": "2026-11-02T21:24:51Z"
-      }
-    ]
-  },
-  {
-    "id": "897cb62c9a16",
-    "title": "Top Hat Studio's Collaborative Theater Club",
-    "start": "2026-12-11T11:00:00-07:00",
-    "end": "2026-12-11T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Nampa Public Library",
-    "venueKey": "nampa-public-library",
-    "city": "Nampa",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://nampalibrary.libcal.com/event/17742604",
-    "description": "Not everyone wants to stand on the X on stage, but everyone has something to contribute to the show! Join us at the Collaborative Theater Club and share your talents in acting, singing, crafting, choreography, dancing, tech design, writing, set design, and whimsy! Let’s explore our creativity tog...",
-    "sources": [
-      {
-        "name": "nampa-public-library",
-        "url": "https://nampalibrary.libcal.com/event/17742604",
-        "fetchedAt": "2026-11-04T06:01:16Z"
-      }
-    ]
-  },
-  {
-    "id": "a27837233f3b",
-    "title": "Culinary for Kids",
-    "start": "2026-12-11T11:00:00-07:00",
-    "end": "2026-12-11T12:00:00-07:00",
-    "allDay": false,
-    "venue": "Gem County Recreation District",
-    "venueKey": "gem-county-recreation-district",
-    "city": "Emmett",
-    "category": "community-civic",
-    "tags": [
-      "kids"
-    ],
-    "size": "S",
-    "costTier": "$$",
-    "url": "https://business.emmettidaho.com/events/details/culinary-for-kids-12-11-2026-17354",
-    "description": "DECEMBER KIDS COOKING! Dec 11th at 11am - Cranberry Mini Cheesecake Sweet, creamy mini cheesecakes topped with tart cranberry. Festive and totally hands-on! May Contain Nuts and Dairy Click https://gcrd.activityreg.com/lp-kids-culinary or call 208-365-5748 212 E 3rd Street, Emmett",
-    "sources": [
-      {
-        "name": "gem-county-chamber",
-        "url": "https://business.emmettidaho.com/events/details/culinary-for-kids-12-11-2026-17354",
-        "fetchedAt": "2026-11-26T07:04:51Z"
-      }
-    ]
-  },
-  {
-    "id": "cab17c03dd02",
-    "title": "Fit and Fall Proof",
-    "start": "2026-12-11T11:30:00-07:00",
-    "end": "2026-12-11T12:15:00-07:00",
-    "allDay": false,
-    "venue": "Kuna Library",
-    "venueKey": "kuna-library",
-    "city": "Kuna",
-    "category": "learning-business",
-    "tags": [],
-    "size": "S",
-    "url": "https://kunalibrary.libcal.com/event/17346797",
-    "description": "A FREE fitness program designed to help older adults prevent injury. Participants learn simple exercises to increase strength, mobility, balance, and endurance, which can help prevent accidental falls and tripping. All fitness levels are welcome.",
-    "sources": [
-      {
-        "name": "kuna-library",
-        "url": "https://kunalibrary.libcal.com/event/17346797",
-        "fetchedAt": "2026-11-06T07:04:43Z"
       }
     ]
   },
@@ -864,28 +745,6 @@
         "name": "ada-library-victory",
         "url": "https://www.google.com/calendar/event?eid=Mzc2YnFoOXQyMzZpaHV2OGxrMWphdDVkc3IgYWRhbGliLm9yZ19iMzRzbHRlOGhva2ZuN2NvbWFpdm11dTA5MEBn&ctz=America/Boise",
         "fetchedAt": "2026-11-11T00:10:09Z"
-      }
-    ]
-  },
-  {
-    "id": "6992b2388a55",
-    "title": "Culinary for Teens & Adults",
-    "start": "2026-12-11T12:00:00-07:00",
-    "end": "2026-12-11T13:00:00-07:00",
-    "allDay": false,
-    "venue": "Gem County Recreation District",
-    "venueKey": "gem-county-recreation-district",
-    "city": "Emmett",
-    "category": "community-civic",
-    "tags": [],
-    "size": "S",
-    "url": "https://business.emmettidaho.com/events/details/culinary-for-teens-adults-12-11-2026-17356",
-    "description": "?? December Holiday Comfort For Teens & Adults! Cranberry Mini Cheesecake Creamy mini cheesecakes with a sweet-tart cranberry topping. Individual, beautiful, and perfect for holiday gatherings. Hands-on, beginner-friendly, small class size. Cook, eat, and take home the recipes! Save your spot htt...",
-    "sources": [
-      {
-        "name": "gem-county-chamber",
-        "url": "https://business.emmettidaho.com/events/details/culinary-for-teens-adults-12-11-2026-17356",
-        "fetchedAt": "2026-11-26T07:04:51Z"
       }
     ]
   },
@@ -1791,6 +1650,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/millennial-choirs-and-orchestras-fall-on-boise-idaho-12-11-2026/event/1E00653CD67BF6EF",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/millennial-choirs-and-orchestras-tickets-boise-morrison-center-12-11-2026/production/7626515",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "costTier": "$$",
@@ -2025,6 +1889,11 @@
         "name": "danny-peterson-theatre",
         "url": "https://www.ticketmaster.com/boise-state-university-tma-the-creators-boise-idaho-12-11-2026/event/1E00656ABC1C6529",
         "fetchedAt": "2026-11-11T00:10:09Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-state-university-theatre-tickets-boise-danny-peterson-theatre-12-11-2026/production/7847095",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -2131,6 +2000,11 @@
         "name": "mike-brown-group",
         "url": "https://www.mikebrowngroup.com/event/womens-basketball-boise-state-vs-sacramento-state/",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-state-broncos-womens-basketball-tickets-extramile-arena-12-11-2026--sports-ncaa-womens-basketball/production/7870691",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -2252,6 +2126,11 @@
         "name": "mike-brown-group",
         "url": "https://www.mikebrowngroup.com/event/idaho-steelheads-vs-tulsa-oilers-3/",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/idaho-steelheads-tickets-boise-idaho-central-arena-12-11-2026/production/7042814",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "description": "The Idaho Steelheads host the Tulsa Oilers at Idaho Central Arena in downtown Boise on Friday, December 11, 2026. Doors open at 6:15 PM, and the puck drops at 7:10 PM. Idaho Central Arena is a clear bag venue."
@@ -2297,6 +2176,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OO_",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/a-little-princess-tickets-boise-boise-little-theater-12-11-2026/production/7009782",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -4068,6 +3952,11 @@
         "name": "mike-brown-group",
         "url": "https://www.mikebrowngroup.com/event/mens-basketball-boise-state-vs-texas-am-corpus-christi/",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-state-broncos-mens-basketball-tickets-extramile-arena-12-12-2026--sports-ncaa-basketball/production/7558442",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "description": "Home game schedule here: https://gotickets.com/boise-state-broncos-mens-basketball-tickets?utm_medium=cpc&utm_source=google&tid=kwd-300993523873&agid=202260866140&cid=24399799847&int=&pres=9191083&network=g&gad_source=1&gad_campaignid=24399799847&gbraid=0AAAAAqsaoUSrjJzlELmGYiaACBV4jFcBi&gclid=Cj..."
@@ -5570,6 +5459,33 @@
         "name": "mike-brown-group",
         "url": "https://www.mikebrowngroup.com/event/know-good/",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/know-good-tickets-boise-treefort-music-hall-12-12-2026--concerts-dance-electronica/production/7285388",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "f124d1e6a440",
+    "title": "Middle Aged Mayhem",
+    "start": "2026-12-12T19:30:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/middle-aged-mayhem-tickets-boise-egyptian-theatre---id-12-12-2026/production/7581526",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/middle-aged-mayhem-tickets-boise-egyptian-theatre---id-12-12-2026/production/7581526",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -6277,6 +6193,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/Tf8b6a94b2d5",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/eyes-set-to-kill-tickets-boise-shrine-social-club-12-13-2026--concerts-hard-rock/production/7358746",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "description": "Metalcore band Eyes Set To Kill plays at the Shrine Social Club in Boise on Sunday, December 13, 2026. Twist It and Beyond The Apex open. Doors open at 6 PM.",
@@ -6341,6 +6262,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ7v3",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/mannheim-steamroller-tickets-nampa-ford-idaho-center-arena-12-13-2026/production/7256664",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2026-12-13T21:00:00-07:00"
@@ -10176,6 +10102,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/missio-ryan-oakes-wrung-9th-st-parallel-at-knitting-tickets/15024553",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/missio-tickets-boise-knitting-factory-concert-house-boise-12-15-2026--concerts-dance-electronica/production/7425939",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2026-12-15T22:00:00-07:00"
@@ -12455,6 +12386,11 @@
         "name": "boise-mom",
         "url": "https://boisemom.com/event/a-celtic-christmas-with-everdream/",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/a-celtic-christmas-tickets-boise-egyptian-theatre---id-12-16-2026/production/7581531",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -14572,6 +14508,28 @@
     ]
   },
   {
+    "id": "bb0910cf6d0b",
+    "title": "Vocalocity",
+    "start": "2026-12-17T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/vocalocity-tickets-boise-egyptian-theatre---id-12-17-2026/production/7681109",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/vocalocity-tickets-boise-egyptian-theatre---id-12-17-2026/production/7681109",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "2501a5f7bab3",
     "title": "A Little Princess",
     "start": "2026-12-17T19:30:00-07:00",
@@ -16154,6 +16112,11 @@
         "name": "boise-mom",
         "url": "https://boisemom.com/event/candlelight-christmas-carols-on-strings-2/2026-12-18/",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/candlelight---christmas-carols-on-strings-tickets-boise-egyptian-theatre---id-12-18-2026/production/7628726",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -16308,6 +16271,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4v_",
         "fetchedAt": "2026-11-18T07:05:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-ballet-academy-tickets-nampa-nampa-civic-center-12-18-2026/production/7711583",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "description": "Boise Ballet Academy presents its annual production of The Nutcracker at the Nampa Civic Center on Friday, December 18, 2026, with a performance at 7 PM. About 80 dancers in full costume follow Clara from the Christmas party into her dream journey.",
@@ -16323,6 +16291,7 @@
     "city": "Boise",
     "category": "sports",
     "tags": [
+      "combat-sports",
       "kids"
     ],
     "size": "L",
@@ -16337,6 +16306,11 @@
         "name": "mike-brown-group",
         "url": "https://www.mikebrowngroup.com/event/front-street-fights-37/",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/front-street-fights-tickets-idaho-central-arena-12-18-2026/production/7802919",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "description": "Front Street Fights 37 comes to Idaho Central Arena in downtown Boise on Friday, December 18, 2026. Doors open at 6 PM and the first fight starts at 7 PM; the fight card hasn’t been announced yet. Floor tables and suites can be reserved by phone, and the arena is a clear bag venue.",
@@ -16376,6 +16350,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/ballet-idaho-presents-the-nutcracker-boise-idaho-12-18-2026/event/1E0064C4CA80B75A",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/ballet-idaho-tickets-boise-morrison-center-12-18-2026/production/7124479",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "costTier": "$$$",
@@ -18231,6 +18210,11 @@
         "name": "boise-mom",
         "url": "https://boisemom.com/event/candlelight-christmas-classics/2026-12-19/",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/candlelight-tickets-boise-egyptian-theatre---id-12-19-2026--concerts-blues-and-jazz/production/7283133",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -18471,6 +18455,11 @@
         "name": "mike-brown-group",
         "url": "https://www.mikebrowngroup.com/event/deorro-2/",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/deorro-tickets-boise-treefort-music-hall-12-19-2026/production/7566640",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -18585,6 +18574,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7gr4",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/emo-nite-tickets-boise-knitting-factory-concert-house-boise-12-19-2026/production/7788730",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "description": "DELAYED DELIVERY: There is a ticket delivery delay in place for this event. Tickets will be emailed 48 hours prior to the event. The age limit for this event is 21+. Donations are allocated for worthwhile organizations focusing on: · Mental Health · Harm Reduction · Children & Families · Poverty...",
@@ -19605,7 +19599,8 @@
     "city": "Boise",
     "category": "community-civic",
     "tags": [
-      "family-friendly"
+      "family-friendly",
+      "film"
     ],
     "size": "M",
     "costTier": "$",
@@ -19616,6 +19611,11 @@
         "name": "mike-brown-group",
         "url": "https://www.mikebrowngroup.com/event/miracle-on-34th-street-1947/",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/miracle-on-34th-street---film-tickets-boise-egyptian-theatre---id-12-21-2026--theater-other-theater/production/7810715",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -19852,6 +19852,7 @@
     "category": "holiday-seasonal",
     "tags": [
       "family-friendly",
+      "film",
       "santa"
     ],
     "size": "M",
@@ -19863,6 +19864,11 @@
         "name": "mike-brown-group",
         "url": "https://www.mikebrowngroup.com/event/the-santa-clause-1994/",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-santa-clause---film-tickets-boise-egyptian-theatre---id-12-21-2026--theater-arts-and-theater/production/7810717",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -19884,6 +19890,11 @@
         "name": "albertsons-stadium",
         "url": "https://www.ticketmaster.com/famous-idaho-potato-bowl-western-michigan-boise-idaho-12-21-2026/event/1E006569D99A6244",
         "fetchedAt": "2026-12-07T07:06:45Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/famous-idaho-potato-bowl-tickets-albertsons-stadium-12-21-2026--sports-ncaa-football/production/7116743",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -20498,7 +20509,9 @@
     "tags": [
       "concert",
       "family-friendly",
-      "holiday-event"
+      "holiday-event",
+      "musical",
+      "theater"
     ],
     "size": "M",
     "costTier": "$",
@@ -20514,6 +20527,11 @@
         "name": "mike-brown-group",
         "url": "https://www.mikebrowngroup.com/event/its-a-wonderful-life-80th-anniversary-2/",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/its-a-wonderful-life-tickets-boise-egyptian-theatre---id-12-21-2026/production/7848206",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -21242,6 +21260,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/ballet-idaho-presents-the-nutcracker-boise-idaho-12-22-2026/event/1E00657393DD4727",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-nutcracker-tickets-boise-morrison-center-12-22-2026/production/7984931",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "costTier": "$$$",
@@ -22546,7 +22569,8 @@
     "city": "Boise",
     "category": "community-civic",
     "tags": [
-      "family-friendly"
+      "family-friendly",
+      "film"
     ],
     "size": "M",
     "costTier": "$",
@@ -22557,6 +22581,11 @@
         "name": "mike-brown-group",
         "url": "https://www.mikebrowngroup.com/event/home-alone-1990/",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/home-alone---film-tickets-boise-egyptian-theatre---id-12-23-2026--theater-other-theater/production/7810723",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -23232,7 +23261,8 @@
     "city": "Boise",
     "category": "music",
     "tags": [
-      "concert"
+      "concert",
+      "film"
     ],
     "size": "M",
     "costTier": "$",
@@ -23243,6 +23273,11 @@
         "name": "mike-brown-group",
         "url": "https://www.mikebrowngroup.com/event/die-hard-1988/",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/die-hard---film-tickets-boise-egyptian-theatre---id-12-23-2026--theater-other-theater/production/7810719",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -23769,7 +23804,8 @@
     "city": "Boise",
     "category": "community-civic",
     "tags": [
-      "family-friendly"
+      "family-friendly",
+      "film"
     ],
     "size": "M",
     "costTier": "$",
@@ -23780,6 +23816,11 @@
         "name": "mike-brown-group",
         "url": "https://www.mikebrowngroup.com/event/the-nativity-story-2006/",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-nativity-story---film-tickets-boise-egyptian-theatre---id-12-24-2026--theater-arts-and-theater/production/7810725",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -25184,6 +25225,28 @@
         "name": "meetup-playyourcourt-boise-tennis",
         "url": "https://www.meetup.com/playyourcourt-boise-tennis/events/317730876/",
         "fetchedAt": "2026-12-04T07:04:20Z"
+      }
+    ]
+  },
+  {
+    "id": "f355a4ce107b",
+    "title": "Afrosonics",
+    "start": "2026-12-26T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/afrosonics-tickets-boise-treefort-music-hall-12-26-2026/production/7898685",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/afrosonics-tickets-boise-treefort-music-hall-12-26-2026/production/7898685",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -28514,6 +28577,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/j40e86405a43",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-bridge-city-sinners-tickets-boise-shrine-social-club-12-30-2026/production/7595014",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "description": "Bridge City Sinners play at the Shrine Social Club in Boise on Wednesday, December 30, 2026. Doors open at 7 PM.",
@@ -30074,6 +30142,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/rewind-2000s-nye-rave-knitting-factory-boise-tickets/14421494",
         "fetchedAt": "2026-11-11T00:10:09Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/rewind---2000s-rave-tickets-boise-knitting-factory-concert-house-boise-12-31-2026/production/7911490",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-01-01T01:00:00-07:00"
@@ -35346,6 +35419,28 @@
     ]
   },
   {
+    "id": "70855e685cec",
+    "title": "Daniel Eachus",
+    "start": "2027-01-07T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/daniel-eachus-tickets-boise-the-comedy-lounge---boise-1-7-2027--theater-comedy/production/7834967",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/daniel-eachus-tickets-boise-the-comedy-lounge---boise-1-7-2027--theater-comedy/production/7834967",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "7eaebeae2ea2",
     "title": "5th Annual Winter Plant Swap",
     "start": "2027-01-08",
@@ -36092,6 +36187,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/shrek-rave-9th-st-parallel-at-knitting-tickets/14319324",
         "fetchedAt": "2026-11-11T04:05:13Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/shrek-rave-tickets-boise-9th-st-parallel-at-knitting-factory-concert-house-boise-1-8-2027/production/7585411",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -36831,7 +36931,8 @@
     "city": "Boise",
     "category": "music",
     "tags": [
-      "concert"
+      "concert",
+      "symphony"
     ],
     "size": "M",
     "url": "https://boisemom.com/event/candlelight-queen-vs-abba-2/2027-01-09/",
@@ -36841,6 +36942,11 @@
         "name": "boise-mom",
         "url": "https://boisemom.com/event/candlelight-queen-vs-abba-2/2027-01-09/",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/candlelight---queen-vs-abba-tickets-boise-egyptian-theatre---id-1-9-2027--concerts-classical/production/7604876",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -36974,7 +37080,8 @@
     "city": "Boise",
     "category": "music",
     "tags": [
-      "concert"
+      "concert",
+      "symphony"
     ],
     "size": "M",
     "url": "https://boisemom.com/event/candlelight-tribute-to-adele/2027-01-09/",
@@ -36984,6 +37091,11 @@
         "name": "boise-mom",
         "url": "https://boisemom.com/event/candlelight-tribute-to-adele/2027-01-09/",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/candlelight---a-tribute-to-adele-tickets-boise-egyptian-theatre---id-1-9-2027--concerts-classical/production/7604888",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -36997,6 +37109,7 @@
     "city": "Boise",
     "category": "performing-arts",
     "tags": [
+      "concert",
       "musical"
     ],
     "size": "M",
@@ -37006,6 +37119,33 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/s2f2863350d2",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/broadway-rave-tickets-boise-shrine-social-club-1-9-2027/production/7884891",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "74950a3942d8",
+    "title": "Kawaii Rave",
+    "start": "2027-01-09T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/kawaii-rave-tickets-boise-treefort-music-hall-1-9-2027/production/7898689",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/kawaii-rave-tickets-boise-treefort-music-hall-1-9-2027/production/7898689",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -39034,6 +39174,7 @@
     "city": "Boise",
     "category": "sports",
     "tags": [
+      "college-sports",
       "hockey",
       "kids"
     ],
@@ -39045,6 +39186,11 @@
         "name": "idaho-central-arena",
         "url": "https://www.ticketmaster.com/boise-state-university-vs-university-of-boise-idaho-01-12-2027/event/1E006581B726638D",
         "fetchedAt": "2026-12-04T07:04:20Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-state-broncos-mens-hockey-tickets-idaho-central-arena-1-12-2027/production/7983770",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -41184,6 +41330,28 @@
     ]
   },
   {
+    "id": "44dc01902775",
+    "title": "Wyatt Cote",
+    "start": "2027-01-14T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/wyatt-cote-tickets-boise-the-comedy-lounge---boise-1-14-2027--theater-comedy/production/7834975",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/wyatt-cote-tickets-boise-the-comedy-lounge---boise-1-14-2027--theater-comedy/production/7834975",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "a04dd3f0946a",
     "title": "Boise Women's Singing Meetup",
     "start": "2027-01-14T19:00:00-07:00",
@@ -41949,7 +42117,10 @@
     "venueKey": "boise-little-theater",
     "city": "Boise",
     "category": "performing-arts",
-    "tags": [],
+    "tags": [
+      "musical",
+      "theater"
+    ],
     "size": "M",
     "url": "https://www.ticketmaster.com/event/Z7r9jZ1A704qg",
     "sources": [
@@ -41957,6 +42128,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A704qg",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-shark-is-broken-tickets-boise-boise-little-theater-1-15-2027/production/7009796",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -42003,6 +42179,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/hells-belles-boise-idaho-01-15-2027/event/1E006565A40737DB",
         "fetchedAt": "2026-11-11T00:10:09Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/hells-belles---all-female-tribute-to-ac-dc-tickets-boise-knitting-factory-concert-house-boise-1-15-2027--concerts-rock/production/7848674",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -42646,6 +42827,28 @@
     ]
   },
   {
+    "id": "8cb16271d68d",
+    "title": "Jamie Lissow",
+    "start": "2027-01-16T18:00:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/jamie-lissow-tickets-boise-egyptian-theatre---id-1-16-2027--theater-comedy/production/7055186",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/jamie-lissow-tickets-boise-egyptian-theatre---id-1-16-2027--theater-comedy/production/7055186",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "1708dbcfe427",
     "title": "Anni Piper",
     "start": "2027-01-16T19:00:00-07:00",
@@ -42683,6 +42886,28 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/s2ada2f6f215",
         "fetchedAt": "2026-12-09T07:06:27Z"
+      }
+    ]
+  },
+  {
+    "id": "870852943fc6",
+    "title": "YDG",
+    "start": "2027-01-16T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/ydg-tickets-boise-treefort-music-hall-1-16-2027/production/7860164",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/ydg-tickets-boise-treefort-music-hall-1-16-2027/production/7860164",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -42754,6 +42979,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/wild-rumours-a-fleetwood-mac-knitting-factory-boise-tickets/14406394",
         "fetchedAt": "2026-11-11T04:05:13Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/wild-rumours---fleetwood-mac-tribute-tickets-boise-9th-st-parallel-at-knitting-factory-concert-house-boise-1-16-2027/production/7911839",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -42900,9 +43130,36 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/theresa-caputo-live-the-experience-boise-idaho-01-17-2027/event/1E0064A6B07AC87C",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/theresa-caputo-tickets-boise-morrison-center-1-17-2027/production/7051998",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-01-17T17:00:00-07:00"
+  },
+  {
+    "id": "591b2b4af5c1",
+    "title": "Lil Maru",
+    "start": "2027-01-17T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Colombia Event Center",
+    "venueKey": "colombia-event-center",
+    "city": "Caldwell",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/lil-maru-tickets-caldwell-colombia-event-center-1-17-2027/production/7713124",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/lil-maru-tickets-caldwell-colombia-event-center-1-17-2027/production/7713124",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
   },
   {
     "id": "41daf0dc98d6",
@@ -44104,6 +44361,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/the-legend-of-korra-in-concert-boise-idaho-01-19-2027/event/1E00650DF6100C58",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/legend-of-korra-tickets-boise-morrison-center-1-19-2027--theater-arts-and-theater/production/7310753",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-01-19T21:30:00-07:00"
@@ -45875,6 +46137,33 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/whitey-morgan-the-78s-boise-idaho-01-21-2027/event/1E00654DF332EC0B",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/whitey-morgan-tickets-boise-knitting-factory-concert-house-boise-1-21-2027--concerts-country-and-folk/production/7706400",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "8aff10a62330",
+    "title": "AJ McLean",
+    "start": "2027-01-21T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/aj-mclean-tickets-boise-treefort-music-hall-1-21-2027--concerts-pop/production/7637253",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/aj-mclean-tickets-boise-treefort-music-hall-1-21-2027--concerts-pop/production/7637253",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -46396,6 +46685,28 @@
     ]
   },
   {
+    "id": "3a0a58e695b2",
+    "title": "Jeffrey Keller",
+    "start": "2027-01-22T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/jeffrey-keller-tickets-boise-the-comedy-lounge---boise-1-22-2027--theater-comedy/production/7834985",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/jeffrey-keller-tickets-boise-the-comedy-lounge---boise-1-22-2027--theater-comedy/production/7834985",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "ba98ad44965f",
     "title": "Idaho Shorts Showcase",
     "start": "2027-01-22T19:00:00-07:00",
@@ -46462,6 +46773,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/ryan-hamilton-making-good-time-boise-idaho-01-22-2027/event/1E0064EF82CA3C9B",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/ryan-hamilton-tickets-boise-morrison-center-1-22-2027/production/7337772",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-01-22T21:00:00-07:00"
@@ -46507,6 +46823,28 @@
         "name": "idaho-steelheads",
         "url": "https://idahosteelheads.com/games/2027/01/22/wichita-thunder",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "98e9bd59b3ad",
+    "title": "Atmosphere",
+    "start": "2027-01-22T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Knitting Factory",
+    "venueKey": "knitting-factory",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "L",
+    "url": "https://www.vividseats.com/atmosphere-tickets-boise-knitting-factory-concert-house-boise-1-22-2027--concerts-rap-hip-hop/production/7588969",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/atmosphere-tickets-boise-knitting-factory-concert-house-boise-1-22-2027--concerts-rap-hip-hop/production/7588969",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -47393,6 +47731,28 @@
     ]
   },
   {
+    "id": "a47b140b687e",
+    "title": "Ian Bagg",
+    "start": "2027-01-24T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/ian-bagg-tickets-boise-egyptian-theatre---id-1-24-2027/production/7769949",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/ian-bagg-tickets-boise-egyptian-theatre---id-1-24-2027/production/7769949",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "2372f913d09a",
     "title": "$NOT - High + Risk Tour",
     "start": "2027-01-24T20:00:00-07:00",
@@ -47418,6 +47778,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/not-high-knitting-factory-boise-tickets/15079563",
         "fetchedAt": "2026-12-02T07:11:45Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/snot---rapper-tickets-boise-knitting-factory-concert-house-boise-1-24-2027/production/7962245",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -48947,6 +49312,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/broadway-in-boise-presents-mrs-doubtfire-boise-idaho-01-26-2027/event/1E006458C468C9C5",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/mrs-doubtfire-tickets-boise-morrison-center-1-26-2027--theater-musical/production/6851542",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-01-26T21:35:00-07:00"
@@ -49771,6 +50141,11 @@
         "name": "idaho-central-arena",
         "url": "https://www.ticketmaster.com/2027-warriorechl-all-star-classic-boise-idaho-01-27-2027/event/1E00655D9B6F48CC",
         "fetchedAt": "2026-11-04T06:01:16Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/echl-all-star-classic-tickets-idaho-central-arena-1-27-2027/production/7806521",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -50623,6 +50998,52 @@
     ]
   },
   {
+    "id": "36d9b67e36e0",
+    "title": "Disney's Finding Nemo The Family Musical",
+    "start": "2027-01-28T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Music Theatre of Idaho",
+    "venueKey": "music-theatre-of-idaho",
+    "city": "Nampa",
+    "category": "performing-arts",
+    "tags": [
+      "musical",
+      "theater"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/finding-nemo---the-musical-tickets-nampa-music-theatre-of-idaho-1-28-2027--theater-musical/production/7976641",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/finding-nemo---the-musical-tickets-nampa-music-theatre-of-idaho-1-28-2027--theater-musical/production/7976641",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "62bedf37293f",
+    "title": "Finding Nemo - The Musical",
+    "start": "2027-01-28T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Nampa Civic Center",
+    "venueKey": "nampa-civic-center",
+    "city": "Nampa",
+    "category": "performing-arts",
+    "tags": [
+      "musical",
+      "theater"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/finding-nemo---the-musical-tickets-nampa-nampa-civic-center-1-28-2027/production/7769537",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/finding-nemo---the-musical-tickets-nampa-nampa-civic-center-1-28-2027/production/7769537",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "b22c2a894c04",
     "title": "Aaron Golay & The Original Sin",
     "start": "2027-01-28T20:00:00-07:00",
@@ -50847,6 +51268,28 @@
     ]
   },
   {
+    "id": "9746ca976932",
+    "title": "John Craigie",
+    "start": "2027-01-29T12:00:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/john-craigie-tickets-boise-egyptian-theatre---id-1-29-2027/production/7597439",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/john-craigie-tickets-boise-egyptian-theatre---id-1-29-2027/production/7597439",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "72a382034138",
     "title": "Top Hat Studio's Collaborative Theater Club",
     "start": "2027-01-29T13:00:00-07:00",
@@ -51019,6 +51462,28 @@
     "end": "2027-01-29T21:35:00-07:00"
   },
   {
+    "id": "96eff9bfc7ff",
+    "title": "Rudy Pavich",
+    "start": "2027-01-29T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/rudy-pavich-tickets-boise-the-comedy-lounge---boise-1-29-2027--theater-comedy/production/7834999",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/rudy-pavich-tickets-boise-the-comedy-lounge---boise-1-29-2027--theater-comedy/production/7834999",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "e692255eba69",
     "title": "Pro Skijor",
     "start": "2027-01-29T19:00:00-07:00",
@@ -51142,6 +51607,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/fooz-fighters-knitting-factory-boise-tickets/15080583",
         "fetchedAt": "2026-12-10T07:06:46Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/fooz-fighters---foo-fighters-tribute-tickets-boise-knitting-factory-concert-house-boise-1-29-2027--concerts-rock/production/8027177",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -51188,6 +51658,28 @@
     ]
   },
   {
+    "id": "7791950ab1ac",
+    "title": "HOL!",
+    "start": "2027-01-29T20:30:00-07:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/hol---dj-tickets-boise-treefort-music-hall-1-29-2027--concerts-dance-electronica/production/7914067",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/hol---dj-tickets-boise-treefort-music-hall-1-29-2027--concerts-dance-electronica/production/7914067",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "1f5988ac365a",
     "title": "Adult Night: Here Be Dragons",
     "start": "2027-01-30",
@@ -51205,7 +51697,8 @@
         "url": "https://www.dcidaho.org/events/event",
         "fetchedAt": "2026-12-11T07:06:34Z"
       }
-    ]
+    ],
+    "linkBroken": true
   },
   {
     "id": "359d21d3c0b5",
@@ -53217,7 +53710,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/a1473584cc59",
     "sources": [
@@ -53225,6 +53720,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/a1473584cc59",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/twin-fin-tickets-boise-shrine-social-club-2-2-2027--concerts-rock/production/7571246",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -53254,6 +53754,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/the-piano-guys-boise-idaho-02-02-2027/event/1E006538B2E1B984",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-piano-guys-tickets-boise-morrison-center-2-2-2027/production/7625166",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-02-02T21:00:00-07:00"
@@ -53906,6 +54411,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/family-spotlight-series-magic-of-jen-boise-idaho-02-03-2027/event/1E006503AD97A926",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/jen-kramer-tickets-boise-morrison-center-2-3-2027/production/7604535",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "costTier": "$",
@@ -54737,6 +55247,50 @@
     ]
   },
   {
+    "id": "f835b0fdfab7",
+    "title": "Robert Baril",
+    "start": "2027-02-04T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/robert-baril-tickets-boise-the-comedy-lounge---boise-2-4-2027--theater-comedy/production/7835007",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/robert-baril-tickets-boise-the-comedy-lounge---boise-2-4-2027--theater-comedy/production/7835007",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "804e80de45a2",
+    "title": "10 Minute Play Festival",
+    "start": "2027-02-04T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Boise Little Theater",
+    "venueKey": "boise-little-theater",
+    "city": "Boise",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/10-minute-play-festival-tickets-boise-boise-little-theater-2-4-2027--theater-arts-and-theater/production/7522928",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/10-minute-play-festival-tickets-boise-boise-little-theater-2-4-2027--theater-arts-and-theater/production/7522928",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "d5a00494cb6a",
     "title": "Jason Cheny",
     "start": "2027-02-04T20:00:00-07:00",
@@ -54755,6 +55309,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/jason-cheny-boise-idaho-02-04-2027/event/1E00654DD76FC10A",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/jason-cheny-tickets-boise-knitting-factory-concert-house-boise-2-4-2027/production/7714322",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -55192,9 +55751,36 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/kpop-superstars-boise-idaho-02-05-2027/event/1E006571E2B8AF3C",
         "fetchedAt": "2026-11-21T07:04:33Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/kpop-superstars-tickets-boise-morrison-center-2-5-2027/production/7912577",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-02-05T20:30:00-07:00"
+  },
+  {
+    "id": "d55fe3a33821",
+    "title": "The Jazz Room - A Journey to the Heart of New Orleans",
+    "start": "2027-02-05T18:30:00-07:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/the-jazz-room---a-journey-to-the-heart-of-new-orleans-tickets-boise-the-comedy-lounge---boise-2-5-2027--concerts-blues-and-jazz/production/7555201",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-jazz-room---a-journey-to-the-heart-of-new-orleans-tickets-boise-the-comedy-lounge---boise-2-5-2027--concerts-blues-and-jazz/production/7555201",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
   },
   {
     "id": "0b6e9d0934ea",
@@ -55238,6 +55824,11 @@
         "name": "extramile-arena",
         "url": "https://www.ticketmaster.com/harlem-globetrotters-rivalry-tour-presented-by-boise-idaho-02-05-2027/event/1E006563BCF34646",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/harlem-globetrotters-tickets-extramile-arena-2-5-2027/production/7826664",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -55431,6 +56022,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/rare-americans-naethan-apollo-knitting-factory-boise-tickets/14357004",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/rare-americans-tickets-boise-knitting-factory-concert-house-boise-2-5-2027--concerts-rock/production/7700608",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -56062,6 +56658,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/broadway-in-boise-presents-mark-twain-boise-idaho-02-06-2027/event/1E00646D885A5916",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/mark-twain-tonight-tickets-boise-morrison-center-2-6-2027/production/7007837",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-02-06T20:30:00-07:00"
@@ -56160,6 +56761,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/red-not-chili-peppers-boise-idaho-02-06-2027/event/1E00654E94444F65",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/red-not-chili-peppers---a-tribute-to-red-hot-chili-peppers-tickets-boise-knitting-factory-concert-house-boise-2-6-2027/production/7712326",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -56329,6 +56935,28 @@
         "name": "boise-mom",
         "url": "https://boisemom.com/event/indian-creek-plaza-ice-skating-7/2027-02-07/",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "c9bd355c561e",
+    "title": "Taylor Tomlinson",
+    "start": "2027-02-07T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Morrison Center for the Performing Arts",
+    "venueKey": "morrison-center-for-the-performing-arts",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "L",
+    "url": "https://www.vividseats.com/taylor-tomlinson-tickets-boise-morrison-center-2-7-2027--theater-comedy/production/7557999",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/taylor-tomlinson-tickets-boise-morrison-center-2-7-2027--theater-comedy/production/7557999",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -57694,6 +58322,29 @@
     ]
   },
   {
+    "id": "2648315f5d30",
+    "title": "Keola Beamer and Henry Kapono",
+    "start": "2027-02-09T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert",
+      "symphony"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/keola-beamer-tickets-boise-egyptian-theatre---id-2-9-2027--concerts-classical/production/7932988",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/keola-beamer-tickets-boise-egyptian-theatre---id-2-9-2027--concerts-classical/production/7932988",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "66e40156670b",
     "title": "The Cabin Presents 25th U.S. Poet Laureate - Arthur Sze",
     "start": "2027-02-09T19:00:00-07:00",
@@ -58570,6 +59221,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7a-3",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/little-stranger-tickets-boise-treefort-music-hall-2-10-2027/production/7703534",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -59259,6 +59915,28 @@
     ]
   },
   {
+    "id": "a4aa1fda11a0",
+    "title": "Jim Perry",
+    "start": "2027-02-11T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/jim-perry-tickets-boise-the-comedy-lounge---boise-2-11-2027--theater-comedy/production/7835023",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/jim-perry-tickets-boise-the-comedy-lounge---boise-2-11-2027--theater-comedy/production/7835023",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "aea92fb5866e",
     "title": "Northwest Nazarene University Men's Basketball vs Simon Fraser",
     "start": "2027-02-11T19:00:00-07:00",
@@ -59752,6 +60430,26 @@
     ]
   },
   {
+    "id": "95625062ba5c",
+    "title": "The Redeemer",
+    "start": "2027-02-12T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Swayne Auditorium at Northwest Nazarene University",
+    "venueKey": "swayne-auditorium-at-northwest-nazarene-university",
+    "city": "Nampa",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/the-redeemer-tickets-nampa-swayne-auditorium-at-northwest-nazarene-university-2-12-2027--theater-arts-and-theater/production/7699590",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-redeemer-tickets-nampa-swayne-auditorium-at-northwest-nazarene-university-2-12-2027--theater-arts-and-theater/production/7699590",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "2928871e6413",
     "title": "Karoake Friday",
     "start": "2027-02-12T20:00:00-07:00",
@@ -59799,6 +60497,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/tim-montana-entire-9th-st-parallel-at-knitting-tickets/14377984",
         "fetchedAt": "2026-11-11T04:05:13Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/tim-montana-tickets-boise-knitting-factory-concert-house-boise-2-12-2027--concerts-country-and-folk/production/7710951",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -60586,6 +61289,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/super-future-schmux-9th-st-parallel-at-knitting-tickets/15066713",
         "fetchedAt": "2026-12-04T07:04:20Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/super-future-tickets-boise-9th-st-parallel-at-knitting-factory-concert-house-boise-2-13-2027/production/7989879",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -60609,6 +61317,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/greylan-james-boise-idaho-02-13-2027/event/1E0065700A528AD7",
         "fetchedAt": "2026-11-18T07:05:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/greylan-james-tickets-boise-treefort-music-hall-2-13-2027/production/7887141",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -62295,6 +63008,26 @@
     ]
   },
   {
+    "id": "799a6c98081e",
+    "title": "Andrea Gibsons Love letter From the Afterlife",
+    "start": "2027-02-17T18:30:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/andrea-gibsons-love-letter-from-the-afterlife-tickets-boise-egyptian-theatre---id-2-17-2027--theater-arts-and-theater/production/7918038",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/andrea-gibsons-love-letter-from-the-afterlife-tickets-boise-egyptian-theatre---id-2-17-2027--theater-arts-and-theater/production/7918038",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "90b05b4725f1",
     "title": "Adults NoGi",
     "start": "2027-02-17T18:30:00-07:00",
@@ -62367,6 +63100,7 @@
     "city": "Boise",
     "category": "performing-arts",
     "tags": [
+      "concert",
       "symphony"
     ],
     "size": "L",
@@ -62377,6 +63111,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/boise-state-university-music-dept-symphony-boise-idaho-02-17-2027/event/1E006506D1B91635",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-state-university-department-of-music-tickets-boise-morrison-center-2-17-2027/production/7427146",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -62991,6 +63730,11 @@
         "name": "egyptian-theatre",
         "url": "https://www.ticketmaster.com/mania-the-abba-tribute-boise-idaho-02-18-2027/event/1E0064E67A3B2AF1",
         "fetchedAt": "2026-11-04T06:01:16Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/mania---the-abba-tribute-tickets-boise-egyptian-theatre---id-2-18-2027/production/7262923",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -63366,6 +64110,28 @@
     ]
   },
   {
+    "id": "393d6e38adac",
+    "title": "Michael Longfellow",
+    "start": "2027-02-19T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/michael-longfellow-tickets-boise-the-comedy-lounge---boise-2-19-2027--theater-comedy/production/7835047",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/michael-longfellow-tickets-boise-the-comedy-lounge---boise-2-19-2027--theater-comedy/production/7835047",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "82fd8b4827c7",
     "title": "AMOR y EXITOS",
     "start": "2027-02-19T19:00:00-07:00",
@@ -63497,6 +64263,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/zoso-the-ultimate-led-zeppelin-experience-boise-idaho-02-19-2027/event/1E006579BE714E0B",
         "fetchedAt": "2026-12-03T07:12:35Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/zoso---the-ultimate-led-zeppelin-experience-tickets-boise-knitting-factory-concert-house-boise-2-19-2027/production/7980137",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -64048,6 +64819,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/zingara-the-aliens-are-making-sounds-boise-idaho-02-20-2027/event/1E00654F3EA65579",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/zingara-tickets-boise-knitting-factory-concert-house-boise-2-20-2027/production/7758199",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -64173,6 +64949,28 @@
     ]
   },
   {
+    "id": "9f42e9d40a1f",
+    "title": "The Highwayman",
+    "start": "2027-02-21T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Nampa Civic Center",
+    "venueKey": "nampa-civic-center",
+    "city": "Nampa",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/the-highwayman-show-tickets-nampa-nampa-civic-center-2-21-2027--concerts-country-and-folk/production/7973688",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-highwayman-show-tickets-nampa-nampa-civic-center-2-21-2027--concerts-country-and-folk/production/7973688",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "df80e13c1ac0",
     "title": "CODEFENDANTS",
     "start": "2027-02-21T19:00:00-07:00",
@@ -64181,7 +64979,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/n29dc25813fe",
     "sources": [
@@ -64189,6 +64989,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/n29dc25813fe",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/codefendants-tickets-boise-shrine-social-club-2-21-2027--concerts-rock/production/7776671",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -65281,7 +66086,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/gbd55a796522",
     "sources": [
@@ -65289,6 +66096,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/gbd55a796522",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/eddie-9v-tickets-boise-shrine-social-club-2-23-2027--concerts-rock/production/7665977",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -65317,6 +66129,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/a-conversation-with-pete-buttigieg-boise-idaho-02-23-2027/event/1E006581B0645C65",
         "fetchedAt": "2026-12-10T07:06:46Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/pete-buttigieg-tickets-boise-morrison-center-2-23-2027/production/8007927",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "costTier": "$$",
@@ -66347,7 +67164,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/Je207445bcb2",
     "sources": [
@@ -66355,6 +67174,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/Je207445bcb2",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/marian-hill-tickets-boise-shrine-social-club-2-25-2027--concerts-pop/production/7566770",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -66449,6 +67273,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/kream-knitting-factory-boise-tickets/14383884",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/kream-tickets-boise-knitting-factory-concert-house-boise-2-25-2027--concerts-dance-electronica/production/7728951",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -66838,7 +67667,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/s2ce2b511565",
     "sources": [
@@ -66846,6 +67677,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/s2ce2b511565",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/caskets-tickets-boise-shrine-social-club-2-26-2027/production/7806555",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -66918,6 +67754,28 @@
     ]
   },
   {
+    "id": "340b34d23c89",
+    "title": "Opera Idaho - Pagliacci",
+    "start": "2027-02-26T19:30:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "symphony"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/opera-idaho-tickets-boise-egyptian-theatre---id-2-26-2027--theater-opera/production/7604896",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/opera-idaho-tickets-boise-egyptian-theatre---id-2-26-2027--theater-opera/production/7604896",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "e9258ed34a00",
     "title": "A Crazy Little Cafe Called Love",
     "start": "2027-02-26T19:30:00-07:00",
@@ -66934,6 +67792,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OON",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/a-crazy-little-cafe-called-love-tickets-boise-boise-little-theater-2-26-2027/production/7009820",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -66962,6 +67825,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/gary-owen-no-hard-feelings-tour-boise-idaho-02-26-2027/event/1E006546A9EE7D3A",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/gary-owen-tickets-boise-morrison-center-2-26-2027/production/7729745",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-02-26T22:00:00-07:00"
@@ -66985,6 +67853,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/dustin-nickerson-boise-idaho-02-26-2027/event/1E00651FF743EB33",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/dustin-nickerson-tickets-boise-knitting-factory-concert-house-boise-2-26-2027/production/7513056",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -67635,7 +68508,9 @@
     "venueKey": "morrison-center-for-the-performing-arts",
     "city": "Boise",
     "category": "performing-arts",
-    "tags": [],
+    "tags": [
+      "comedy"
+    ],
     "size": "L",
     "url": "https://www.ticketmaster.com/jimmy-failla-boise-idaho-02-27-2027/event/1E0064F7F147AA79",
     "description": "-All seats are reserved. -Everyone through the door, regardless of age, requires a ticket. -Guests who arrive late will be seated at the discretion of Management. -The Morrison Center reserves the right to search all bags. -Clutches or purses no larger than 14×14 are permitted. -Large purses, tot...",
@@ -67649,6 +68524,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/jimmy-failla-boise-idaho-02-27-2027/event/1E0064F7F147AA79",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/jimmy-failla-tickets-boise-morrison-center-2-27-2027/production/7421183",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-02-27T21:30:00-07:00"
@@ -67672,6 +68552,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/lennon-stella-boise-idaho-02-27-2027/event/1E006582F6DABD18",
         "fetchedAt": "2026-12-05T07:04:10Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/lennon-stella-tickets-boise-knitting-factory-concert-house-boise-2-27-2027--concerts-country-and-folk/production/7983412",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -68846,7 +69731,9 @@
     "venueKey": "morrison-center-for-the-performing-arts",
     "city": "Boise",
     "category": "performing-arts",
-    "tags": [],
+    "tags": [
+      "dance"
+    ],
     "size": "L",
     "url": "https://www.ticketmaster.com/family-spotlight-series-collision-of-rhythm-boise-idaho-03-02-2027/event/1E006503AD9BA92C",
     "description": "-All seats are reserved. -Everyone through the door, regardless of age, requires a ticket. -Guests who arrive late will be seated at the discretion of Management. -The Morrison Center reserves the right to search all bags. -Clutches or purses no larger than 14×14 are permitted. -Large purses, tot...",
@@ -68860,6 +69747,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/family-spotlight-series-collision-of-rhythm-boise-idaho-03-02-2027/event/1E006503AD9BA92C",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/collision-of-rhythm-tickets-boise-morrison-center-3-2-2027/production/7597614",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-03-02T20:00:00-07:00"
@@ -68926,6 +69818,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/chvrches-live-2027-boise-idaho-03-02-2027/event/1E006554C90A55E1",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/chvrches-tickets-boise-knitting-factory-concert-house-boise-3-2-2027--concerts-pop/production/7736442",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -69455,6 +70352,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/blue-october-boise-idaho-03-03-2027/event/1E0064ABEDD1D125",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/blue-october-tickets-boise-knitting-factory-concert-house-boise-3-3-2027/production/7025345",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -70040,6 +70942,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/trampled-by-turtles-boise-idaho-03-04-2027/event/1E006565A60D3B03",
         "fetchedAt": "2026-11-11T00:10:09Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/trampled-by-turtles-tickets-boise-knitting-factory-concert-house-boise-3-4-2027/production/7845618",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -70483,6 +71390,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/henry-cho-its-what-i-do-boise-idaho-03-05-2027/event/1E0065379E858D42",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/henry-cho-tickets-boise-morrison-center-3-5-2027/production/7625128",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-03-05T22:00:00-07:00"
@@ -70976,7 +71888,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/xf7cdfcd2018",
     "sources": [
@@ -70984,6 +71898,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/xf7cdfcd2018",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/surfer-girl-tickets-boise-shrine-social-club-3-6-2027--concerts-rock/production/7628119",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -70996,7 +71915,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/J27cda121a59",
     "sources": [
@@ -71004,6 +71925,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/J27cda121a59",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/youth-fountain-tickets-boise-shrine-social-club-3-6-2027--concerts-alternative/production/7632053",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -71253,6 +72179,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAbJ6",
         "fetchedAt": "2026-11-21T07:04:33Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/cursive-tickets-boise-shrine-social-club-3-7-2027--concerts-rock/production/7889962",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -71265,7 +72196,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/xcc51e4cb4c9",
     "sources": [
@@ -71273,6 +72206,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/xcc51e4cb4c9",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/penelope-road-tickets-boise-shrine-social-club-3-7-2027/production/7768306",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -72376,6 +73314,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/the-price-is-right-live-on-boise-idaho-03-09-2027/event/1E00653DC6BFD96F",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-price-is-right-live-tickets-boise-morrison-center-3-9-2027/production/7664876",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -72905,6 +73848,28 @@
     ]
   },
   {
+    "id": "da8236c54b61",
+    "title": "Vincent Lima",
+    "start": "2027-03-10T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Neurolux",
+    "venueKey": "neurolux",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/vincent-lima-tickets-boise-neurolux-lounge-3-10-2027/production/7730937",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/vincent-lima-tickets-boise-neurolux-lounge-3-10-2027/production/7730937",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "fbf3238ab0eb",
     "title": "English Conversation Club",
     "start": "2027-03-10T18:30:00-07:00",
@@ -72997,6 +73962,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/chelsea-cutler-is-this-the-end-boise-idaho-03-10-2027/event/1E00653CE2001EB3",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/chelsea-cutler-tickets-boise-knitting-factory-concert-house-boise-3-10-2027/production/7637474",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -73285,6 +74255,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/nurse-john-against-medical-advice-readmitted-boise-idaho-03-11-2027/event/1E006562C9E66022",
         "fetchedAt": "2026-11-11T00:10:09Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/nurse-john-tickets-boise-morrison-center-3-11-2027/production/7842298",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-03-11T21:00:00-07:00"
@@ -73306,6 +74281,51 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OOY",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      }
+    ]
+  },
+  {
+    "id": "d976ad087728",
+    "title": "Black Jacket Symphony - Michael Jackson's Thriller",
+    "start": "2027-03-11T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Nampa Civic Center",
+    "venueKey": "nampa-civic-center",
+    "city": "Nampa",
+    "category": "music",
+    "tags": [
+      "concert",
+      "symphony"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/black-jacket-symphony-tickets-nampa-nampa-civic-center-3-11-2027/production/7446916",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/black-jacket-symphony-tickets-nampa-nampa-civic-center-3-11-2027/production/7446916",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "2d603006950e",
+    "title": "Matisyahu",
+    "start": "2027-03-11T20:00:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/matisyahu-tickets-boise-egyptian-theatre---id-3-11-2027/production/8008316",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/matisyahu-tickets-boise-egyptian-theatre---id-3-11-2027/production/8008316",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -73654,6 +74674,28 @@
     ]
   },
   {
+    "id": "5699da6240fe",
+    "title": "Karen Rontowski",
+    "start": "2027-03-12T18:30:00-07:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/karen-rontowski-tickets-boise-the-comedy-lounge---boise-3-12-2027--theater-comedy/production/7835033",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/karen-rontowski-tickets-boise-the-comedy-lounge---boise-3-12-2027--theater-comedy/production/7835033",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "895f9b0ddf83",
     "title": "Chamber",
     "start": "2027-03-12T18:30:00-07:00",
@@ -73670,6 +74712,28 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/tc5db49de77d",
         "fetchedAt": "2026-12-10T07:06:46Z"
+      }
+    ]
+  },
+  {
+    "id": "3262f1f2c596",
+    "title": "The Lemonheads",
+    "start": "2027-03-12T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/the-lemonheads-tickets-boise-treefort-music-hall-3-12-2027--concerts-rock/production/7561092",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-lemonheads-tickets-boise-treefort-music-hall-3-12-2027--concerts-rock/production/7561092",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -73809,6 +74873,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/graham-barham-hunt-pipkin-9th-st-parallel-at-knitting-tickets/14325004",
         "fetchedAt": "2026-12-02T07:11:45Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/graham-barham-tickets-boise-9th-st-parallel-at-knitting-factory-concert-house-boise-3-12-2027/production/7594928",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -73832,6 +74901,11 @@
         "name": "extramile-arena",
         "url": "https://www.ticketmaster.com/garth-brooks-blame-it-all-on-boise-idaho-03-12-2027/event/1E006581E1988716",
         "fetchedAt": "2026-12-03T07:12:35Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/garth-brooks-tickets-boise-extramile-arena-3-12-2027--concerts-country-and-folk/production/7961975",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -74114,6 +75188,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Mq8",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/noah-gundersen-tickets-boise-neurolux-lounge-3-13-2027/production/7857265",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -74126,7 +75205,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/f972aa998779",
     "sources": [
@@ -74134,6 +75215,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/f972aa998779",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/bo-staloch-tickets-boise-shrine-social-club-3-13-2027--concerts-alternative/production/7594026",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -74147,6 +75233,7 @@
     "city": "Boise",
     "category": "performing-arts",
     "tags": [
+      "comedy",
       "kids"
     ],
     "size": "L",
@@ -74162,6 +75249,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/justin-willman-one-for-the-ages-boise-idaho-03-13-2027/event/1E006529BB678F9C",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/justin-willman-tickets-boise-morrison-center-3-13-2027/production/7592582",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-03-13T21:00:00-07:00"
@@ -74209,6 +75301,11 @@
         "name": "egyptian-theatre",
         "url": "https://www.ticketmaster.com/alfred-robles-vatos-with-gatos-boise-idaho-03-13-2027/event/1E006569CDDB5B2F",
         "fetchedAt": "2026-11-12T07:04:44Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/alfred-robles-tickets-boise-egyptian-theatre---id-3-13-2027/production/7855171",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -74231,6 +75328,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/frank-turner-the-sleeping-souls-last-boise-idaho-03-13-2027/event/1E00655ADD1F6D9D",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/frank-turner-tickets-boise-knitting-factory-concert-house-boise-3-13-2027--concerts-country-and-folk/production/7761767",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -74396,6 +75498,11 @@
         "name": "egyptian-theatre",
         "url": "https://www.ticketmaster.com/peter-antoniou-brain-teaser-boise-idaho-03-14-2027/event/1E006539FA525BC7",
         "fetchedAt": "2026-11-04T06:01:16Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/peter-antoniou-tickets-boise-egyptian-theatre---id-3-14-2027/production/7620581",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -74418,6 +75525,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/braxton-keith-boise-idaho-03-14-2027/event/1E0065310A440D89",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/braxton-keith-tickets-boise-knitting-factory-concert-house-boise-3-14-2027--concerts-country-and-folk/production/7587777",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -74583,6 +75695,28 @@
         "name": "star-chamber",
         "url": "https://staridahochamber.com/events/details/the-dirt-on-gardening-star-library-03-15-2027-1190",
         "fetchedAt": "2026-11-08T23:01:49Z"
+      }
+    ]
+  },
+  {
+    "id": "bfbe2036afc3",
+    "title": "Grace Potter and The Trespassers",
+    "start": "2027-03-16T00:00:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/grace-potter-tickets-boise-treefort-music-hall-3-16-2027/production/7848957",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/grace-potter-tickets-boise-treefort-music-hall-3-16-2027/production/7848957",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -74788,6 +75922,7 @@
     "city": "Boise",
     "category": "music",
     "tags": [
+      "comedy",
       "concert"
     ],
     "size": "L",
@@ -74803,6 +75938,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/bryce-crawford-not-your-average-jesus-boise-idaho-03-16-2027/event/1E00655DE7969C84",
         "fetchedAt": "2026-11-09T20:49:46Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/bryce-crawford-tickets-boise-morrison-center-3-16-2027/production/7835506",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-03-16T21:00:00-06:00"
@@ -74816,7 +75956,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/Jfcd5ec36c23",
     "sources": [
@@ -74824,6 +75966,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/Jfcd5ec36c23",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/hans-williams-tickets-boise-shrine-social-club-3-16-2027--concerts-pop/production/7661705",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -74960,6 +76107,28 @@
         "name": "star-chamber",
         "url": "https://staridahochamber.com/events/details/adults-nogi-west-idaho-brazilian-jiu-jitsu-03-17-2027-4635",
         "fetchedAt": "2026-11-10T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "c4c77e10e48e",
+    "title": "Grateful Shred",
+    "start": "2027-03-17T18:30:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/grateful-shred-tickets-boise-treefort-music-hall-3-17-2027/production/7893416",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/grateful-shred-tickets-boise-treefort-music-hall-3-17-2027/production/7893416",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -75245,6 +76414,28 @@
     ]
   },
   {
+    "id": "67f85814dd54",
+    "title": "Yoke Lore",
+    "start": "2027-03-18T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/yoke-lore-tickets-boise-treefort-music-hall-3-18-2027/production/7961671",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/yoke-lore-tickets-boise-treefort-music-hall-3-18-2027/production/7961671",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "93f34f8bb0b7",
     "title": "The Women of Lockerbie",
     "start": "2027-03-18T19:30:00-06:00",
@@ -75261,6 +76452,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OOS",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-women-of-lockerbie-tickets-boise-boise-little-theater-3-18-2027--theater-arts-and-theater/production/7522944",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -75290,6 +76486,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/daniel-donatos-cosmic-country-knitting-factory-boise-tickets/14381624",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/daniel-donato-tickets-boise-knitting-factory-concert-house-boise-3-18-2027--concerts-country-and-folk/production/7728709",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -75444,6 +76645,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvwvO",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/monster-jam-tickets-ford-idaho-center-arena-3-19-2027/production/7544010",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -75539,6 +76745,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/micky-the-motorcars-ryan-knitting-factory-boise-tickets/14391384",
         "fetchedAt": "2026-11-20T07:04:43Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/micky-and-the-motorcars-tickets-boise-knitting-factory-concert-house-boise-3-19-2027/production/7799815",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -75841,6 +77052,26 @@
     ]
   },
   {
+    "id": "1b7b4328046b",
+    "title": "JK Live",
+    "start": "2027-03-20T15:00:00-06:00",
+    "allDay": false,
+    "venue": "Nampa Civic Center",
+    "venueKey": "nampa-civic-center",
+    "city": "Nampa",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/jk-live-tickets-nampa-nampa-civic-center-3-20-2027--theater-other-theater/production/7973692",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/jk-live-tickets-nampa-nampa-civic-center-3-20-2027--theater-other-theater/production/7973692",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "d9f5e9e4fd5c",
     "title": "Victor Jones",
     "start": "2027-03-20T19:00:00-06:00",
@@ -75923,6 +77154,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/young-dubliners-boise-idaho-03-20-2027/event/1E00654D190373CD",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/young-dubliners-tickets-boise-knitting-factory-concert-house-boise-3-20-2027--concerts-pop/production/7741105",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -76031,7 +77267,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/L4c9fd354822",
     "sources": [
@@ -76039,6 +77277,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/L4c9fd354822",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/kashd-out-tickets-boise-shrine-social-club-3-21-2027--concerts-reggae/production/7707416",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -76062,6 +77305,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/wheeler-walker-jr-pullin-out-the-boise-idaho-03-21-2027/event/1E0064C495256B88",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/wheeler-walker-jr-tickets-boise-treefort-music-hall-3-21-2027/production/7133079",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -76084,6 +77332,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/southall-hills-and-valleys-tour-boise-idaho-03-21-2027/event/1E006570CF995C16",
         "fetchedAt": "2026-11-19T07:04:58Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/southall-tickets-boise-knitting-factory-concert-house-boise-3-21-2027--concerts-rock/production/7895290",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -76107,6 +77360,11 @@
         "name": "egyptian-theatre",
         "url": "https://www.ticketmaster.com/buena-vista-orchestra-boise-idaho-03-21-2027/event/1E006546F5B4EC31",
         "fetchedAt": "2026-11-04T06:01:16Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/buena-vista-orchestra-tickets-boise-egyptian-theatre---id-3-21-2027/production/7724146",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -76334,7 +77592,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/G5fb0217e09a",
     "sources": [
@@ -76342,6 +77602,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/G5fb0217e09a",
         "fetchedAt": "2026-12-02T07:11:45Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/rev3rent-tickets-boise-shrine-social-club-3-22-2027--concerts-hard-rock/production/7955684",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -76719,6 +77984,26 @@
     "end": "2027-03-23T20:30:00-06:00"
   },
   {
+    "id": "ebd59a42c476",
+    "title": "Mystery Science Theater 3000 Live",
+    "start": "2027-03-23T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Morrison Center for the Performing Arts",
+    "venueKey": "morrison-center-for-the-performing-arts",
+    "city": "Boise",
+    "category": "music",
+    "tags": [],
+    "size": "L",
+    "url": "https://www.vividseats.com/mystery-science-theater-3000-live-tickets-boise-morrison-center-3-23-2027/production/7887177",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/mystery-science-theater-3000-live-tickets-boise-morrison-center-3-23-2027/production/7887177",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "ee4eb93dab0b",
     "title": "Play With Me!",
     "start": "2027-03-24T09:30:00-06:00",
@@ -76989,6 +78274,11 @@
         "name": "extramile-arena",
         "url": "https://www.ticketmaster.com/staind-break-the-cycle-25th-anniversary-boise-idaho-03-24-2027/event/1E00653E84B94351",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/staind-tickets-boise-extramile-arena-3-24-2027/production/7658945",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -77060,6 +78350,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/grieves-out-cold-9th-st-parallel-at-knitting-tickets/14425514",
         "fetchedAt": "2026-11-11T04:05:13Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/grieves-tickets-boise-9th-st-parallel-at-knitting-factory-concert-house-boise-3-24-2027/production/7839879",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -77370,6 +78665,28 @@
     ]
   },
   {
+    "id": "12bd88972823",
+    "title": "The Not So Secret Lives of Ex Mormon Guys",
+    "start": "2027-03-25T19:00:00-06:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/the-not-so-secret-lives-of-ex-mormon-guys-tickets-boise-the-comedy-lounge---boise-3-25-2027--theater-comedy/production/7835264",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-not-so-secret-lives-of-ex-mormon-guys-tickets-boise-the-comedy-lounge---boise-3-25-2027--theater-comedy/production/7835264",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "96b2bb29f1b9",
     "title": "Cory Branan",
     "start": "2027-03-25T19:00:00-06:00",
@@ -77386,6 +78703,29 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/O8e14220f17e",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      }
+    ]
+  },
+  {
+    "id": "33eecfddc7b4",
+    "title": "Matilda - The Musical",
+    "start": "2027-03-25T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Nampa Civic Center",
+    "venueKey": "nampa-civic-center",
+    "city": "Nampa",
+    "category": "performing-arts",
+    "tags": [
+      "musical",
+      "theater"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/matilda---the-musical-tickets-nampa-nampa-civic-center-3-25-2027/production/7767906",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/matilda---the-musical-tickets-nampa-nampa-civic-center-3-25-2027/production/7767906",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -77414,6 +78754,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/rickshaw-billies-burger-patrol-neurolux-lounge-tickets/14449574",
         "fetchedAt": "2026-11-19T07:04:58Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/rickshaw-billies-burger-patrol-tickets-boise-neurolux-lounge-3-25-2027/production/7904754",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -77721,6 +79066,50 @@
     ]
   },
   {
+    "id": "1d1917ae7d34",
+    "title": "Swan Lake",
+    "start": "2027-03-26T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Jewett Auditorium",
+    "venueKey": "jewett-auditorium",
+    "city": "Caldwell",
+    "category": "performing-arts",
+    "tags": [
+      "dance"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/swan-lake-tickets-caldwell-jewett-auditorium-3-26-2027/production/7875859",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/swan-lake-tickets-caldwell-jewett-auditorium-3-26-2027/production/7875859",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "a0c8e5a0d523",
+    "title": "Liquid Stranger",
+    "start": "2027-03-26T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/liquid-stranger-tickets-boise-treefort-music-hall-3-26-2027/production/7807276",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/liquid-stranger-tickets-boise-treefort-music-hall-3-26-2027/production/7807276",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "a1e07c5e6104",
     "title": "Karoake Friday",
     "start": "2027-03-26T20:00:00-06:00",
@@ -77768,6 +79157,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/cyclops-sportmode-knitting-factory-boise-tickets/14365044",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/cyclops---dj-keith-palmieri-tickets-boise-knitting-factory-concert-house-boise-3-26-2027/production/7709534",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -78125,6 +79519,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/the-elovaters-shark-belly-motel-tour-boise-idaho-03-27-2027/event/1E00653EA77985AD",
         "fetchedAt": "2026-12-04T07:04:20Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-elovaters-tickets-boise-knitting-factory-concert-house-boise-3-27-2027/production/7659846",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -78147,6 +79546,11 @@
         "name": "extramile-arena",
         "url": "https://www.ticketmaster.com/greta-van-fleet-into-the-beginning-boise-idaho-03-27-2027/event/1E00654194226422",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/greta-van-fleet-tickets-boise-extramile-arena-3-27-2027/production/7642160",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -78885,6 +80289,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/broadway-in-boise-presents-the-book-boise-idaho-03-30-2027/event/1E006458D7D059D5",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-book-of-mormon-tickets-boise-morrison-center-3-30-2027--theater-musical/production/6851957",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-03-30T21:30:00-06:00"
@@ -78908,6 +80317,34 @@
         "name": "egyptian-theatre",
         "url": "https://www.ticketmaster.com/black-violin-the-be-free-tour-boise-idaho-03-30-2027/event/1E00657C254AB586",
         "fetchedAt": "2026-12-03T07:12:35Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/black-violin-tickets-boise-egyptian-theatre---id-3-30-2027/production/7970256",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "fb1abefbd80a",
+    "title": "2027 Treefort Music Fest - Wednesday",
+    "start": "2027-03-31",
+    "allDay": true,
+    "venue": "Treefort Music Festival",
+    "venueKey": "treefort-music-festival",
+    "city": "Boise",
+    "category": "festivals",
+    "tags": [
+      "concert",
+      "festival"
+    ],
+    "size": "L",
+    "url": "https://www.vividseats.com/treefort-music-fest-tickets-boise-treefort-music-festival-3-31-2027--concerts-music-festivals/production/7516377",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/treefort-music-fest-tickets-boise-treefort-music-festival-3-31-2027--concerts-music-festivals/production/7516377",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -79265,6 +80702,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-boise-idaho-03-31-2027/event/1E00656BBE078BB0",
         "fetchedAt": "2026-11-14T07:04:21Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/sullivan-king-tickets-boise-knitting-factory-concert-house-boise-3-31-2027/production/7871512",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -79607,6 +81049,28 @@
     "end": "2027-04-01T21:30:00-06:00"
   },
   {
+    "id": "d95487657d9c",
+    "title": "JC Currais",
+    "start": "2027-04-01T19:00:00-06:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/jc-currais-tickets-boise-the-comedy-lounge---boise-4-1-2027--theater-comedy/production/7835266",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/jc-currais-tickets-boise-the-comedy-lounge---boise-4-1-2027--theater-comedy/production/7835266",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "fb252a9215c1",
     "title": "Hackfort Tech Challenge",
     "start": "2027-04-02T09:00:00-06:00",
@@ -79901,6 +81365,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/four-year-strong-at-treefort-knitting-factory-boise-tickets/14393314",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/four-year-strong-tickets-boise-knitting-factory-concert-house-boise-4-2-2027/production/7911516",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -79971,6 +81440,11 @@
         "name": "ford-idaho-center",
         "url": "https://www.fordidahocenter.com/events/detail/pbr27",
         "fetchedAt": "2026-11-06T07:04:43Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/pbr---pendleton-whisky-velocity-tour-tickets-ford-idaho-center-arena-4-2-2027--sports-rodeo/production/7819278",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -80506,6 +81980,33 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/gza-at-treefort-2027-knitting-factory-boise-tickets/14437344",
         "fetchedAt": "2026-12-08T07:04:04Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/gza-tickets-boise-knitting-factory-concert-house-boise-4-3-2027/production/7995845",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "c5da53c42137",
+    "title": "GZA",
+    "start": "2027-04-03T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/gza-tickets-boise-treefort-music-hall-4-3-2027/production/8034533",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/gza-tickets-boise-treefort-music-hall-4-3-2027/production/8034533",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -81522,6 +83023,28 @@
     ]
   },
   {
+    "id": "48a7f4f5a288",
+    "title": "moe.",
+    "start": "2027-04-07T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/moe-tickets-boise-treefort-music-hall-4-7-2027/production/7628928",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/moe-tickets-boise-treefort-music-hall-4-7-2027/production/7628928",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "cd0af66d6c5d",
     "title": "Kansas City Mavericks @ Idaho Steelheads",
     "start": "2027-04-07T19:10:00-06:00",
@@ -81801,6 +83324,28 @@
         "name": "star-chamber",
         "url": "https://staridahochamber.com/events/details/the-dirt-on-gardening-star-library-04-08-2027-1393",
         "fetchedAt": "2026-11-08T23:01:49Z"
+      }
+    ]
+  },
+  {
+    "id": "86541cc43d49",
+    "title": "John Caparulo",
+    "start": "2027-04-08T19:00:00-06:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/john-caparulo-tickets-boise-the-comedy-lounge---boise-4-8-2027--theater-comedy/production/7835342",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/john-caparulo-tickets-boise-the-comedy-lounge---boise-4-8-2027--theater-comedy/production/7835342",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -82207,6 +83752,26 @@
     ]
   },
   {
+    "id": "858cc7138ed3",
+    "title": "Wes Barker",
+    "start": "2027-04-09T19:30:00-06:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/wes-barker-tickets-boise-egyptian-theatre---id-4-9-2027/production/7705855",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/wes-barker-tickets-boise-egyptian-theatre---id-4-9-2027/production/7705855",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "ed65c6b605ba",
     "title": "Jane Austen's Emma",
     "start": "2027-04-09T19:30:00-06:00",
@@ -82223,6 +83788,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OOy",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/emma---play-tickets-boise-boise-little-theater-4-9-2027--theater-arts-and-theater/production/7522950",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -82274,6 +83844,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/mudhoney-knitting-factory-boise-tickets/14378924",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/mudhoney-tickets-boise-knitting-factory-concert-house-boise-4-9-2027--concerts-alternative/production/7728514",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -82664,6 +84239,11 @@
         "name": "danny-peterson-theatre",
         "url": "https://www.ticketmaster.com/boise-state-theatre-arts-presents-a-boise-idaho-04-10-2027/event/1E006504A773AC64",
         "fetchedAt": "2026-11-04T06:01:16Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/a-midsummer-nights-dream-tickets-boise-danny-peterson-theatre-4-10-2027/production/7451626",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -83343,7 +84923,8 @@
     "city": "Boise",
     "category": "performing-arts",
     "tags": [
-      "family-friendly"
+      "family-friendly",
+      "magic"
     ],
     "size": "L",
     "url": "https://www.ticketmaster.com/family-spotlight-series-360-allstars-boise-idaho-04-13-2027/event/1E006503ADA0A933",
@@ -83358,6 +84939,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/family-spotlight-series-360-allstars-boise-idaho-04-13-2027/event/1E006503ADA0A933",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/360-allstars-tickets-boise-morrison-center-4-13-2027/production/7597612",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-04-13T20:00:00-06:00"
@@ -84266,6 +85852,28 @@
     ]
   },
   {
+    "id": "45d3e6b6fe27",
+    "title": "Dad Rock Night",
+    "start": "2027-04-16T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/dad-rock-night-tickets-boise-treefort-music-hall-4-16-2027/production/7465095",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/dad-rock-night-tickets-boise-treefort-music-hall-4-16-2027/production/7465095",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "7f44f1683cd3",
     "title": "Jane Austen's Emma",
     "start": "2027-04-16T19:30:00-06:00",
@@ -84325,6 +85933,7 @@
     "city": "Boise",
     "category": "performing-arts",
     "tags": [
+      "concert",
       "symphony"
     ],
     "size": "L",
@@ -84335,6 +85944,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/boise-state-university-music-dept-symphony-boise-idaho-04-16-2027/event/1E006506D1C4164E",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-state-choirs-and-symphony-orchestra-tickets-boise-morrison-center-4-16-2027/production/7427136",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -84732,6 +86346,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/jerry-seinfeld-boise-idaho-04-17-2027/event/1E006562B65C4D59",
         "fetchedAt": "2026-12-05T07:04:10Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/jerry-seinfeld-tickets-boise-morrison-center-4-17-2027/production/7991446",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-04-17T21:00:00-06:00"
@@ -84925,6 +86544,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/boise-state-university-music-dept-allcampus-boise-idaho-04-18-2027/event/1E006506D1CF1666",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-state-university-all-campus-band-tickets-boise-morrison-center-4-18-2027/production/7427134",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -84938,6 +86562,7 @@
     "city": "Boise",
     "category": "performing-arts",
     "tags": [
+      "concert",
       "symphony"
     ],
     "size": "L",
@@ -84948,6 +86573,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/boise-state-university-music-dept-symphonic-boise-idaho-04-18-2027/event/1E006506D1D4167E",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-state-symphonic-winds-tickets-boise-morrison-center-4-18-2027--concerts-classical/production/7848850",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -85217,7 +86847,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/ybc96cadb900",
     "sources": [
@@ -85225,6 +86857,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/ybc96cadb900",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/peel-dream-magazine-tickets-boise-shrine-social-club-4-19-2027/production/7894019",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -85480,7 +87117,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/d60e94cf88f9",
     "sources": [
@@ -85488,6 +87127,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/d60e94cf88f9",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/rec-hall-tickets-boise-shrine-social-club-4-20-2027/production/7815649",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -85523,6 +87167,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/broadway-in-boise-presents-the-great-boise-idaho-04-20-2027/event/1E006458DB0272D4",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-great-gatsby-musical-tickets-boise-morrison-center-4-20-2027--theater-musical/production/6851569",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-04-20T21:30:00-06:00"
@@ -85998,6 +87647,28 @@
     ]
   },
   {
+    "id": "28c6c2912367",
+    "title": "Power Trip",
+    "start": "2027-04-22T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/power-trip---rock-band-tickets-boise-treefort-music-hall-4-22-2027/production/7961663",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/power-trip---rock-band-tickets-boise-treefort-music-hall-4-22-2027/production/7961663",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "b037c31b4f50",
     "title": "Kid’s Fix-It Night at Boise Bicycle Project",
     "start": "2027-04-22T18:00:00-06:00",
@@ -86107,6 +87778,28 @@
     "end": "2027-04-22T21:30:00-06:00"
   },
   {
+    "id": "b564dac8a087",
+    "title": "Ari Matti",
+    "start": "2027-04-22T19:00:00-06:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/ari-matti-tickets-boise-egyptian-theatre---id-4-22-2027/production/7661829",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/ari-matti-tickets-boise-egyptian-theatre---id-4-22-2027/production/7661829",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "d9e3b106035b",
     "title": "Visiting Artist and Scholar: Robert Pruitt",
     "start": "2027-04-22T19:00:00-06:00",
@@ -86174,6 +87867,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/warlord-colossus-the-9th-st-parallel-at-knitting-tickets/15096043",
         "fetchedAt": "2026-12-10T07:06:46Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/warlord-colossus-tickets-boise-9th-st-parallel-at-knitting-factory-concert-house-boise-4-22-2027/production/8030550",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -86401,7 +88099,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/fb398c43e73b",
     "sources": [
@@ -86409,6 +88109,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/fb398c43e73b",
         "fetchedAt": "2026-12-09T07:06:27Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/macseal-tickets-boise-shrine-social-club-4-23-2027/production/8008356",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -86470,6 +88175,28 @@
     ]
   },
   {
+    "id": "cdce0e0c536e",
+    "title": "VEAUX",
+    "start": "2027-04-23T19:00:00-06:00",
+    "allDay": false,
+    "venue": "The Shredder",
+    "venueKey": "the-shredder",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/veaux-tickets-boise-the-shredder-4-23-2027--concerts-pop/production/7890073",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/veaux-tickets-boise-the-shredder-4-23-2027--concerts-pop/production/7890073",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "bb1580d608e0",
     "title": "Jane Austen's Emma",
     "start": "2027-04-23T19:30:00-06:00",
@@ -86508,6 +88235,11 @@
         "name": "egyptian-theatre",
         "url": "https://www.ticketmaster.com/zoltan-kaszas-road-warrior-tour-boise-idaho-04-23-2027/event/1E00655DC5A279AB",
         "fetchedAt": "2026-11-11T00:10:09Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/zoltan-kaszas-tickets-boise-egyptian-theatre---id-4-23-2027--theater-comedy/production/7841785",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -86553,6 +88285,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/connor-wood-boise-idaho-04-23-2027/event/1E006505F45879D9",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/connor-wood-tickets-boise-knitting-factory-concert-house-boise-9-17-2026/production/7403101",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -86835,7 +88572,9 @@
     "venueKey": "roadhouse-at-the-mill",
     "city": "Emmett",
     "category": "community-civic",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "S",
     "costTier": "$$",
     "url": "https://www.eventbrite.com/e/craig-morgan-the-roadhouse-at-the-mill-tickets-2004833101776",
@@ -86845,6 +88584,33 @@
         "name": "eventbrite-emmett",
         "url": "https://www.eventbrite.com/e/craig-morgan-the-roadhouse-at-the-mill-tickets-2004833101776",
         "fetchedAt": "2026-12-11T18:45:06Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/craig-morgan-tickets-emmett-roadhouse-at-the-mill-4-24-2027--concerts-country-and-folk/production/7888870",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "8c1da0229dd0",
+    "title": "Kyle Kinane",
+    "start": "2027-04-24T19:30:00-06:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/kyle-kinane-tickets-boise-egyptian-theatre---id-4-24-2027--theater-comedy/production/7283157",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/kyle-kinane-tickets-boise-egyptian-theatre---id-4-24-2027--theater-comedy/production/7283157",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -86935,6 +88701,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4oN",
         "fetchedAt": "2026-11-18T07:05:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/bunt-tickets-nampa-ford-idaho-center-arena-4-25-2027/production/7758620",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -87516,6 +89287,28 @@
     ]
   },
   {
+    "id": "c5b7f45a1c2e",
+    "title": "The Longest Johns",
+    "start": "2027-04-27T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/the-longest-johns-tickets-boise-treefort-music-hall-4-27-2027/production/8006157",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-longest-johns-tickets-boise-treefort-music-hall-4-27-2027/production/8006157",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "daaebbe0eda3",
     "title": "The Thorn",
     "start": "2027-04-27T19:00:00-06:00",
@@ -87532,6 +89325,11 @@
         "name": "extramile-arena",
         "url": "https://www.ticketmaster.com/the-thorn-boise-idaho-04-27-2027/event/1E0065898A442FDF",
         "fetchedAt": "2026-12-10T07:06:46Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-thorn-tickets-boise-extramile-arena-4-27-2027/production/8011582",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -88067,6 +89865,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70O-8",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/red-herring-tickets-boise-boise-little-theater-4-29-2027--theater-arts-and-theater/production/7522976",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -88259,6 +90062,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeKjO",
         "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/mei-semones-tickets-boise-shrine-social-club-4-30-2027/production/7635745",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -88864,6 +90672,11 @@
         "name": "ford-idaho-center",
         "url": "https://www.fordidahocenter.com/events/detail/thirdday",
         "fetchedAt": "2026-11-04T21:43:45Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/third-day-tickets-nampa-ford-idaho-center-arena-5-2-2027/production/7368347",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -88888,6 +90701,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/jack-white-garden-suite-boise-idaho-05-02-2027/event/1E006583185E1CA6",
         "fetchedAt": "2026-12-08T07:04:04Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/jack-white-tickets-boise-outlaw-field-at-the-idaho-botanical-garden-5-2-2027--concerts-rock/production/7991623",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -89759,6 +91577,28 @@
     ]
   },
   {
+    "id": "249f37131438",
+    "title": "Willie Barcena",
+    "start": "2027-05-07T19:00:00-06:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/willie-barcena-tickets-boise-the-comedy-lounge---boise-5-7-2027--theater-comedy/production/7835352",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/willie-barcena-tickets-boise-the-comedy-lounge---boise-5-7-2027--theater-comedy/production/7835352",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "989186b2b5d1",
     "title": "Ballet Idaho presents Swan Lake",
     "start": "2027-05-07T19:30:00-06:00",
@@ -89783,6 +91623,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/ballet-idaho-presents-swan-lake-boise-idaho-05-07-2027/event/1E0064C4CF84BCB1",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/swan-lake-tickets-boise-morrison-center-5-7-2027/production/7122196",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-05-07T21:30:00-06:00"
@@ -89966,6 +91811,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZeQe",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/jon-pardi-tickets-nampa-ford-idaho-center-arena-10-10-2026/production/7320962",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -90030,6 +91880,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/cavetown-running-with-scissors-north-america-boise-idaho-05-09-2027/event/1E006573B2606F97",
         "fetchedAt": "2026-12-02T07:11:45Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/cavetown-tickets-boise-knitting-factory-concert-house-boise-5-9-2027/production/7954826",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -90234,7 +92089,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/eada246fa3dc",
     "sources": [
@@ -90242,6 +92099,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/eada246fa3dc",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/conor-oberst-tickets-boise-shrine-social-club-5-10-2027/production/7850998",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -90462,6 +92324,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/marcscibilia-buffalo-summer-9th-st-parallel-at-knitting-tickets/15095763",
         "fetchedAt": "2026-12-10T07:06:46Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/marc-scibilia-tickets-boise-knitting-factory-concert-house-boise-5-11-2027/production/8008161",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -90833,6 +92700,28 @@
     ]
   },
   {
+    "id": "2554e16b5482",
+    "title": "Nat Baimel",
+    "start": "2027-05-13T19:00:00-06:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/nat-baimel-tickets-boise-the-comedy-lounge---boise-5-13-2027--theater-comedy/production/7835356",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/nat-baimel-tickets-boise-the-comedy-lounge---boise-5-13-2027--theater-comedy/production/7835356",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "d3fe755a153e",
     "title": "Meldrop",
     "start": "2027-05-13T19:00:00-06:00",
@@ -90841,7 +92730,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/O4409fb2a2b5",
     "sources": [
@@ -90849,6 +92740,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/O4409fb2a2b5",
         "fetchedAt": "2026-12-03T07:12:35Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/meldrop-tickets-boise-shrine-social-club-5-13-2027--concerts-rock/production/7974696",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -90969,6 +92865,28 @@
     ]
   },
   {
+    "id": "04c0c638246e",
+    "title": "Dusty Slay",
+    "start": "2027-05-14T19:00:00-06:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/dusty-slay-tickets-boise-egyptian-theatre---id-5-14-2027/production/7689875",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/dusty-slay-tickets-boise-egyptian-theatre---id-5-14-2027/production/7689875",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "e20f9574640c",
     "title": "Chuwi",
     "start": "2027-05-14T19:00:00-06:00",
@@ -90977,7 +92895,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/Hd736b1e8b1e",
     "sources": [
@@ -90985,6 +92905,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/Hd736b1e8b1e",
         "fetchedAt": "2026-12-10T07:06:46Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/chuwi-tickets-boise-shrine-social-club-5-14-2027/production/8008695",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -91186,7 +93111,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/R680f60e63ed",
     "sources": [
@@ -91194,6 +93121,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/R680f60e63ed",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/diiv-tickets-boise-shrine-social-club-5-15-2027--concerts-alternative/production/7772212",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -91206,7 +93138,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/Jffa6b001369",
     "sources": [
@@ -91214,6 +93148,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/Jffa6b001369",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/madra-salach-tickets-boise-shrine-social-club-5-15-2027--concerts-country-and-folk/production/7903260",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -91236,6 +93175,26 @@
         "name": "boise-state-arts",
         "url": "https://events.boisestate.edu/event/gershwin-copland",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      }
+    ]
+  },
+  {
+    "id": "75d9220d55c2",
+    "title": "Alaska Thunderfuck",
+    "start": "2027-05-15T20:00:00-06:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/alaska-thunderfuck-tickets-boise-egyptian-theatre---id-5-15-2027/production/7559716",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/alaska-thunderfuck-tickets-boise-egyptian-theatre---id-5-15-2027/production/7559716",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -91305,6 +93264,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeAZ4",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/david-sedaris-tickets-boise-egyptian-theatre---id-5-16-2027--theater-public-speaking/production/7604907",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -91491,6 +93455,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8PJ",
         "fetchedAt": "2026-11-21T07:04:33Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/haute-and-freddy-tickets-boise-treefort-music-hall-5-17-2027/production/7863107",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -91511,6 +93480,26 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/U55587ff3dc7",
         "fetchedAt": "2026-12-11T07:06:34Z"
+      }
+    ]
+  },
+  {
+    "id": "069873cac626",
+    "title": "Idaho Falls Chukars at Boise Hawks",
+    "start": "2027-05-18",
+    "allDay": true,
+    "venue": "Memorial Stadium Boise",
+    "venueKey": "memorial-stadium-boise",
+    "city": "Boise",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/boise-hawks-tickets-memorial-stadium-boise-5-18-2027--sports-minor-league-baseball/production/7896432",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-hawks-tickets-memorial-stadium-boise-5-18-2027--sports-minor-league-baseball/production/7896432",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -91694,7 +93683,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/qf9c847abcf9",
     "sources": [
@@ -91702,6 +93693,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/qf9c847abcf9",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-arcadian-wild-tickets-boise-shrine-social-club-5-18-2027--concerts-country-and-folk/production/7673507",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -91737,6 +93733,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/broadway-in-boise-presents-a-beautiful-boise-idaho-05-18-2027/event/1E006458DEC28912",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/a-beautiful-noise-tickets-boise-morrison-center-5-18-2027--theater-musical/production/6851619",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-05-18T21:15:00-06:00"
@@ -92319,6 +94320,28 @@
     ]
   },
   {
+    "id": "3c95467eb8cd",
+    "title": "Giulio Gallarotti",
+    "start": "2027-05-21T19:00:00-06:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/giulio-gallarotti-tickets-boise-the-comedy-lounge---boise-5-21-2027--theater-comedy/production/7835374",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/giulio-gallarotti-tickets-boise-the-comedy-lounge---boise-5-21-2027--theater-comedy/production/7835374",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "c6916e71054f",
     "title": "Broadway In Boise Presents A Beautiful Noise",
     "start": "2027-05-21T19:00:00-06:00",
@@ -92371,6 +94394,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70O-p",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-cottage-tickets-boise-boise-little-theater-5-21-2027--theater-arts-and-theater/production/7522982",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -92652,6 +94680,28 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70O-9",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      }
+    ]
+  },
+  {
+    "id": "2e335ba45437",
+    "title": "Hazlett (Rescheduled from 10/12)",
+    "start": "2027-05-22T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/hazlett-tickets-boise-treefort-music-hall-10-12-2026--concerts-adult-contemporary/production/7170230",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/hazlett-tickets-boise-treefort-music-hall-10-12-2026--concerts-adult-contemporary/production/7170230",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -93108,6 +95158,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/the-cabin-readings-conversations-michael-lewis-boise-idaho-05-25-2027/event/1E0064E7CE96A0B8",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/michael-lewis-tickets-boise-morrison-center-5-25-2027/production/7262541",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-05-25T22:00:00-06:00"
@@ -93401,6 +95456,28 @@
     ]
   },
   {
+    "id": "25cfab32398c",
+    "title": "Snot",
+    "start": "2027-05-27T18:00:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/snot-tickets-boise-treefort-music-hall-5-27-2027/production/7968300",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/snot-tickets-boise-treefort-music-hall-5-27-2027/production/7968300",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "ca2866c85249",
     "title": "Kid’s Fix-It Night at Boise Bicycle Project",
     "start": "2027-05-27T18:00:00-06:00",
@@ -93498,6 +95575,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ab8",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-nampa-ford-idaho-center-amphitheater-5-27-2027/production/7698101",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -94979,6 +97061,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/jim-jefferies-son-of-a-carpenter-boise-idaho-06-05-2027/event/1E006574B2306F3B",
         "fetchedAt": "2026-12-09T07:06:27Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/jim-jefferies-tickets-boise-morrison-center-6-5-2027/production/8001229",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-06-05T21:00:00-06:00"
@@ -95433,6 +97520,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/broadway-in-boise-presents-the-sound-boise-idaho-06-08-2027/event/1E006458E21B9A7E",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-sound-of-music-tickets-boise-morrison-center-6-8-2027--theater-other-theater/production/6851659",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-06-08T21:40:00-06:00"
@@ -95454,6 +97546,50 @@
         "name": "idaho-shakespeare-festival",
         "url": "https://idahoshakespeare.org/event/les-miserables-14/",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      }
+    ]
+  },
+  {
+    "id": "f23be7a45d68",
+    "title": "They Might Be Giants",
+    "start": "2027-06-08T20:00:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/they-might-be-giants-tickets-boise-treefort-music-hall-6-8-2027/production/7761130",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/they-might-be-giants-tickets-boise-treefort-music-hall-6-8-2027/production/7761130",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "241cb72aa19a",
+    "title": "Eagle Rodeo",
+    "start": "2027-06-09",
+    "allDay": true,
+    "venue": "Eagle Rodeo Grounds",
+    "venueKey": "eagle-rodeo-grounds",
+    "city": "Eagle",
+    "category": "sports",
+    "tags": [
+      "rodeo"
+    ],
+    "size": "L",
+    "url": "https://www.vividseats.com/eagle-rodeo-tickets-eagle-rodeo-grounds-6-9-2027--sports-rodeo/production/7201179",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/eagle-rodeo-tickets-eagle-rodeo-grounds-6-9-2027--sports-rodeo/production/7201179",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -95849,6 +97985,26 @@
     "end": "2027-06-10T21:40:00-06:00"
   },
   {
+    "id": "2c70e6f6813a",
+    "title": "Dear Evan Hansen",
+    "start": "2027-06-10T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Nampa Civic Center",
+    "venueKey": "nampa-civic-center",
+    "city": "Nampa",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/dear-evan-hansen-tickets-nampa-nampa-civic-center-6-10-2027--theater-arts-and-theater/production/7739502",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/dear-evan-hansen-tickets-nampa-nampa-civic-center-6-10-2027--theater-arts-and-theater/production/7739502",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "fe2727053f0a",
     "title": "Les Misérables",
     "start": "2027-06-10T20:00:00-06:00",
@@ -96146,6 +98302,11 @@
         "name": "albertsons-stadium",
         "url": "https://www.ticketmaster.com/luke-combs-my-kinda-saturday-night-boise-idaho-06-12-2027/event/1E00650AC873E574",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/luke-combs-tickets-boise-albertsons-stadium-6-12-2027--concerts-country-and-folk/production/7429053",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -96228,6 +98389,28 @@
       }
     ],
     "end": "2027-06-13T15:40:00-06:00"
+  },
+  {
+    "id": "3e0f00015a82",
+    "title": "Rich Guzzi Comedy Hypnosis Show",
+    "start": "2027-06-13T19:00:00-06:00",
+    "allDay": false,
+    "venue": "The Comedy Lounge",
+    "venueKey": "the-comedy-lounge",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/rich-guzzi-tickets-boise-the-comedy-lounge---boise-6-13-2027--theater-public-speaking/production/7835388",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/rich-guzzi-tickets-boise-the-comedy-lounge---boise-6-13-2027--theater-public-speaking/production/7835388",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
   },
   {
     "id": "856dd2521581",
@@ -96456,6 +98639,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J3pb",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/snake-river-stampede-tickets-ford-idaho-center-amphitheater-6-15-2027--sports-rodeo/production/7194902",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -96508,6 +98696,28 @@
     ]
   },
   {
+    "id": "131d38e31640",
+    "title": "Chicago - Band",
+    "start": "2027-06-16T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Outlaw Field at the Idaho Botanical Garden",
+    "venueKey": "outlaw-field-at-the-idaho-botanical-garden",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/chicago---band-tickets-boise-outlaw-field-at-the-idaho-botanical-garden-6-16-2027/production/7880295",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/chicago---band-tickets-boise-outlaw-field-at-the-idaho-botanical-garden-6-16-2027/production/7880295",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "2a7cf4594ad5",
     "title": "Vlad Holiday",
     "start": "2027-06-16T19:00:00-06:00",
@@ -96516,7 +98726,9 @@
     "venueKey": "shrine-social-club",
     "city": "Boise",
     "category": "music",
-    "tags": [],
+    "tags": [
+      "concert"
+    ],
     "size": "M",
     "url": "https://link.dice.fm/U7d498613b83",
     "sources": [
@@ -96524,6 +98736,11 @@
         "name": "shrine-social-club",
         "url": "https://link.dice.fm/U7d498613b83",
         "fetchedAt": "2026-11-28T07:04:17Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/vlad-holiday-tickets-boise-shrine-social-club-6-16-2027--concerts-alternative/production/7661765",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -97008,6 +99225,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/cody-jinks-garden-suite-boise-idaho-06-19-2027/event/1E006564D5DC555D",
         "fetchedAt": "2026-11-09T20:49:46Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/cody-jinks-tickets-boise-outlaw-field-at-the-idaho-botanical-garden-6-19-2027/production/7835520",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -97123,6 +99345,11 @@
         "name": "knitting-factory-boise",
         "url": "https://www.ticketmaster.com/infekt-port-zero-tour-2027-boise-idaho-06-19-2027/event/1E006588C9117119",
         "fetchedAt": "2026-12-10T07:06:46Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/infekt-tickets-boise-knitting-factory-concert-house-boise-6-19-2027/production/8022501",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -97782,6 +100009,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/donny-osmond-crazy-horses-2027-summer-boise-idaho-06-28-2027/event/1E006554E2DA6673",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/donny-osmond-tickets-boise-morrison-center-6-28-2027--concerts-pop/production/7762325",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-06-28T21:30:00-06:00"
@@ -99332,6 +101564,29 @@
     ]
   },
   {
+    "id": "a0ea250a6e40",
+    "title": "Beetlejuice Jr.",
+    "start": "2027-07-16T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Boise Little Theater",
+    "venueKey": "boise-little-theater",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "musical",
+      "theater"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/beetlejuice-jr-tickets-boise-boise-little-theater-7-16-2027--theater-musical/production/7522993",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/beetlejuice-jr-tickets-boise-boise-little-theater-7-16-2027--theater-musical/production/7522993",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "cab1fb6c55dc",
     "title": "Agatha Christie’s The Murder of Roger Ackroyd",
     "start": "2027-07-16T20:00:00-06:00",
@@ -99803,6 +102058,29 @@
     ]
   },
   {
+    "id": "14c95bc143af",
+    "title": "Les Miserables",
+    "start": "2027-07-22T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Nampa Civic Center",
+    "venueKey": "nampa-civic-center",
+    "city": "Nampa",
+    "category": "performing-arts",
+    "tags": [
+      "musical",
+      "theater"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/les-miserables-tickets-nampa-nampa-civic-center-7-22-2027/production/7768535",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/les-miserables-tickets-nampa-nampa-civic-center-7-22-2027/production/7768535",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "c80437c1e97e",
     "title": "Agatha Christie’s The Murder of Roger Ackroyd",
     "start": "2027-07-22T20:00:00-06:00",
@@ -100012,6 +102290,28 @@
     ]
   },
   {
+    "id": "10db45dd1261",
+    "title": "Josh Turner",
+    "start": "2027-07-24T17:30:00-06:00",
+    "allDay": false,
+    "venue": "Roadhouse at The Mill",
+    "venueKey": "roadhouse-at-the-mill",
+    "city": "Emmett",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/josh-turner-tickets-emmett-roadhouse-at-the-mill-7-24-2027/production/7933516",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/josh-turner-tickets-emmett-roadhouse-at-the-mill-7-24-2027/production/7933516",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
     "id": "2185a2ba6d4a",
     "title": "Agatha Christie’s The Murder of Roger Ackroyd",
     "start": "2027-07-24T20:00:00-06:00",
@@ -100100,6 +102400,28 @@
         "name": "boise-mom",
         "url": "https://boisemom.com/event/after-school-art-ages-5-9-mon-430p/2027-07-26/",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      }
+    ]
+  },
+  {
+    "id": "e946a78dc88b",
+    "title": "Joshua Slone",
+    "start": "2027-07-26T19:00:00-06:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/joshua-slone-tickets-boise-treefort-music-hall-7-26-2027/production/7976639",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/joshua-slone-tickets-boise-treefort-music-hall-7-26-2027/production/7976639",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -101143,6 +103465,11 @@
         "name": "albertsons-stadium",
         "url": "https://www.ticketmaster.com/zach-bryan-ymodo-boise-idaho-08-06-2027/event/1E00654CFAA9B55B",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/zach-bryan-tickets-boise-albertsons-stadium-8-6-2027--concerts-country-and-folk/production/7706959",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -102501,6 +104828,11 @@
         "name": "extramile-arena",
         "url": "https://www.ticketmaster.com/the-red-clay-strays-boise-idaho-08-22-2027/event/1E0065399D9C8483",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-red-clay-strays-tickets-boise-extramile-arena-8-22-2027/production/7637020",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -102854,6 +105186,29 @@
         "name": "boise-mom",
         "url": "https://boisemom.com/event/kids-fix-it-night-at-boise-bicycle-project/2027-08-26/",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      }
+    ]
+  },
+  {
+    "id": "926af1b5d15a",
+    "title": "Come From Away",
+    "start": "2027-08-26T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Nampa Civic Center",
+    "venueKey": "nampa-civic-center",
+    "city": "Nampa",
+    "category": "performing-arts",
+    "tags": [
+      "musical",
+      "theater"
+    ],
+    "size": "M",
+    "url": "https://www.vividseats.com/come-from-away-tickets-nampa-nampa-civic-center-8-26-2027--theater-musical/production/7739510",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/come-from-away-tickets-nampa-nampa-civic-center-8-26-2027--theater-musical/production/7739510",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -103257,6 +105612,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Yr7",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/mat-kearney-tickets-boise-treefort-music-hall-9-1-2027/production/7767492",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -103589,6 +105949,11 @@
         "name": "albertsons-stadium",
         "url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-boise-idaho-09-05-2027/event/1E006583121C0FED",
         "fetchedAt": "2026-12-05T07:04:10Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/forrest-frank-tickets-boise-albertsons-stadium-9-5-2027--concerts-pop/production/7979481",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -104607,6 +106972,11 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/brad-williams-the-big-small-tour-boise-idaho-09-16-2027/event/1E006563D1D15599",
         "fetchedAt": "2026-11-24T07:04:19Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/brad-williams-tickets-boise-morrison-center-9-16-2027/production/7921917",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ],
     "end": "2027-09-16T21:00:00-06:00"
@@ -104729,6 +107099,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketweb.com/event/overtime-crucifix-scars-knitting-factory-boise-tickets/15088313",
         "fetchedAt": "2026-12-09T07:06:27Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/crucifix-tickets-boise-knitting-factory-concert-house-boise-9-17-2027/production/8010057",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -105550,6 +107925,11 @@
         "name": "ticketmaster-metro",
         "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA3_-",
         "fetchedAt": "2026-11-21T07:04:33Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/megadeth-tickets-nampa-ford-idaho-center-arena-9-28-2027/production/7880510",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -106948,6 +109328,26 @@
         "name": "boise-mom",
         "url": "https://boisemom.com/event/kids-fix-it-night-at-boise-bicycle-project/2027-10-21/",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      }
+    ]
+  },
+  {
+    "id": "abdc24347e38",
+    "title": "The Hunchback of Notre Dame",
+    "start": "2027-10-21T19:30:00-06:00",
+    "allDay": false,
+    "venue": "Nampa Civic Center",
+    "venueKey": "nampa-civic-center",
+    "city": "Nampa",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/hunchback-of-notre-dame-tickets-nampa-nampa-civic-center-10-21-2027/production/7820207",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/hunchback-of-notre-dame-tickets-nampa-nampa-civic-center-10-21-2027/production/7820207",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
@@ -109009,6 +111409,26 @@
         "name": "boise-mom",
         "url": "https://boisemom.com/event/kids-fix-it-night-at-boise-bicycle-project/2027-12-02/",
         "fetchedAt": "2026-11-06T19:12:30Z"
+      }
+    ]
+  },
+  {
+    "id": "e2a33ed14b06",
+    "title": "Finding Neverland",
+    "start": "2027-12-02T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Nampa Civic Center",
+    "venueKey": "nampa-civic-center",
+    "city": "Nampa",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/finding-neverland-tickets-nampa-nampa-civic-center-12-2-2027--theater-arts-and-theater/production/7739520",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/finding-neverland-tickets-nampa-nampa-civic-center-12-2-2027--theater-arts-and-theater/production/7739520",
+        "fetchedAt": "2026-12-11T20:45:22Z"
       }
     ]
   },
