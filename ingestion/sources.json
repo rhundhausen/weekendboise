@@ -5612,6 +5612,23 @@
       "reason": "WordPress blog: the annual event calendar is one article a year linking to organizers, not event data (checked 2026-11-03). Useful as a list of ideas"
     },
     {
+      "name": "vividseats-boise",
+      "displayName": "Vivid Seats (Boise area)",
+      "status": "running",
+      "adapter": "scrape",
+      "url": "https://www.vividseats.com/geo/usa/id/boise",
+      "robotsChecked": "2026-12-11",
+      "category": "music",
+      "inferCategory": true,
+      "city": "Boise",
+      "venue": "Various Treasure Valley locations",
+      "venueKey": "various-treasure-valley",
+      "priority": 90,
+      "scrapeMode": "vividseats",
+      "excludeTitlePattern": "(?i)\\bparking\\b",
+      "notes": "Permission given 2026-12-11, per the site owner. Resale marketplace: its terms of use (effective 2026-07-22) otherwise bar copying or distributing site content without express written permission, and it offers no event API (the affiliate program on Impact gives deep links and banners only). robots.txt (checked 2026-12-11) allows /geo/ pages with no Crawl-delay. Found through sitemap/geos.xml, which also lists /geo/usa/id/meridian and /geo/usa/id/nampa; the Boise page is an 80 km radius, so those add nothing. On 2026-12-11 it listed 247 productions on 25 pages of 10 (Boise 218, Nampa 21, Caldwell, Emmett, Eagle, Meridian, plus Ontario OR and a Nampa venue misfiled under state IN, both dropped), Dec 2026 to Dec 2027; about 80 did not match an event already on the site, mostly The Comedy Lounge, Treefort Music Hall, the Egyptian Theatre and Nampa Civic Center. Read with scrapeMode vividseats, 25 requests a night 1 second apart. Priority 90, so a primary seller's link wins when both list a show. Parking productions are skipped by title. Prices are resale prices and are not read"
+    },
+    {
       "name": "ticketmaster-metro",
       "displayName": "Ticketmaster (metro-wide)",
       "status": "running",
