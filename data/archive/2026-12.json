@@ -11641,6 +11641,30 @@
     ]
   },
   {
+    "id": "d430ad5de98b",
+    "title": "Downtown Library Closed",
+    "start": "2026-12-05T10:00:00-07:00",
+    "end": "2026-12-11T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Boise Public Library",
+    "venueKey": "boise-public-library",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://boisepubliclibrary.libcal.com/event/18129978",
+    "description": "The Downtown Library will be closed beginning Saturday, Dec. 5, through Friday, Dec. 11th. The Downtown Library will reopen with a brand new first floor and ribbon cutting on Saturday, December 12 at 9:45 a.m.! Online resources are always available at boisepubliclibrary.org or you can visit one o...",
+    "sources": [
+      {
+        "name": "boise-public-library",
+        "url": "https://boisepubliclibrary.libcal.com/event/18129978",
+        "fetchedAt": "2026-12-02T07:11:45Z"
+      }
+    ]
+  },
+  {
     "id": "fc7055fb52ae",
     "title": "Figure Drawing/Painting",
     "start": "2026-12-05T10:00:00-07:00",
@@ -25245,10 +25269,123 @@
         "name": "morrison-center",
         "url": "https://www.ticketmaster.com/millennial-choirs-and-orchestras-fall-on-boise-idaho-12-10-2026/event/1E00653CD676F6DC",
         "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "visit-boise",
+        "url": "https://www.ticketsmarter.com/p/millennial-choirs-and-orchestras-tickets?utm_source=dmo&utm_medium=visitboise&utm_campaign=millennial-choirs-and-orchestras_recurring_20261210_20261211",
+        "fetchedAt": "2026-12-12T07:04:44Z"
       }
     ],
     "costTier": "$$",
     "end": "2026-12-10T22:00:00-07:00"
+  },
+  {
+    "id": "2b1d3f2fc2aa",
+    "title": "Christmas in Color",
+    "start": "2026-12-11",
+    "allDay": true,
+    "venue": "Roaring Springs Water Park",
+    "venueKey": "roaring-springs-water-park",
+    "city": "Meridian",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/christmas-in-color-tickets-meridian-roaring-springs-water-park-12-11-2026--theater-other-theater/production/7906641",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/christmas-in-color-tickets-meridian-roaring-springs-water-park-12-11-2026--theater-other-theater/production/7906641",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "6ac95db17674",
+    "title": "Free 4×6 Santa Photo | Cabela’s Boise",
+    "start": "2026-12-11",
+    "allDay": true,
+    "venue": "Cabela’s",
+    "venueKey": "cabelas",
+    "city": "Boise",
+    "category": "holiday-seasonal",
+    "tags": [
+      "free-admission",
+      "holiday-event",
+      "santa"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://boisemom.com/event/free-4x6-santa-photo-cabelas-boise/2026-12-11/",
+    "description": "Choose your free photo appointment with Santa Appointments are available 1 week from the current day. All new appointments are released at 12:01 AM for the next available day. If all slots show UNAVAILABLE this means all bookings have been reserved for those dates and times. Please try again late...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/free-4x6-santa-photo-cabelas-boise/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "926515acd0d7",
+    "title": "Gift-Wrapping Station",
+    "start": "2026-12-11",
+    "allDay": true,
+    "venue": "Kuna Library",
+    "venueKey": "kuna-library",
+    "city": "Kuna",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://kunalibrary.libcal.com/event/18055831",
+    "description": "Do you need a quiet place to wrap Christmas gifts? Then bring your ready-to-wrap gifts to the library and use our free supplies! The gift-wrapping station is set up in one of our study rooms and is available Monday, December 7-Wednesday, December 23. Stop by at your convenience.",
+    "sources": [
+      {
+        "name": "kuna-library",
+        "url": "https://kunalibrary.libcal.com/event/18055831",
+        "fetchedAt": "2026-11-20T07:04:43Z"
+      }
+    ]
+  },
+  {
+    "id": "a1fcf1390fd5",
+    "title": "Pendleton Gift Gathering",
+    "start": "2026-12-11",
+    "allDay": true,
+    "venue": "The Village at Meridian",
+    "venueKey": "the-village",
+    "city": "Meridian",
+    "category": "community-civic",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.thevillageatmeridian.com/event/47095-pendleton-gift-gathering",
+    "sources": [
+      {
+        "name": "village-at-meridian",
+        "url": "https://www.thevillageatmeridian.com/event/47095-pendleton-gift-gathering",
+        "fetchedAt": "2026-12-11T07:06:34Z"
+      }
+    ]
+  },
+  {
+    "id": "d520de587d4a",
+    "title": "Giving Tree",
+    "start": "2026-12-11",
+    "allDay": true,
+    "venue": "Kuna Library",
+    "venueKey": "kuna-library",
+    "city": "Kuna",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://kunalibrary.libcal.com/event/18052161",
+    "description": "This holiday season, we are pleased to partner with local organizations to help make the holidays a little brighter for families in our community. Our Giving Tree will include the opportunity to give gift items* and food items. To participate: Select a pair of mittens from the tree located just i...",
+    "sources": [
+      {
+        "name": "kuna-library",
+        "url": "https://kunalibrary.libcal.com/event/18052161",
+        "fetchedAt": "2026-11-19T07:04:58Z"
+      }
+    ]
   },
   {
     "id": "594e42f6ff7c",
@@ -25303,6 +25440,30 @@
     ]
   },
   {
+    "id": "3fff21515862",
+    "title": "Registration for Mayor's Book Club Opens",
+    "start": "2026-12-11T09:30:00-07:00",
+    "end": "2026-12-11T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Kuna Library",
+    "venueKey": "kuna-library",
+    "city": "Kuna",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://kunalibrary.libcal.com/event/17692655",
+    "description": "Registration for session 4 of our Mayor's Book Club opens today and continues until January 7, 2027, or until we run out of books. This month we are reading The Lion of Mars. All kids in grades 4-6 are invited to join. How Mayor's Book Club works: 1. Stop by the library circulation desk to regist...",
+    "sources": [
+      {
+        "name": "kuna-library",
+        "url": "https://kunalibrary.libcal.com/event/17692655",
+        "fetchedAt": "2026-11-06T07:04:43Z"
+      }
+    ]
+  },
+  {
     "id": "2554bedde48b",
     "title": "Closed Until 12:00 p.m.",
     "start": "2026-12-11T10:00:00-07:00",
@@ -25343,6 +25504,30 @@
         "name": "gem-county-chamber",
         "url": "https://business.emmettidaho.com/events/details/navigating-through-memory-loss-support-group-17197",
         "fetchedAt": "2026-11-06T07:04:43Z"
+      }
+    ]
+  },
+  {
+    "id": "94b6d334fc65",
+    "title": "Elf Workshop (Craft Buffet)",
+    "start": "2026-12-11T10:00:00-07:00",
+    "end": "2026-12-11T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Ada Community Library, Star Branch",
+    "venueKey": "ada-community-library-star-branch",
+    "city": "Star",
+    "category": "learning-business",
+    "tags": [
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://www.google.com/calendar/event?eid=MnJvdGZzc2ZyM2FyOG0xODcydmswNjc2OXYgYWRhbGliLm9yZ19xbDFxdDR2ZmgycG52amZmaHQ5OGJma21zb0Bn&ctz=America/Boise",
+    "description": "Come create with a full spread of craft supplies! All ages.",
+    "sources": [
+      {
+        "name": "ada-library-star",
+        "url": "https://www.google.com/calendar/event?eid=MnJvdGZzc2ZyM2FyOG0xODcydmswNjc2OXYgYWRhbGliLm9yZ19xbDFxdDR2ZmgycG52amZmaHQ5OGJma21zb0Bn&ctz=America/Boise",
+        "fetchedAt": "2026-11-25T07:04:56Z"
       }
     ]
   },
@@ -25436,6 +25621,30 @@
         "name": "nampa-public-library",
         "url": "https://nampalibrary.libcal.com/event/16156593",
         "fetchedAt": "2026-11-04T06:01:16Z"
+      }
+    ]
+  },
+  {
+    "id": "45339cc3e45b",
+    "title": "Walk-In Guided Tours, Idaho State Capitol Building",
+    "start": "2026-12-11T10:30:00-07:00",
+    "end": "2026-12-11T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Idaho State Capitol Building",
+    "venueKey": "idaho-state-capitol-building",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [
+      "tour"
+    ],
+    "size": "S",
+    "url": "https://legislature.idaho.gov/capitol/tours/",
+    "description": "We will have a tour guide available and ready to give you a full tour of the Capitol Building. You will learn all about the history of our Capitol Building and the State of Idaho.",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://legislature.idaho.gov/capitol/tours/",
+        "fetchedAt": "2026-12-12T07:04:44Z"
       }
     ]
   },
@@ -25613,6 +25822,30 @@
     ]
   },
   {
+    "id": "d03dd81326d1",
+    "title": "Distillery Tour",
+    "start": "2026-12-11T11:00:00-07:00",
+    "end": "2026-12-11T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Bardenay Distilling Co.",
+    "venueKey": "bardenay-distilling-co",
+    "city": "Boise",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.bardenaydistilling.com/",
+    "description": "Bardenay Distilling Co. — Idaho’s Original Craft Spirit Experience Established in Boise as the nation’s first restaurant-distillery post-Prohibition, Bardenay has been an Idaho icon for decades. Now, Bardenay Distilling Co. carries that pioneering spirit forward, offering complimentary tours that...",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://www.bardenaydistilling.com/",
+        "fetchedAt": "2026-12-12T07:04:44Z"
+      }
+    ]
+  },
+  {
     "id": "cab17c03dd02",
     "title": "Fit and Fall Proof",
     "start": "2026-12-11T11:30:00-07:00",
@@ -25635,6 +25868,79 @@
     ]
   },
   {
+    "id": "14712e3a03ea",
+    "title": "Paella on the Patio",
+    "start": "2026-12-11T12:00:00-07:00",
+    "end": "2026-12-11T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://boisemom.com/event/paella-on-the-patio/2026-12-11/",
+    "description": "Join us for paella on the patio at noon until sold out! https://www.thebasquemarket.com/calendar?category=PAELLA%20AVAILABLE ADDRESS On the Basque Block at 608 W Grove St, Boise, ID 83702 PARKING INFORMATION: Download our recommended parking guide here .",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/paella-on-the-patio/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ],
+    "city": "Boise"
+  },
+  {
+    "id": "33f7dd993438",
+    "title": "Indian Creek Plaza Ice Skating",
+    "start": "2026-12-11T12:00:00-07:00",
+    "end": "2026-12-11T22:30:00-07:00",
+    "allDay": false,
+    "venue": "Indian Creek Plaza",
+    "venueKey": "indian-creek-plaza",
+    "city": "Caldwell",
+    "category": "sports",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event",
+      "ice-skating",
+      "kids"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://boisemom.com/event/indian-creek-plaza-ice-skating-2/2026-12-11/",
+    "description": "Experience the magic of winter at Indian Creek Plaza’s one-of-a-kind Ice Ribbon! For questions regarding ice skating, please call: Lactalis Skate Shoppe (208) 800-9032 THE 2026-2027 SKATE SEASON OPENS NOVEMBER 20, 2026! Reserve your skate sessions for the 2026–27 season now! Tickets fill up quick...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/indian-creek-plaza-ice-skating-2/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "5f3e870eb5ed",
+    "title": "Your Health Idaho",
+    "start": "2026-12-11T12:00:00-07:00",
+    "end": "2026-12-11T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Ada Community Library, Victory Branch",
+    "venueKey": "ada-community-library-victory-branch",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.google.com/calendar/event?eid=Mzc2YnFoOXQyMzZpaHV2OGxrMWphdDVkc3IgYWRhbGliLm9yZ19iMzRzbHRlOGhva2ZuN2NvbWFpdm11dTA5MEBn&ctz=America/Boise",
+    "description": "Your Health Idaho will be at the library with personalized in-person assistance from knowledgeable agents to help you apply for health insurance and select a health plan.",
+    "sources": [
+      {
+        "name": "ada-library-victory",
+        "url": "https://www.google.com/calendar/event?eid=Mzc2YnFoOXQyMzZpaHV2OGxrMWphdDVkc3IgYWRhbGliLm9yZ19iMzRzbHRlOGhva2ZuN2NvbWFpdm11dTA5MEBn&ctz=America/Boise",
+        "fetchedAt": "2026-11-11T00:10:09Z"
+      }
+    ]
+  },
+  {
     "id": "6992b2388a55",
     "title": "Culinary for Teens & Adults",
     "start": "2026-12-11T12:00:00-07:00",
@@ -25653,6 +25959,1644 @@
         "name": "gem-county-chamber",
         "url": "https://business.emmettidaho.com/events/details/culinary-for-teens-adults-12-11-2026-17356",
         "fetchedAt": "2026-11-26T07:04:51Z"
+      }
+    ]
+  },
+  {
+    "id": "f330d91dccf1",
+    "title": "Chatty Crafters",
+    "start": "2026-12-11T12:00:00-07:00",
+    "end": "2026-12-11T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Mountain Home Public Library",
+    "venueKey": "mountain-home-public-library",
+    "city": "Mountain Home",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://mhlibrary.libcal.com/event/15876933",
+    "description": "Every Friday at noon the Chatty Crafters meet in the commons area at the Mountain Home Public Library to knit, crochet, sew, bead, etc. while socializing with other crafty community members. All levels of experience are welcome to join. Please bring your own materials or check out a craft kit fro...",
+    "sources": [
+      {
+        "name": "mountain-home-library",
+        "url": "https://mhlibrary.libcal.com/event/15876933",
+        "fetchedAt": "2026-11-06T07:04:43Z"
+      }
+    ]
+  },
+  {
+    "id": "0cba8d2e0711",
+    "title": "Yoga for Wellbeing",
+    "start": "2026-12-11T13:00:00-07:00",
+    "end": "2026-12-11T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Caldwell Public Library",
+    "venueKey": "caldwell-public-library",
+    "city": "Caldwell",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.caldwellpubliclibrary.org/events/yoga-for-wellbeing-2026-12-11-13-00",
+    "description": "All skill levels welcome. Bring your own mat. Ages 18+",
+    "sources": [
+      {
+        "name": "caldwell-public-library",
+        "url": "https://www.caldwellpubliclibrary.org/events/yoga-for-wellbeing-2026-12-11-13-00",
+        "fetchedAt": "2026-12-08T07:04:04Z"
+      }
+    ]
+  },
+  {
+    "id": "2a8a08619980",
+    "title": "Fit and Fall Proof",
+    "start": "2026-12-11T13:00:00-07:00",
+    "end": "2026-12-11T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Boise Public Library",
+    "venueKey": "boise-public-library",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://boisepubliclibrary.libcal.com/event/15844074",
+    "description": "™ is designed to help senior citizens prevent injuries and the subsequent loss of independence. Class participants learn simple exercises to increase strength, balance and endurance, which can help prevent the accidental falls and tripping sometimes associated with age. Registration is required....",
+    "sources": [
+      {
+        "name": "boise-public-library",
+        "url": "https://boisepubliclibrary.libcal.com/event/15844074",
+        "fetchedAt": "2026-11-16T07:09:38Z"
+      }
+    ]
+  },
+  {
+    "id": "d7e776514612",
+    "title": "Explorer's Club",
+    "start": "2026-12-11T13:00:00-07:00",
+    "end": "2026-12-11T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Ada Community Library, Lake Hazel Branch",
+    "venueKey": "ada-community-library-lake-hazel-branch",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.google.com/calendar/event?eid=M2hrN2JnZTJqZzhhdTFzaTkybHMwZGRqY29fMjAyNjEyMTFUMjAwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise",
+    "description": "Fun and engaging activities for adults with developmental disabilities. Ages 18+",
+    "sources": [
+      {
+        "name": "ada-library-lake-hazel",
+        "url": "https://www.google.com/calendar/event?eid=M2hrN2JnZTJqZzhhdTFzaTkybHMwZGRqY29fMjAyNjEyMTFUMjAwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise",
+        "fetchedAt": "2026-11-11T00:10:09Z"
+      }
+    ]
+  },
+  {
+    "id": "d168d474c685",
+    "title": "Nature Journaling",
+    "start": "2026-12-11T13:30:00-07:00",
+    "end": "2026-12-11T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "city": "Garden City",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://boisemom.com/event/nature-journaling-2/2026-12-11/",
+    "description": "Nature Journaling 101 Fridays, October 9th – 30th, 1:30-3:00pm Join nature journaling educator Mary Ann Reuter for a four-week introductory workshop exploring birds, insects, trees, and the changing fall landscape. Each 1.5-hour session combines indoor instruction with outdoor sketching, writing,...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/nature-journaling-2/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "006fc771a6bf",
+    "title": "Community Holiday Party and Resource Fair",
+    "start": "2026-12-11T14:30:00-07:00",
+    "end": "2026-12-11T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Boise Public Library",
+    "venueKey": "boise-public-library",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://boisepubliclibrary.libcal.com/event/17215307",
+    "description": "The holidays are for everyone! We will celebrate together with coffee, food, music, and conversation. We’ll be joined by many of our community partners for a resource fair, including free haircuts for those in need, provided by Paul Mitchell School. Attending community partners will include: Terr...",
+    "sources": [
+      {
+        "name": "boise-public-library",
+        "url": "https://boisepubliclibrary.libcal.com/event/17215307",
+        "fetchedAt": "2026-11-16T07:09:38Z"
+      }
+    ]
+  },
+  {
+    "id": "8fa255b8a14e",
+    "title": "Community Holiday Resource Party ￼",
+    "start": "2026-12-11T14:30:00-07:00",
+    "end": "2026-12-11T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Treasure Valley",
+    "venueKey": "various-treasure-valley",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://ktsy.org/single-event/community-holiday-resource-party/",
+    "description": "Community Holiday Resource Party ￼The holidays are for everyone! We will celebrate together with coffee, food, music, and conversation. We’ll be joined by many of our community partners for a resource fair, including free haircuts for those in need, provided by Paul Mitchell School. Attending com...",
+    "sources": [
+      {
+        "name": "ktsy-community-events",
+        "url": "https://ktsy.org/single-event/community-holiday-resource-party/",
+        "fetchedAt": "2026-12-08T07:04:04Z"
+      }
+    ]
+  },
+  {
+    "id": "dbce0ae02050",
+    "title": "Re-Share Community Resource Fair",
+    "start": "2026-12-11T14:30:00-07:00",
+    "end": "2026-12-11T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Ustick Library",
+    "venueKey": "ustick-library",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://ktsy.org/single-event/re-share-community-resource-fair/",
+    "description": "The holidays are for everyone! We will celebrate together with coffee, food, music, and conversation. We’ll be joined by many of our community partners for a resource fair, including free haircuts for those in need, provided by Paul Mitchell School. Attending community partners will include: Terr...",
+    "sources": [
+      {
+        "name": "ktsy-community-events",
+        "url": "https://ktsy.org/single-event/re-share-community-resource-fair/",
+        "fetchedAt": "2026-12-08T07:04:04Z"
+      }
+    ]
+  },
+  {
+    "id": "52341855f3b9",
+    "title": "Members Only Parent/Child Wrapping Party",
+    "start": "2026-12-11T15:00:00-07:00",
+    "end": "2026-12-11T16:00:00-07:00",
+    "allDay": false,
+    "venue": "The Little Gym of Boise (West)",
+    "venueKey": "little-gym-boise-west",
+    "city": "Garden City",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://store.unleashedbrands.com/the-little-gym/boisewestid/schedule/class?date=2026-12-11&eventType=Drop-In%20%26%20Events",
+    "sources": [
+      {
+        "name": "little-gym-boise-west",
+        "url": "https://store.unleashedbrands.com/the-little-gym/boisewestid/schedule/class?date=2026-12-11&eventType=Drop-In%20%26%20Events",
+        "fetchedAt": "2026-11-06T23:33:12Z"
+      }
+    ]
+  },
+  {
+    "id": "72a15462ee9e",
+    "title": "Happy Hour at Bittercreek Alehouse",
+    "start": "2026-12-11T15:00:00-07:00",
+    "end": "2026-12-11T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Bittercreek Alehouse",
+    "venueKey": "bittercreek-alehouse",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://happyhourhawk.com/id/boise/venues/bittercreek-alehouse",
+    "description": "Bittercreek Alehouse on North 8th Street in downtown Boise runs its Low Power Happy Hour Monday through Friday from 3 to 6pm. See current hours and specials for Bittercreek Alehouse on HappyHourHawk, along with more Boise happy hours.",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://happyhourhawk.com/id/boise/venues/bittercreek-alehouse",
+        "fetchedAt": "2026-12-12T07:04:44Z"
+      }
+    ]
+  },
+  {
+    "id": "92f6acdd51e4",
+    "title": "Winter Skate at The Village",
+    "start": "2026-12-11T15:00:00-07:00",
+    "end": "2026-12-11T21:00:00-07:00",
+    "allDay": false,
+    "venue": "The Village",
+    "venueKey": "the-village",
+    "city": "Meridian",
+    "category": "sports",
+    "tags": [
+      "family-friendly",
+      "holiday-event",
+      "ice-skating"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/winter-skate-at-the-village-4/2026-12-11/",
+    "description": "Ice Skating at The Village Rink! November 14th-January 19th (weather permitting) HOURS: Mon-Fri 3-9pm Saturday 12-9pm Sunday 12-6pm HOLIDAY HOURS: November 19th – Closed for Tree Lighting Thanksgiving – 12-6pm Christmas Eve – 12-6pm Christmas CLOSED Extended Hours during Thanksgiving & Christmas...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/winter-skate-at-the-village-4/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "cad143ef8b42",
+    "title": "Open Studios: MOVE Studio",
+    "start": "2026-12-11T15:00:00-07:00",
+    "end": "2026-12-11T18:00:00-07:00",
+    "allDay": false,
+    "venue": "JUMP",
+    "venueKey": "jump",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "M",
+    "url": "https://jumpboise.org/events/open-studios-move-studio",
+    "sources": [
+      {
+        "name": "jump-boise",
+        "url": "https://jumpboise.org/events/open-studios-move-studio",
+        "fetchedAt": "2026-12-05T07:04:10Z"
+      }
+    ]
+  },
+  {
+    "id": "0488c5c6d9cf",
+    "title": "Literature in the Garden: Nature Ornaments",
+    "start": "2026-12-11T15:30:00-07:00",
+    "end": "2026-12-11T16:30:00-07:00",
+    "allDay": false,
+    "venue": "Nampa Public Library",
+    "venueKey": "nampa-public-library",
+    "city": "Nampa",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://nampalibrary.libcal.com/event/14661634",
+    "description": "This month come in and learn about what some animals do during the winter and make your very own ornament out of nature! This fun program is part of the Junior Master Gardener curriculum which aims to engage children through garden and ecology-themed children's books and helps inspire learning th...",
+    "sources": [
+      {
+        "name": "nampa-public-library",
+        "url": "https://nampalibrary.libcal.com/event/14661634",
+        "fetchedAt": "2026-11-04T06:01:16Z"
+      }
+    ]
+  },
+  {
+    "id": "14a1d6d4b6db",
+    "title": "Game Day",
+    "start": "2026-12-11T15:30:00-07:00",
+    "end": "2026-12-11T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Kuna Library",
+    "venueKey": "kuna-library",
+    "city": "Kuna",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://kunalibrary.libcal.com/event/17360168",
+    "description": "We are breaking out all the fun games on Fridays! During September, our weekly game themes are: 9/4 Cooperative Games 9/11 Dice Games 9/18 Fun Pieces Games 9/25 Number Games",
+    "sources": [
+      {
+        "name": "kuna-library",
+        "url": "https://kunalibrary.libcal.com/event/17360168",
+        "fetchedAt": "2026-11-06T07:04:43Z"
+      }
+    ]
+  },
+  {
+    "id": "216cc85b8c7f",
+    "title": "Drop-In Activities",
+    "start": "2026-12-11T15:30:00-07:00",
+    "end": "2026-12-11T16:30:00-07:00",
+    "allDay": false,
+    "venue": "Ada Community Library, Hidden Springs Branch",
+    "venueKey": "ada-community-library-hidden-springs-branch",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.google.com/calendar/event?eid=NnIxajNjdmZ2MzYzYTJmcmpiNzJpb2hya3BfMjAyNjEyMTFUMjIzMDAwWiBhZGFsaWIub3JnXzJlbTB2anJwMGliZ3IxcWk4ZGc1a2podmtnQGc&ctz=America/Boise",
+    "description": "Fridays we’ll have drop-in activities set out like cornhole, ring toss, bucket ball, and more! WHERE: Hidden Springs Branch Library",
+    "sources": [
+      {
+        "name": "ada-library-hidden-springs",
+        "url": "https://www.google.com/calendar/event?eid=NnIxajNjdmZ2MzYzYTJmcmpiNzJpb2hya3BfMjAyNjEyMTFUMjIzMDAwWiBhZGFsaWIub3JnXzJlbTB2anJwMGliZ3IxcWk4ZGc1a2podmtnQGc&ctz=America/Boise",
+        "fetchedAt": "2026-11-14T07:04:21Z"
+      }
+    ]
+  },
+  {
+    "id": "0cf17dd65c0a",
+    "title": "LEGO Club",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Boise Public Library",
+    "venueKey": "boise-public-library",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://boisepubliclibrary.libcal.com/event/16458734",
+    "description": "Come hang out and build with LEGO bricks! We will get creative and use our imaginations, with new themes every week!",
+    "sources": [
+      {
+        "name": "boise-public-library",
+        "url": "https://boisepubliclibrary.libcal.com/event/16458734",
+        "fetchedAt": "2026-11-16T07:09:38Z"
+      }
+    ]
+  },
+  {
+    "id": "10c0cc8f4635",
+    "title": "Candy Canes with the Mayor",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T18:00:00-07:00",
+    "allDay": false,
+    "venue": "City of Kuna",
+    "venueKey": "city-of-kuna",
+    "city": "Kuna",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly",
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://www.kunacity.id.gov/Calendar.aspx?EID=4499",
+    "sources": [
+      {
+        "name": "city-of-kuna",
+        "url": "https://www.kunacity.id.gov/Calendar.aspx?EID=4499",
+        "fetchedAt": "2026-12-01T07:12:26Z"
+      },
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/candy-canes-with-the-mayor/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      }
+    ],
+    "description": "Meet Kuna Mayor Stear at the annual Candy Canes with the Mayor on Friday, December 11, 2026, from 4 to 6 PM at Kuna City Chambers, 757 W. 4th Street. The mayor hands out candy canes, and there’s hot chocolate or cider, holiday treats, a Santa mailbox for letters, coloring and crafts for kids, and...",
+    "costTier": "free"
+  },
+  {
+    "id": "145e3404f6bc",
+    "title": "LGBTQ+ Night at Franz Witte McCall",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T18:00:00-07:00",
+    "allDay": false,
+    "venue": "McCall area",
+    "venueKey": "mccall-area",
+    "city": "Valley County",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://visitmccall.org/event/lgbtq-night-at-franz-witte-mccall/",
+    "description": "Join us at Franz Witte McCall for a festive evening celebrating love, inclusion, and the freedom to be yourself. Friday, December 11 4–6 PM Enjoy wine, appetizers, and 20% off eligible in-store purchases, excluding Christmas trees and live goods. Come as you are. Bring someone you love. Let's cel...",
+    "sources": [
+      {
+        "name": "visit-mccall",
+        "url": "https://visitmccall.org/event/lgbtq-night-at-franz-witte-mccall/",
+        "fetchedAt": "2026-12-05T07:04:10Z"
+      }
+    ]
+  },
+  {
+    "id": "4b0ab0a6e558",
+    "title": "LEGO Club | Bown Library!",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Library! at Bown Crossing",
+    "venueKey": "library-at-bown-crossing",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [
+      "free-admission",
+      "library-program"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://boisemom.com/event/lego-club-bown-library/2026-12-11/",
+    "description": "Come hang out and build with LEGO bricks! We will get creative and use our imaginations, with new themes every week!",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/lego-club-bown-library/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "4d004baa0e46",
+    "title": "Read to a Therapy Dog | Hillcrest Library!",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Library! at Hillcrest",
+    "venueKey": "library-at-hillcrest",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://boisemom.com/event/read-to-a-therapy-dog-hillcrest-library/2026-12-11/",
+    "description": "Join us for our Read to a Therapy Dog program, where kids get a chance to practice their reading skills by reading to a Certified Therapy Dog named Moseley! Kids can read for 5-10 minutes, and Mo will love it! Children may believe they are teaching the dog to read, but they are actually teaching...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/read-to-a-therapy-dog-hillcrest-library/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "4f611a00b840",
+    "title": "Sewing Club for Kids",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Boise Public Library",
+    "venueKey": "boise-public-library",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [
+      "free-admission",
+      "kids",
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://boisepubliclibrary.libcal.com/event/15302398",
+    "description": "Come learn how to sew or expand your skills at our weekly Sewing Club for Kids! We'll have sewing machines, fabric, and all the notions you need to sew your own projects. A variety of beginner and intermediate patterns will be provided for both hand and machine stitching.",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/sewing-club-for-kids-6/2026-12-11/",
+        "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "boise-public-library",
+        "url": "https://boisepubliclibrary.libcal.com/event/15302398",
+        "fetchedAt": "2026-11-16T07:09:38Z"
+      }
+    ],
+    "costTier": "free"
+  },
+  {
+    "id": "516184a27402",
+    "title": "Read to a Therapy Dog",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Boise Public Library",
+    "venueKey": "boise-public-library",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://boisepubliclibrary.libcal.com/event/15185074",
+    "description": "Join us for our Read to a Therapy Dog program, where kids get a chance to practice their reading skills by reading to a Certified Therapy Dog named Moseley! Kids can read for 5-10 minutes, and Mo will love it! Children may believe they are teaching the dog to read, but they are actually teaching...",
+    "sources": [
+      {
+        "name": "boise-public-library",
+        "url": "https://boisepubliclibrary.libcal.com/event/15185074",
+        "fetchedAt": "2026-11-16T07:09:38Z"
+      }
+    ]
+  },
+  {
+    "id": "6321d0964d9f",
+    "title": "Holidays on the Grove",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T21:00:00-07:00",
+    "allDay": false,
+    "venue": "The Grove Plaza",
+    "venueKey": "the-grove-plaza",
+    "city": "Boise",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "concert",
+      "family-friendly",
+      "holiday-event"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/holidays-on-the-grove-2/2026-12-11/",
+    "description": "Join us for festive and fun Holidays on the Grove in the heart of Downtown Boise. Shop local and enjoy tasty treats from local businesses on the Grove Plaza, located at 827 W. Main Street, from November 27 through December 19. Plus, enjoy live performances and additional programming on weekends....",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/holidays-on-the-grove-2/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "7913ab8ba295",
+    "title": "Young Knitters Club",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Caldwell Public Library",
+    "venueKey": "caldwell-public-library",
+    "city": "Caldwell",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.caldwellpubliclibrary.org/events/young-knitters-club-2026-12-11-16-00",
+    "description": "Learn how to knit! Supplies will be available or you may bring your own and beginners are welcome. (Ages 8-14)",
+    "sources": [
+      {
+        "name": "caldwell-public-library",
+        "url": "https://www.caldwellpubliclibrary.org/events/young-knitters-club-2026-12-11-16-00",
+        "fetchedAt": "2026-12-08T07:04:04Z"
+      }
+    ]
+  },
+  {
+    "id": "89f675a14f90",
+    "title": "Finding 43 Christmas Market",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "city": "Other",
+    "category": "holiday-seasonal",
+    "tags": [
+      "family-friendly",
+      "free-admission",
+      "holiday-event",
+      "holiday-market",
+      "kids",
+      "santa"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://boisemom.com/event/finding-43-christmas-market/2026-12-11/",
+    "description": "Something merry is coming to the Treasure Valley! We’re so excited to announce the FIRST ANNUAL Finding 43 Real Estate Christmas Market! A FREE, family-friendly holiday event created to bring the Treasure Valley together for a weekend full of Christmas magic, local shopping, and festive fun! Arti...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/finding-43-christmas-market/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "98eea2b23e65",
+    "title": "DJ Nights on the Ice with DJ Mateo & Friends",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T20:00:00-07:00",
+    "allDay": false,
+    "venue": "The Village",
+    "venueKey": "the-village",
+    "city": "Meridian",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/dj-nights-on-the-ice-with-dj-mateo-friends/2026-12-11/",
+    "description": "DJ Nites on the Ice with DJ Mateo & Friends Friday Nights | 4–8 PM | The Village at Meridian Friday nights just got a whole lot cooler! Lace up your skates and join us for DJ Nites on the Ice featuring DJ Mateo & Friends! Each week brings a new themed skating experience filled with great music, f...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/dj-nights-on-the-ice-with-dj-mateo-friends/2026-12-11/",
+        "fetchedAt": "2026-11-06T07:04:43Z"
+      }
+    ]
+  },
+  {
+    "id": "c2b0b26d18b2",
+    "title": "TRICA Snow Globe",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T19:00:00-07:00",
+    "allDay": false,
+    "venue": "TRICA",
+    "venueKey": "trica",
+    "city": "Boise",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event",
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://boisemom.com/event/trica-snow-globe/2026-12-11/",
+    "description": "This Decemeber our immersive indoor winter event is back! Designed specifically for families, and rooted in TRICA’s mission to empower youth through the arts, this sensory-rich experience celebrates community and artistic expression through vibrant performances and interactive spaces. Snow Globe...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/trica-snow-globe/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ],
+    "costTier": "$$"
+  },
+  {
+    "id": "f28da028ebd6",
+    "title": "Panel Power: A Comic Book Club for Teens!",
+    "start": "2026-12-11T16:00:00-07:00",
+    "end": "2026-12-11T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Boise Public Library",
+    "venueKey": "boise-public-library",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://boisepubliclibrary.libcal.com/event/17111949",
+    "description": "Panel Power is a every other week meeting for teen comic book fans. It happens after school on the 1st and 3rd Fridays of the month. This club will have history lessons, group discussions, craft activities, and more. Come down and meet with other nerds about graphic novels, superheroes, and all t...",
+    "sources": [
+      {
+        "name": "boise-public-library",
+        "url": "https://boisepubliclibrary.libcal.com/event/17111949",
+        "fetchedAt": "2026-12-09T07:06:27Z"
+      }
+    ]
+  },
+  {
+    "id": "182caf2a0d13",
+    "title": "Adult Lego Club",
+    "start": "2026-12-11T16:30:00-07:00",
+    "end": "2026-12-11T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Caldwell Public Library",
+    "venueKey": "caldwell-public-library",
+    "city": "Caldwell",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.caldwellpubliclibrary.org/events/adult-lego-club-2026-12-11-16-30",
+    "description": "Unleash your imagination and build incredible creations with fellow LEGO enthusiasts at our program Adult LEGO Club! Join us for brick-building fun and endless creativity. (Ages 16+)",
+    "sources": [
+      {
+        "name": "caldwell-public-library",
+        "url": "https://www.caldwellpubliclibrary.org/events/adult-lego-club-2026-12-11-16-30",
+        "fetchedAt": "2026-12-08T07:04:04Z"
+      }
+    ]
+  },
+  {
+    "id": "40c52f3c7249",
+    "title": "Beginner Dungeons and Dragons",
+    "start": "2026-12-11T16:30:00-07:00",
+    "end": "2026-12-11T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Nampa Public Library",
+    "venueKey": "nampa-public-library",
+    "city": "Nampa",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://nampalibrary.libcal.com/event/14615686",
+    "description": "Learn the basics of Dungeons and Dragons while building skills in team work, storytelling, and creative problem solving. Ages 9-12 Offered on the 2nd and 4th Friday of the month. Both sessions are identical, please only sign up for one. Space is limited. Register required below.",
+    "sources": [
+      {
+        "name": "nampa-public-library",
+        "url": "https://nampalibrary.libcal.com/event/14615686",
+        "fetchedAt": "2026-11-04T06:01:16Z"
+      }
+    ]
+  },
+  {
+    "id": "776066d953c5",
+    "title": "Members Only PreK and Grade School Wrapping Party",
+    "start": "2026-12-11T16:30:00-07:00",
+    "end": "2026-12-11T17:30:00-07:00",
+    "allDay": false,
+    "venue": "The Little Gym of Boise (West)",
+    "venueKey": "little-gym-boise-west",
+    "city": "Garden City",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://store.unleashedbrands.com/the-little-gym/boisewestid/schedule/class?date=2026-12-11&eventType=Drop-In%20%26%20Events",
+    "sources": [
+      {
+        "name": "little-gym-boise-west",
+        "url": "https://store.unleashedbrands.com/the-little-gym/boisewestid/schedule/class?date=2026-12-11&eventType=Drop-In%20%26%20Events",
+        "fetchedAt": "2026-11-06T23:33:12Z"
+      }
+    ]
+  },
+  {
+    "id": "03b265a94dcb",
+    "title": "Christmas Experience at the Castle Gardens",
+    "start": "2026-12-11T17:00:00-07:00",
+    "end": "2026-12-11T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "holiday-event",
+      "santa"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://boisemom.com/event/christmas-experience-at-the-castle-gardens/2026-12-11/",
+    "description": "🎄 CHRISTMAS EXPERIENCE AT THE CASTLE IS NOW OPEN! 🎅❄️ Experience the magic of Christmas at The Castle Gardens in Kuna, Idaho! 📅 Now through December 22 📍 2050 N Meridian Rd, Kuna, Idaho Space is limited for each experience. Reserve your family’s tickets today! Visit thecastlegardens.com/chris...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/christmas-experience-at-the-castle-gardens/2026-12-11/",
+        "fetchedAt": "2026-12-01T07:12:26Z"
+      }
+    ],
+    "city": "Kuna"
+  },
+  {
+    "id": "081fbee1ad0b",
+    "title": "Christmas in Color",
+    "start": "2026-12-11T17:00:00-07:00",
+    "end": "2026-12-11T22:00:00-07:00",
+    "allDay": false,
+    "venue": "Roaring Springs",
+    "venueKey": "roaring-springs",
+    "city": "Meridian",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/christmas-in-color-2/2026-12-11/",
+    "description": "Christmas in Color is a popular, family-friendly drive-thru holiday light show located in the Boise area (at Roaring Springs Water Park in nearby Meridian, after previously running at Expo Idaho). Synchronized Lights & Music: Millions of colorful lights, giant candy canes, snowmen, and glowing ar...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/christmas-in-color-2/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "54e9c75ecba2",
+    "title": "Visit with Santa & the Grinch",
+    "start": "2026-12-11T17:00:00-07:00",
+    "end": "2026-12-11T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Mountain Home Public Library",
+    "venueKey": "mountain-home-public-library",
+    "city": "Mountain Home",
+    "category": "holiday-seasonal",
+    "tags": [
+      "santa"
+    ],
+    "size": "M",
+    "url": "https://mhlibrary.libcal.com/event/18002507",
+    "description": "Join Santa and the Grinch around the Christmas tree on Friday, December 11th at 5:00 pm for cute pictures and a magical gift! There will be a special performance by the StarDust Dancers & hot chocolate provided by Mudslingers Drinks & Eats. This event is FREE and sponsored by Friends of the Libra...",
+    "sources": [
+      {
+        "name": "mountain-home-library",
+        "url": "https://mhlibrary.libcal.com/event/18002507",
+        "fetchedAt": "2026-11-11T00:10:09Z"
+      }
+    ]
+  },
+  {
+    "id": "5941c100536b",
+    "title": "Holiday Ornament and Craft Night | Downtown YMCA",
+    "start": "2026-12-11T17:00:00-07:00",
+    "end": "2026-12-11T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Downtown Boise YMCA",
+    "venueKey": "downtown-boise-ymca",
+    "city": "Boise",
+    "category": "holiday-seasonal",
+    "tags": [
+      "family-friendly",
+      "holiday-event",
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://boisemom.com/event/holiday-ornament-and-craft-night-downtown-ymca/",
+    "description": "Get into the holiday spirit with a festive evening of creativity! Families are invited to make ornaments and holiday crafts together while enjoying quality time, seasonal fun, and plenty of holiday cheer. December 11, 2026 5:00 pm – 7:00 pm Downtown Boise",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/holiday-ornament-and-craft-night-downtown-ymca/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "5bccfb152e2b",
+    "title": "Lost in Christmas A Walk-Through Light Maze",
+    "start": "2026-12-11T17:00:00-07:00",
+    "end": "2026-12-11T22:00:00-07:00",
+    "allDay": false,
+    "venue": "Shindig Farms",
+    "venueKey": "shindig-farms",
+    "city": "Nampa",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event",
+      "kids",
+      "santa"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://boisemom.com/event/lost-in-christmas-a-walk-through-light-maze/2026-12-11/",
+    "description": "Over 3 million Christmas lights at the Treasure Valley only walk-through holiday maze. A magical winter experience for families across the Treasure Valley. General admission PRICING (DEPENDS ON DAY) (PLUS TAX) Includes: Illuminated Straw Maze [Over 1 million lights] Santa Meet & Greet Grinch Time...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/lost-in-christmas-a-walk-through-light-maze/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "a007067b4992",
+    "title": "Millennial Choirs and Orchestras: FALL ON YOUR KNEES",
+    "start": "2026-12-11T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Morrison Center for the Performing Arts",
+    "venueKey": "morrison-center-for-the-performing-arts",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "concert",
+      "family-friendly",
+      "holiday-event",
+      "kids",
+      "symphony",
+      "theater"
+    ],
+    "size": "L",
+    "url": "https://www.ticketmaster.com/millennial-choirs-and-orchestras-fall-on-boise-idaho-12-11-2026/event/1E00653CD67BF6EF",
+    "description": "-All seats are reserved. -Everyone through the door, regardless of age, requires a ticket. -Guests who arrive late will be seated at the discretion of Management. -The Morrison Center reserves the right to search all bags. -Clutches or purses no larger than 14×14 are permitted. -Large purses, tot...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/millennial-choirs-orchestras-fall-on-your-knees/2026-12-11/1/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "boise-state-arts",
+        "url": "https://events.boisestate.edu/event/millennial-choirs-orchestras-fall-on-your-knees-4316",
+        "fetchedAt": "2026-12-09T07:06:27Z"
+      },
+      {
+        "name": "morrison-center",
+        "url": "https://www.ticketmaster.com/millennial-choirs-and-orchestras-fall-on-boise-idaho-12-11-2026/event/1E00653CD67BF6EF",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/millennial-choirs-and-orchestras-tickets-boise-morrison-center-12-11-2026/production/7626515",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ],
+    "costTier": "$$",
+    "end": "2026-12-11T19:00:00-07:00"
+  },
+  {
+    "id": "b9343e005053",
+    "title": "Magic the Gathering: Commander League | Fridays At ABU Games",
+    "start": "2026-12-11T17:00:00-07:00",
+    "end": "2026-12-11T21:00:00-07:00",
+    "allDay": false,
+    "venue": "ABU Games",
+    "venueKey": "abu-games",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/abu-games-events/events/317531867/",
+    "description": "Welcome to Friday Night Commander League at ABU Games! A Magic the Gathering event devoted entirely to Commander Format! Prize support uses a raffle system where you earn up to three tickets in the evening. One ticket is automatically earned for registering. Additional tickets are earned through...",
+    "sources": [
+      {
+        "name": "meetup-abu-games-events",
+        "url": "https://www.meetup.com/abu-games-events/events/317531867/",
+        "fetchedAt": "2026-12-10T07:06:46Z"
+      }
+    ]
+  },
+  {
+    "id": "dbe846781279",
+    "title": "KidStrong Meridian | Parent’s Night Out",
+    "start": "2026-12-11T17:00:00-07:00",
+    "end": "2026-12-11T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://boisemom.com/event/kidstrong-meridian-parents-night-out/2026-12-11/",
+    "description": "KidStrong Parents Night Out Incoming… another Parents Night Out! They’ll build confidence, make friends and have a blast while you enjoy a night to yourself. 5–8 PM Ages 4–11 Sign up in the KidStrong app or give us a call at (208) 775-7272 to reserve your spot!",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/kidstrong-meridian-parents-night-out/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ],
+    "city": "Meridian"
+  },
+  {
+    "id": "1879afcf9cdc",
+    "title": "Trinket Trade: Holiday",
+    "start": "2026-12-11T17:30:00-07:00",
+    "end": "2026-12-11T20:00:00-07:00",
+    "allDay": false,
+    "venue": "JUMP",
+    "venueKey": "jump",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly",
+      "free-admission",
+      "holiday-event",
+      "kids"
+    ],
+    "size": "M",
+    "url": "https://jumpboise.org/events/trinket-trade-holiday",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/holiday-trinket-trade/",
+        "fetchedAt": "2026-11-04T06:01:16Z"
+      },
+      {
+        "name": "jump-boise",
+        "url": "https://jumpboise.org/events/trinket-trade-holiday",
+        "fetchedAt": "2026-11-04T06:01:16Z"
+      }
+    ],
+    "description": "FRIDAY DECEMBER 11TH | 5:30-8 PM | SHARE STUDIO | ALL AGES | FREE November and December Trinket Trades both fall on holidays, so instead, we’re having a holiday themed trade on December 11th! Do you love tiny adorable treasures? Do you make doodads and thingamabobs? Do you love turning old items...",
+    "costTier": "free"
+  },
+  {
+    "id": "709aa3e87b28",
+    "title": "Spin Jams: Flow Arts Gatherings",
+    "start": "2026-12-11T17:30:00-07:00",
+    "end": "2026-12-11T19:30:00-07:00",
+    "allDay": false,
+    "venue": "JUMP",
+    "venueKey": "jump",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "M",
+    "url": "https://jumpboise.org/events/spin-jams-fridays",
+    "sources": [
+      {
+        "name": "jump-boise",
+        "url": "https://jumpboise.org/events/spin-jams-fridays",
+        "fetchedAt": "2026-12-05T07:04:10Z"
+      }
+    ]
+  },
+  {
+    "id": "eb2a23ec0a8c",
+    "title": "Candy Cane Lane",
+    "start": "2026-12-11T17:30:00-07:00",
+    "end": "2026-12-11T23:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "free-admission",
+      "fundraiser",
+      "holiday-event"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://boisemom.com/event/candy-cane-lane/2026-12-11/",
+    "description": "The Story Behind Candy Cane Lane Eagle What started as a little friendly competition between neighbors has grown into a Christmas tradition that our family looks forward to every year! When we lived in our first neighborhood, we started decorating as a friendly competition with another family. Wh...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/candy-cane-lane/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ],
+    "city": "Eagle"
+  },
+  {
+    "id": "366536caaa09",
+    "title": "Miss May I & Born of Osiris",
+    "start": "2026-12-11T18:00:00-07:00",
+    "end": "2026-12-11T23:00:00-07:00",
+    "allDay": false,
+    "venue": "Shrine Social Club",
+    "venueKey": "shrine-social-club",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://www.mikebrowngroup.com/event/miss-may-i-born-of-osiris/",
+    "description": "Miss May I and Born of Osiris co-headline the Ballroom at the Shrine Social Club in Boise on Friday, December 11, 2026. Convictions and Downswing open. Doors open at 6 PM.",
+    "sources": [
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/miss-may-i-born-of-osiris/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      }
+    ]
+  },
+  {
+    "id": "d13de251c95f",
+    "title": "Tween Teen Christmas Party",
+    "start": "2026-12-11T18:00:00-07:00",
+    "end": "2026-12-11T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Gem County Recreation District",
+    "venueKey": "gem-county-recreation-district",
+    "city": "Emmett",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://business.emmettidaho.com/events/details/tween-teen-christmas-party-17348",
+    "description": "It's a holly-jolly takeover! We are combining Tween Night + Teen Night for ONE big Christmas Bash! Spend the night decorating Christmas cookies, playing hilarious holiday games, and hanging out with friends, all with plenty of Christmas cheer (and sprinkles!",
+    "sources": [
+      {
+        "name": "gem-county-chamber",
+        "url": "https://business.emmettidaho.com/events/details/tween-teen-christmas-party-17348",
+        "fetchedAt": "2026-11-24T07:04:19Z"
+      }
+    ]
+  },
+  {
+    "id": "d187163f78e7",
+    "title": "Winter Garden aGlow",
+    "start": "2026-12-11T18:00:00-07:00",
+    "end": "2026-12-11T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Idaho Botanical Garden",
+    "venueKey": "idaho-botanical-garden",
+    "city": "Boise",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "holiday-event"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/winter-garden-aglow-opening-2/2026-12-11/",
+    "description": "Come Together.Glow Together. Bundle up and wander a Garden glowing with 900,000 holiday lights, from lit-up trees and pathways to the all-new Lake of Lights on Outlaw Field. The lights are just the beginning Not a drive-through. You walk it, together: lights wrap the trees, follow winding paths a...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/winter-garden-aglow-opening-2/2026-12-11/",
+        "fetchedAt": "2026-11-03T17:00:01Z"
+      }
+    ]
+  },
+  {
+    "id": "fce03389798a",
+    "title": "Miss May I",
+    "start": "2026-12-11T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Shrine Social Club",
+    "venueKey": "shrine-social-club",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://link.dice.fm/Af11204f5c02",
+    "sources": [
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/miss-may-i-born-of-osiris/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "shrine-social-club",
+        "url": "https://link.dice.fm/Af11204f5c02",
+        "fetchedAt": "2026-11-28T07:04:17Z"
+      }
+    ],
+    "description": "Miss May I and Born of Osiris co-headline the Ballroom at the Shrine Social Club in Boise on Friday, December 11, 2026. Convictions and Downswing open. Doors open at 6 PM.",
+    "costTier": "$$",
+    "end": "2026-12-11T23:00:00-07:00"
+  },
+  {
+    "id": "5190dfd98acd",
+    "title": "Women’s Basketball: Boise State vs. Sacramento State",
+    "start": "2026-12-11T18:30:00-07:00",
+    "end": "2026-12-11T20:30:00-07:00",
+    "allDay": false,
+    "venue": "ExtraMile Arena",
+    "venueKey": "extramile-arena",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "XL",
+    "url": "https://www.mikebrowngroup.com/event/womens-basketball-boise-state-vs-sacramento-state/",
+    "description": "Boise State women’s basketball hosts Sacramento State at ExtraMile Arena in Boise on Friday, December 11, 2026. Doors open at 5:30 PM, and tipoff is at 6:30 PM.",
+    "sources": [
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/womens-basketball-boise-state-vs-sacramento-state/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      }
+    ]
+  },
+  {
+    "id": "87691eb57cd0",
+    "title": "Boise State University TMA - The Creators Collective",
+    "start": "2026-12-11T18:30:00-07:00",
+    "allDay": false,
+    "venue": "Danny Peterson Theatre",
+    "venueKey": "danny-peterson-theatre",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "theater"
+    ],
+    "size": "M",
+    "url": "https://www.ticketmaster.com/boise-state-university-tma-the-creators-boise-idaho-12-11-2026/event/1E00656ABC1C6529",
+    "description": "-Seating is general admission (first come-first served). -Everyone through the door, regardless of age, requires a ticket. -Guests who arrive late will be seated at the discretion of Management. In some instances late seating will not be allowed. -The Morrison Center reserves the right to search...",
+    "sources": [
+      {
+        "name": "danny-peterson-theatre",
+        "url": "https://www.ticketmaster.com/boise-state-university-tma-the-creators-boise-idaho-12-11-2026/event/1E00656ABC1C6529",
+        "fetchedAt": "2026-11-11T00:10:09Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-state-university-theatre-tickets-boise-danny-peterson-theatre-12-11-2026/production/7847095",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "9d1cb58331a8",
+    "title": "30th Annual Indoor Live Nativity",
+    "start": "2026-12-11T18:30:00-07:00",
+    "end": "2026-12-11T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Five Mile Church of the Nazarene",
+    "venueKey": "five-mile-church-of-the-nazarene",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://ktsy.org/single-event/30th-annual-indoor-live-nativity/",
+    "description": "Five Mile Church of the Nazarene invites families to its free Indoor Live Nativity on December 11 and 12. Performances begin at 6:30, 7:00, and 7:30 p.m. each evening. Actors retell the story of Christ’s birth, and guests can sing along to Christmas carols with a live band and chorus. Enjoy take-...",
+    "sources": [
+      {
+        "name": "ktsy-community-events",
+        "url": "https://ktsy.org/single-event/30th-annual-indoor-live-nativity/",
+        "fetchedAt": "2026-12-08T07:04:04Z"
+      }
+    ]
+  },
+  {
+    "id": "bf4646184e7b",
+    "title": "Spanish Group Dinner at Leku Ona",
+    "start": "2026-12-11T18:30:00-07:00",
+    "end": "2026-12-11T20:30:00-07:00",
+    "allDay": false,
+    "venue": "Leku Ona",
+    "venueKey": "leku-ona",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boiselanguage/events/317666604/",
+    "description": "*Note: this bar/restaurant has limited seating. If you want to attend, please RSVP by December 9 so Jenny can reserve tables, and update your RSVP if your plans change. Queridos amigos, Please join us at Leku Ona in downtown Boise for a delicious dinner, Spanish conversation/practice, and connect...",
+    "sources": [
+      {
+        "name": "meetup-boiselanguage",
+        "url": "https://www.meetup.com/boiselanguage/events/317666604/",
+        "fetchedAt": "2026-12-02T07:11:45Z"
+      }
+    ]
+  },
+  {
+    "id": "d0c1d6f9fbb4",
+    "title": "A Very Merry Bing Comedy Hour",
+    "start": "2026-12-11T18:30:00-07:00",
+    "end": "2026-12-11T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Brown Beard Brewing Company",
+    "venueKey": "brown-beard-brewing-company",
+    "city": "Garden City",
+    "category": "performing-arts",
+    "tags": [
+      "comedy"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://www.eventbrite.com/e/a-very-merry-bing-comedy-hour-tickets-2003434462408",
+    "description": "The Bing Comedy Hour brings its most festive show of the year to Brown Beard Brewing!",
+    "sources": [
+      {
+        "name": "eventbrite-emmett",
+        "url": "https://www.eventbrite.com/e/a-very-merry-bing-comedy-hour-tickets-2003434462408",
+        "fetchedAt": "2026-12-11T18:45:06Z"
+      }
+    ]
+  },
+  {
+    "id": "e7d05a64e6c4",
+    "title": "Boise State University Women's Basketball vs Sacramento State - Youth Team Night",
+    "start": "2026-12-11T18:30:00-07:00",
+    "end": "2026-12-11T20:30:00-07:00",
+    "allDay": false,
+    "venue": "ExtraMile Arena",
+    "venueKey": "extramile-arena",
+    "city": "Boise",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "XL",
+    "url": "https://admin.broncosports.com/calendar.aspx?game_id=23290&sport_id=10",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/bsu-womens-basketball-game/2026-12-11/",
+        "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "boise-state-athletics",
+        "url": "https://admin.broncosports.com/calendar.aspx?game_id=23290&sport_id=10",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/womens-basketball-boise-state-vs-sacramento-state/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "visit-boise",
+        "url": "https://broncosports.com/sports/womens-basketball/schedule",
+        "fetchedAt": "2026-12-12T07:04:44Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-state-broncos-womens-basketball-tickets-extramile-arena-12-11-2026--sports-ncaa-womens-basketball/production/7870691",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ],
+    "description": "The Boise State Broncos women's basketball team represents Boise State University in Boise, Idaho, United States. The school's team currently competes in the Pac-12 Conference. They play their home games at ExtraMile Arena."
+  },
+  {
+    "id": "71618f04bf33",
+    "title": "Paint Nite",
+    "start": "2026-12-11T19:00:00-07:00",
+    "end": "2026-12-11T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Amsterdam Lounge",
+    "venueKey": "amsterdam-lounge",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://tinyurl.com/y8v52twy",
+    "description": "Paint Nite at Amsterdam Lounge: Sip, Paint & Unwind! Looking for a fun night out in Boise? Join Paint Nite Boise at Amsterdam Lounge for a creative evening filled with painting, laughter, and good company! Follow along with a guided painting experience and create your own artwork to take home, al...",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://tinyurl.com/y8v52twy",
+        "fetchedAt": "2026-12-12T07:04:44Z"
+      }
+    ]
+  },
+  {
+    "id": "7355e7d50862",
+    "title": "Country Swing Dancing At the Farm",
+    "start": "2026-12-11T19:00:00-07:00",
+    "end": "2026-12-11T23:59:00-07:00",
+    "allDay": false,
+    "venue": "The Farm",
+    "venueKey": "the-farm",
+    "city": "Garden City",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boise-country-dancers/events/317533062/",
+    "description": "Join us for Country Swing Dancing every Friday at Boise Largest ALL AGE Dance Hub!! Doors Open at 7pm Lesson starts at 7:30pm with Dirt Road Dancing Social dancing from 9pm to Midnight. No experience/partner necessary. Learn a few basics for beginners then how to up your dance game with a cool mo...",
+    "sources": [
+      {
+        "name": "meetup-boise-country-dancers",
+        "url": "https://www.meetup.com/boise-country-dancers/events/317533062/",
+        "fetchedAt": "2026-12-06T07:04:25Z"
+      }
+    ]
+  },
+  {
+    "id": "a9478666d8b3",
+    "title": "Karaoke Friday Nights",
+    "start": "2026-12-11T19:00:00-07:00",
+    "end": "2026-12-11T22:00:00-07:00",
+    "allDay": false,
+    "venue": "Boran Lounge",
+    "venueKey": "boran-lounge",
+    "city": "Meridian",
+    "category": "food-drink",
+    "tags": [
+      "karaoke"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/boranloungecoffee-meridian/events/317533056/",
+    "description": "If you’re not at Karaoke Night Friday night at Boran Lounge… you’re missing out DJ bringing the energy with a packed house, great drinks, music, laughs, and people just having a great time all night long. Bring your friends and family, grab some food from local places, meet up for drinks, and com...",
+    "sources": [
+      {
+        "name": "meetup-boranloungecoffee-meridian",
+        "url": "https://www.meetup.com/boranloungecoffee-meridian/events/317533056/",
+        "fetchedAt": "2026-11-20T07:04:43Z"
+      }
+    ]
+  },
+  {
+    "id": "de929aaba84d",
+    "title": "The Traveling Wilburys Revue",
+    "start": "2026-12-11T19:00:00-07:00",
+    "end": "2026-12-11T21:15:00-07:00",
+    "allDay": false,
+    "venue": "The Riverside Hotel",
+    "venueKey": "the-riverside-hotel",
+    "city": "Garden City",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://sapphiresocietyboise.com/events/wilburys",
+    "sources": [
+      {
+        "name": "riverside-hotel",
+        "url": "https://sapphiresocietyboise.com/events/wilburys",
+        "fetchedAt": "2026-11-07T03:22:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2c739ff577e8",
+    "title": "Tulsa Oilers @ Idaho Steelheads",
+    "start": "2026-12-11T19:10:00-07:00",
+    "end": "2026-12-11T22:10:00-07:00",
+    "allDay": false,
+    "venue": "Idaho Central Arena",
+    "venueKey": "idaho-central-arena",
+    "city": "Boise",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://idahosteelheads.com/games/2026/12/11/tulsa-oilers",
+    "sources": [
+      {
+        "name": "idaho-steelheads",
+        "url": "https://idahosteelheads.com/games/2026/12/11/tulsa-oilers",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/idaho-steelheads-vs-tulsa-oilers-3/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/idaho-steelheads-tickets-boise-idaho-central-arena-12-11-2026/production/7042814",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ],
+    "description": "The Idaho Steelheads host the Tulsa Oilers at Idaho Central Arena in downtown Boise on Friday, December 11, 2026. Doors open at 6:15 PM, and the puck drops at 7:10 PM. Idaho Central Arena is a clear bag venue."
+  },
+  {
+    "id": "93190cdc3c56",
+    "title": "Idaho Steelheads vs. Tulsa Oilers",
+    "start": "2026-12-11T19:10:00-07:00",
+    "end": "2026-12-11T21:40:00-07:00",
+    "allDay": false,
+    "venue": "Idaho Central Arena",
+    "venueKey": "idaho-central-arena",
+    "city": "Boise",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://www.mikebrowngroup.com/event/idaho-steelheads-vs-tulsa-oilers-3/",
+    "description": "The Idaho Steelheads host the Tulsa Oilers at Idaho Central Arena in downtown Boise on Friday, December 11, 2026. Doors open at 6:15 PM, and the puck drops at 7:10 PM. Idaho Central Arena is a clear bag venue.",
+    "sources": [
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/idaho-steelheads-vs-tulsa-oilers-3/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      }
+    ]
+  },
+  {
+    "id": "8c0ca8d76d95",
+    "title": "Ernest Shackleton Loves Me",
+    "start": "2026-12-11T19:30:00-07:00",
+    "end": "2026-12-11T22:00:00-07:00",
+    "allDay": false,
+    "venue": "Boise Contemporary Theater",
+    "venueKey": "boise-contemporary-theater",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "theater"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/ernest-shackleton-loves-me/2026-12-11/",
+    "description": "Ernest Shackleton Loves Me Book by Joe DiPietro Music by Brendan Milburn Lyrics by Valerie Vigoda Directed by Tracy Sunderland 2017: Off-Broadway Alliance Award for Best New Musical A critically acclaimed musical comedy with a tongue-in-cheek script by Tony Award®-winner Joe DiPietro ( ALL SHOOK...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/ernest-shackleton-loves-me/2026-12-11/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "cdf3a5d79f31",
+    "title": "A Little Princess",
+    "start": "2026-12-11T19:30:00-07:00",
+    "allDay": false,
+    "venue": "Boise Little Theater",
+    "venueKey": "boise-little-theater",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OO_",
+    "sources": [
+      {
+        "name": "ticketmaster-metro",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OO_",
+        "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/a-little-princess-tickets-boise-boise-little-theater-12-11-2026/production/7009782",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ]
+  },
+  {
+    "id": "7a1fea7ddb39",
+    "title": "SLOW JOY, aWannabe, Mylo Bybee",
+    "start": "2026-12-11T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Neurolux",
+    "venueKey": "neurolux",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://www.ticketweb.com/event/slow-joy-awannabe-mylo-bybee-neurolux-lounge-tickets/14451034",
+    "sources": [
+      {
+        "name": "neurolux",
+        "url": "https://www.ticketweb.com/event/slow-joy-awannabe-mylo-bybee-neurolux-lounge-tickets/14451034",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "ticketmaster-metro",
+        "url": "https://www.ticketweb.com/event/slow-joy-awannabe-mylo-bybee-neurolux-lounge-tickets/14451034",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      }
+    ]
+  },
+  {
+    "id": "b2a71c4f04ed",
+    "title": "Karoake Friday",
+    "start": "2026-12-11T20:00:00-07:00",
+    "end": "2026-12-11T23:30:00-07:00",
+    "allDay": false,
+    "venue": "Helina Marie's",
+    "venueKey": "helina-maries",
+    "city": "Star",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://staridahochamber.com/events/details/karoake-friday-helina-marie-s-12-11-2026-4822",
+    "description": "Ready to have some end of the week fun??? Bring friends to attend Karaoke Night at Helina Marie’s. Enjoy all kinds of beverages, drink specials, fine wines, beers and cocktails. Groups, duos, solos welcome to sing or just sit back, relax and enjoy the entertainment. Call to reserve table for grou...",
+    "sources": [
+      {
+        "name": "star-chamber",
+        "url": "https://staridahochamber.com/events/details/karoake-friday-helina-marie-s-12-11-2026-4822",
+        "fetchedAt": "2026-11-10T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "bb9baac9303e",
+    "title": "Christmas Vacation at the Egyptian",
+    "start": "2026-12-11T20:00:00-07:00",
+    "end": "2026-12-11T22:00:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [
+      "kids"
+    ],
+    "size": "M",
+    "url": "https://www.meetup.com/conservative-genx-connect/events/316841611/",
+    "description": "It's that time, Christmas time is here Everybody knows there's not a better time of year Hear that sleigh, Santa's on his way Hip-hip-hooray, for Christmas vacation Join us to watch this wonderful story of Clark Griswold (Chevy Chase) who wants to have a perfect family Christmas, so he pesters hi...",
+    "sources": [
+      {
+        "name": "meetup-conservative-genx-connect",
+        "url": "https://www.meetup.com/conservative-genx-connect/events/316841611/",
+        "fetchedAt": "2026-11-07T03:22:23Z"
+      }
+    ]
+  },
+  {
+    "id": "b86c717e9761",
+    "title": "Christmas Vacation (1989)",
+    "start": "2026-12-11T20:30:00-07:00",
+    "end": "2026-12-11T22:30:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://www.mikebrowngroup.com/event/christmas-vacation-1989/",
+    "description": "The Egyptian Theatre in Boise screens National Lampoon’s Christmas Vacation (1989) on Friday, December 11, 2026, at 8:30 PM. The Griswolds’ disastrous family Christmas plays on the big screen.",
+    "sources": [
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/christmas-vacation-1989/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      }
+    ]
+  },
+  {
+    "id": "43f99596ca76",
+    "title": "End of Fall 2026 semester",
+    "start": "2026-12-12T00:00:00-07:00",
+    "end": "2026-12-12T00:00:00-07:00",
+    "allDay": false,
+    "venue": "College of Western Idaho",
+    "venueKey": "college-of-western-idaho",
+    "city": "Nampa",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://cwi.edu/campus-life/events?trumbaEmbed=view%3Devent%26eventid%3D1437288447",
+    "description": "Event Title: End of Fall 2026 semester Organization: REGISTRAR'S OFFICE Categories: Important Date (for Academic Calendar only), Publish to Current Student Event calendar, Publish to Future Student Event calendar Event Locator: 2026-ABCDDC 8-week session ends. NOTE : Some classes may end before o...",
+    "sources": [
+      {
+        "name": "cwi",
+        "url": "https://cwi.edu/campus-life/events?trumbaEmbed=view%3Devent%26eventid%3D1437288447",
+        "fetchedAt": "2026-11-15T07:04:15Z"
       }
     ]
   }
