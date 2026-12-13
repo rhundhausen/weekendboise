@@ -39,7 +39,7 @@
     "https://admin.broncosports.com/calendar.aspx?game_id=23208&sport_id=35": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://admin.broncosports.com/calendar.aspx?game_id=23212&sport_id=35": {
@@ -141,19 +141,19 @@
     "https://admin.broncosports.com/calendar.aspx?game_id=23228&sport_id=35": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://admin.broncosports.com/calendar.aspx?game_id=23229&sport_id=35": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://admin.broncosports.com/calendar.aspx?game_id=23230&sport_id=35": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://admin.broncosports.com/calendar.aspx?game_id=23252&sport_id=6": {
@@ -285,7 +285,7 @@
     "https://admin.broncosports.com/calendar.aspx?game_id=23360&sport_id=4": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://admin.broncosports.com/calendar.aspx?game_id=23361&sport_id=4": {
@@ -327,13 +327,13 @@
     "https://admin.broncosports.com/calendar.aspx?game_id=23390&sport_id=10": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://admin.broncosports.com/calendar.aspx?game_id=23391&sport_id=10": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://admin.broncosports.com/calendar.aspx?game_id=23392&sport_id=10": {
@@ -513,7 +513,7 @@
     "https://bogusbasin.org/event/santa-on-the-mountain-2026/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://bogusbasin.org/event/snowshoe-tours-bogusbasin-26-27/2026-12-12/": {
@@ -550,6 +550,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-11T18:46:26Z",
+      "failures": 0
+    },
+    "https://bogusbasin.org/event/snowshoe-tours-bogusbasin-26-27/2027-01-23/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://bogusbasin.org/event/snowshoe-tours-bogusbasin-26-27/2027-01-30/": {
@@ -636,6 +642,12 @@
       "checkedAt": "2026-12-11T07:26:18Z",
       "failures": 0
     },
+    "https://bogusbasin.org/event/sunday-snowshoe-tours-bogusbasin-26-27/2027-01-02/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
     "https://bogusbasin.org/event/sunday-snowshoe-tours-bogusbasin-26-27/2027-01-03/": {
       "verdict": "ok",
       "status": 200,
@@ -711,7 +723,7 @@
     "https://boisemom.com/event/1st-sunday-brunch-meriwether-cider/2027-02-07/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/1st-sunday-brunch-meriwether-cider/2027-03-07/": {
@@ -1017,7 +1029,7 @@
     "https://boisemom.com/event/after-school-art-ages-10-12-wed-430p/2027-02-10/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/after-school-art-ages-10-12-wed-430p/2027-02-17/": {
@@ -1251,7 +1263,7 @@
     "https://boisemom.com/event/after-school-art-ages-5-9-mon-430p/2027-02-08/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/after-school-art-ages-5-9-mon-430p/2027-02-15/": {
@@ -1617,7 +1629,7 @@
     "https://boisemom.com/event/boise-high-history-museum-public-tours/2027-02-06/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/boise-high-history-museum-public-tours/2027-03-06/": {
@@ -2535,7 +2547,7 @@
     "https://boisemom.com/event/compassion-crew-3/2027-02-09/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/compassion-crew-3/2027-02-16/": {
@@ -2751,7 +2763,7 @@
     "https://boisemom.com/event/dungeons-and-dragons/2027-02-08/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/dungeons-and-dragons/2027-03-08/": {
@@ -3351,7 +3363,7 @@
     "https://boisemom.com/event/free-flow-arts-spin-jam/2027-02-11/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/free-flow-arts-spin-jam/2027-02-18/": {
@@ -3663,7 +3675,7 @@
     "https://boisemom.com/event/guided-walk-in-capitol-tours/2027-02-06/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/guided-walk-in-capitol-tours/2027-02-12/": {
@@ -4221,7 +4233,7 @@
     "https://boisemom.com/event/home-depot-kids-workshop-9/2027-02-06/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/home-depot-kids-workshop-9/2027-03-06/": {
@@ -4293,7 +4305,7 @@
     "https://boisemom.com/event/homeschool-days-at-the-discovery-center-of-idaho/2027-02-08/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/homeschool-days-at-the-discovery-center-of-idaho/2027-03-08/": {
@@ -4743,43 +4755,43 @@
     "https://boisemom.com/event/indian-creek-plaza-ice-skating-7/2027-02-05/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/indian-creek-plaza-ice-skating-7/2027-02-06/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/indian-creek-plaza-ice-skating-7/2027-02-07/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/indian-creek-plaza-ice-skating-7/2027-02-08/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/indian-creek-plaza-ice-skating-7/2027-02-09/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/indian-creek-plaza-ice-skating-7/2027-02-10/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/indian-creek-plaza-ice-skating-7/2027-02-11/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/indian-creek-plaza-ice-skating-7/2027-02-12/": {
@@ -5001,7 +5013,7 @@
     "https://boisemom.com/event/kids-fix-it-night-at-boise-bicycle-project/2027-02-11/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/kids-fix-it-night-at-boise-bicycle-project/2027-02-18/": {
@@ -5224,12 +5236,6 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-10T07:27:59Z",
-      "failures": 0
-    },
-    "https://boisemom.com/event/live-camels-with-corbin-maxey/": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-11-11T00:29:15Z",
       "failures": 0
     },
     "https://boisemom.com/event/live-raptor-event/": {
@@ -5997,7 +6003,7 @@
     "https://boisemom.com/event/old-boise-model-railroad-2/2027-02-06/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/old-boise-model-railroad-2/2027-02-13/": {
@@ -6267,7 +6273,7 @@
     "https://boisemom.com/event/old-boise-model-railroad/2027-02-09/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/old-boise-model-railroad/2027-02-16/": {
@@ -8253,7 +8259,7 @@
     "https://boisemom.com/event/winter-garden-aglow-opening-2/2026-12-26/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-11-24T07:21:47Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/winter-garden-aglow-opening-2/2026-12-27/": {
@@ -8907,7 +8913,7 @@
     "https://boisemom.com/event/youth-chess/2027-02-09/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisemom.com/event/youth-chess/2027-02-16/": {
@@ -9237,7 +9243,7 @@
     "https://boisepubliclibrary.libcal.com/event/15072642": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/15072645": {
@@ -9303,7 +9309,7 @@
     "https://boisepubliclibrary.libcal.com/event/15106483": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/15106489": {
@@ -9369,7 +9375,7 @@
     "https://boisepubliclibrary.libcal.com/event/15112041": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/15118771": {
@@ -9501,7 +9507,7 @@
     "https://boisepubliclibrary.libcal.com/event/15301830": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/15301895": {
@@ -9591,7 +9597,7 @@
     "https://boisepubliclibrary.libcal.com/event/15302060": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/15302142": {
@@ -9621,7 +9627,7 @@
     "https://boisepubliclibrary.libcal.com/event/15302146": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/15302247": {
@@ -9681,7 +9687,7 @@
     "https://boisepubliclibrary.libcal.com/event/15302331": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/15302394": {
@@ -9807,7 +9813,7 @@
     "https://boisepubliclibrary.libcal.com/event/15302573": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/15302589": {
@@ -9843,7 +9849,7 @@
     "https://boisepubliclibrary.libcal.com/event/15604324": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/15604343": {
@@ -9855,7 +9861,7 @@
     "https://boisepubliclibrary.libcal.com/event/15604344": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/15607107": {
@@ -9909,7 +9915,13 @@
     "https://boisepubliclibrary.libcal.com/event/15660660": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
+    "https://boisepubliclibrary.libcal.com/event/15660661": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/15662852": {
@@ -9939,7 +9951,7 @@
     "https://boisepubliclibrary.libcal.com/event/15662960": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/15667801": {
@@ -10113,7 +10125,7 @@
     "https://boisepubliclibrary.libcal.com/event/16172735": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/16172851": {
@@ -10137,7 +10149,7 @@
     "https://boisepubliclibrary.libcal.com/event/16172892": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/16174799": {
@@ -10173,7 +10185,7 @@
     "https://boisepubliclibrary.libcal.com/event/16237020": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/16237021": {
@@ -10377,7 +10389,7 @@
     "https://boisepubliclibrary.libcal.com/event/16489764": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/16489766": {
@@ -10425,7 +10437,7 @@
     "https://boisepubliclibrary.libcal.com/event/16502248": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/16513646": {
@@ -10473,7 +10485,7 @@
     "https://boisepubliclibrary.libcal.com/event/16524523": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/16615989": {
@@ -10515,13 +10527,19 @@
     "https://boisepubliclibrary.libcal.com/event/16968364": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/16968365": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T07:24:38Z",
+      "failures": 0
+    },
+    "https://boisepubliclibrary.libcal.com/event/16968366": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17000091": {
@@ -10650,6 +10668,12 @@
       "checkedAt": "2026-12-07T07:21:54Z",
       "failures": 0
     },
+    "https://boisepubliclibrary.libcal.com/event/17037106": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
     "https://boisepubliclibrary.libcal.com/event/17037193": {
       "verdict": "ok",
       "status": 200,
@@ -10731,7 +10755,7 @@
     "https://boisepubliclibrary.libcal.com/event/17058589": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17058685": {
@@ -10857,7 +10881,7 @@
     "https://boisepubliclibrary.libcal.com/event/17115982": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17122432": {
@@ -10887,7 +10911,7 @@
     "https://boisepubliclibrary.libcal.com/event/17122436": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17128727": {
@@ -10989,7 +11013,7 @@
     "https://boisepubliclibrary.libcal.com/event/17222459": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17231049": {
@@ -11019,7 +11043,7 @@
     "https://boisepubliclibrary.libcal.com/event/17252053": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17252054": {
@@ -11103,7 +11127,7 @@
     "https://boisepubliclibrary.libcal.com/event/17367356": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17367357": {
@@ -11133,19 +11157,31 @@
     "https://boisepubliclibrary.libcal.com/event/17432160": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
+    "https://boisepubliclibrary.libcal.com/event/17432161": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17437125": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
+    "https://boisepubliclibrary.libcal.com/event/17437149": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17437159": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17437160": {
@@ -11319,7 +11355,13 @@
     "https://boisepubliclibrary.libcal.com/event/17701731": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
+    "https://boisepubliclibrary.libcal.com/event/17701732": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17701759": {
@@ -11344,6 +11386,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-30T07:26:10Z",
+      "failures": 0
+    },
+    "https://boisepubliclibrary.libcal.com/event/17713379": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17744876": {
@@ -11469,13 +11517,13 @@
     "https://boisepubliclibrary.libcal.com/event/17838764": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17851952": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17861114": {
@@ -11511,7 +11559,7 @@
     "https://boisepubliclibrary.libcal.com/event/17881069": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17903559": {
@@ -11535,7 +11583,7 @@
     "https://boisepubliclibrary.libcal.com/event/17906503": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17906504": {
@@ -11553,7 +11601,7 @@
     "https://boisepubliclibrary.libcal.com/event/17906666": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17906667": {
@@ -11589,7 +11637,13 @@
     "https://boisepubliclibrary.libcal.com/event/17907538": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
+    "https://boisepubliclibrary.libcal.com/event/17907539": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17907597": {
@@ -11619,13 +11673,13 @@
     "https://boisepubliclibrary.libcal.com/event/17923742": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17937377": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/17937378": {
@@ -11650,6 +11704,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T07:21:54Z",
+      "failures": 0
+    },
+    "https://boisepubliclibrary.libcal.com/event/18018596": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/18018620": {
@@ -11691,7 +11751,13 @@
     "https://boisepubliclibrary.libcal.com/event/18105956": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
+    "https://boisepubliclibrary.libcal.com/event/18105957": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://boisepubliclibrary.libcal.com/event/18127440": {
@@ -11769,7 +11835,7 @@
     "https://brundage.com/event/98778/2027-02-11/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://brundage.com/event/b4bc-weekend-love-your-peaks-tour/": {
@@ -11811,7 +11877,7 @@
     "https://brundage.com/event/community-park-day-w-os-crew/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://brundage.com/event/first-tracks-flapjacks-season-pass-holder-events/2027-01-21/": {
@@ -11937,7 +12003,7 @@
     "https://business.eaglechamber.com/events/details/coffee-with-a-vet-old-state-saloon-02-09-2027-4964": {
       "verdict": "blocked",
       "status": 403,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://business.eaglechamber.com/events/details/coffee-with-a-vet-old-state-saloon-12-08-2026-4962": {
@@ -12027,7 +12093,7 @@
     "https://business.eaglechamber.com/events/details/eagle-chamber-lunch-idaho-cob-edward-jones-janelle-mancha-6033": {
       "verdict": "blocked",
       "status": 403,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://business.eaglechamber.com/events/details/eagle-country-christmas-6073": {
@@ -12351,13 +12417,13 @@
     "https://business.emmettidaho.com/events/details/line-dancing-02-08-2027-16755": {
       "verdict": "blocked",
       "status": 403,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://business.emmettidaho.com/events/details/line-dancing-02-10-2027-16756": {
       "verdict": "blocked",
       "status": 403,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://business.emmettidaho.com/events/details/line-dancing-02-15-2027-16757": {
@@ -12549,13 +12615,13 @@
     "https://business.emmettidaho.com/events/details/shotokan-karate-02-08-2027-16567": {
       "verdict": "blocked",
       "status": 403,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://business.emmettidaho.com/events/details/shotokan-karate-02-11-2027-16568": {
       "verdict": "blocked",
       "status": 403,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://business.emmettidaho.com/events/details/shotokan-karate-02-18-2027-16570": {
@@ -12810,6 +12876,12 @@
       "checkedAt": "2026-12-07T07:21:54Z",
       "failures": 0
     },
+    "https://cwi.edu/campus-life/events?trumbaEmbed=view%3Devent%26eventid%3D1437288452": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
     "https://cwi.edu/campus-life/events?trumbaEmbed=view%3Devent%26eventid%3D1437288906": {
       "verdict": "ok",
       "status": 200,
@@ -12856,6 +12928,24 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-27T07:24:59Z",
+      "failures": 0
+    },
+    "https://cwi.edu/campus-life/events?trumbaEmbed=view%3Devent%26eventid%3D1478455087": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
+    "https://cwi.edu/campus-life/events?trumbaEmbed=view%3Devent%26eventid%3D1478455088": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
+    "https://cwi.edu/campus-life/events?trumbaEmbed=view%3Devent%26eventid%3D1478632103": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://cwi.edu/campus-life/events?trumbaEmbed=view%3Devent%26eventid%3D1478908232": {
@@ -13173,7 +13263,7 @@
     "https://events.boisestate.edu/event/fahrenheit-451": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://events.boisestate.edu/event/fall-concert-all-campus-concert-band-with-summitvue-middle-school-symphonic-band": {
@@ -13377,7 +13467,7 @@
     "https://expoidaho.com/event/2026-western-idaho-fly-fishing-expo-3/2027-01-31/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://expoidaho.com/event/2026-western-idaho-fly-fishing-expo-4/": {
@@ -13425,19 +13515,19 @@
     "https://expoidaho.com/event/boise-boat-show-3/2027-01-22/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://expoidaho.com/event/boise-boat-show-3/2027-01-23/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://expoidaho.com/event/boise-boat-show-3/2027-01-24/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://expoidaho.com/event/boise-boat-show-4/": {
@@ -13485,13 +13575,13 @@
     "https://expoidaho.com/event/boise-golf-show-13/2027-02-06/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://expoidaho.com/event/boise-golf-show-13/2027-02-07/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://expoidaho.com/event/boise-golf-show-14/": {
@@ -13635,7 +13725,7 @@
     "https://expoidaho.com/event/rv-show-sale-11/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://expoidaho.com/event/show-me-reptile-exotics-show-22/2027-02-27/": {
@@ -13671,7 +13761,7 @@
     "https://expoidaho.com/event/treasure-valley-flea-market-46/2027-01-03/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://expoidaho.com/event/treasure-valley-flea-market-47/": {
@@ -13695,7 +13785,7 @@
     "https://expoidaho.com/event/treasure-valley-flea-market-49/2027-01-31/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://expoidaho.com/event/treasure-valley-flea-market-50/2027-02-20/": {
@@ -13791,7 +13881,7 @@
     "https://history.idaho.gov/event/midday-musings-with-nick-collias/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://history.idaho.gov/event/museum-after-dark-rewind-replay/": {
@@ -13815,7 +13905,7 @@
     "https://history.idaho.gov/event/speakeasy-soiree/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://ictickets.evenue.net/events/0311?RSRC=BJS_THRILL&RDAT=NCCPRMT": {
@@ -14242,12 +14332,6 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-25T07:22:26Z",
-      "failures": 0
-    },
-    "https://idahosteelheads.com/games/2026/12/12/tulsa-oilers": {
-      "verdict": "ok",
-      "status": 200,
-      "checkedAt": "2026-11-07T07:19:15Z",
       "failures": 0
     },
     "https://idahosteelheads.com/games/2026/12/30/new-mexico-goatheads": {
@@ -14805,7 +14889,7 @@
     "https://jumpboise.org/events/field-to-fork-festival": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://jumpboise.org/events/gah-gala": {
@@ -14817,7 +14901,7 @@
     "https://jumpboise.org/events/green-at-heart": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://jumpboise.org/events/holiday-wreath-workshop": {
@@ -14955,7 +15039,7 @@
     "https://jumpboise.org/events/saturday-breakdance-session": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://jumpboise.org/events/saturday-breakdance-session-3rd": {
@@ -14967,7 +15051,7 @@
     "https://jumpboise.org/events/saturday-breakdance-session-jan16": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://jumpboise.org/events/screenwriters-meetup": {
@@ -15201,7 +15285,7 @@
     "https://kunalibrary.libcal.com/event/17194482": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://kunalibrary.libcal.com/event/17194483": {
@@ -15297,7 +15381,7 @@
     "https://kunalibrary.libcal.com/event/17209647": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://kunalibrary.libcal.com/event/17209648": {
@@ -15423,7 +15507,7 @@
     "https://kunalibrary.libcal.com/event/17253244": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://kunalibrary.libcal.com/event/17253245": {
@@ -15543,7 +15627,7 @@
     "https://kunalibrary.libcal.com/event/17280019": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://kunalibrary.libcal.com/event/17280020": {
@@ -15663,7 +15747,7 @@
     "https://kunalibrary.libcal.com/event/17280789": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://kunalibrary.libcal.com/event/17280790": {
@@ -17241,13 +17325,13 @@
     "https://link.dice.fm/cd9d68f01c8e": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://link.dice.fm/d039cc4ad4a2": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://link.dice.fm/D404a05db660": {
@@ -17523,7 +17607,7 @@
     "https://link.dice.fm/p4eaaa7ed8da": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://link.dice.fm/P7dfe86b7ad2": {
@@ -17655,7 +17739,7 @@
     "https://link.dice.fm/Ub4099459863": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://link.dice.fm/ufe9abec15b5": {
@@ -17739,7 +17823,7 @@
     "https://link.dice.fm/Z04e57a29b92": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://link.dice.fm/Ze0801b5bc25": {
@@ -18783,13 +18867,13 @@
     "https://nampalibrary.libcal.com/event/13558563": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://nampalibrary.libcal.com/event/13558564": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://nampalibrary.libcal.com/event/13558565": {
@@ -19197,7 +19281,7 @@
     "https://nampalibrary.libcal.com/event/14641253": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://nampalibrary.libcal.com/event/14661634": {
@@ -19479,7 +19563,7 @@
     "https://nampalibrary.libcal.com/event/16156380": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://nampalibrary.libcal.com/event/16156381": {
@@ -19551,7 +19635,7 @@
     "https://nampalibrary.libcal.com/event/16156458": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://nampalibrary.libcal.com/event/16156459": {
@@ -19623,7 +19707,7 @@
     "https://nampalibrary.libcal.com/event/16156535": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://nampalibrary.libcal.com/event/16156536": {
@@ -20259,7 +20343,7 @@
     "https://nampalibrary.libcal.com/event/17581184": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://nampalibrary.libcal.com/event/17581185": {
@@ -20763,7 +20847,7 @@
     "https://nampalibrary.libcal.com/event/18140496": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://nampalibrary.libcal.com/event/18140497": {
@@ -20967,7 +21051,7 @@
     "https://nnusports.com/calendar.aspx?game_id=9560&sport_id=13": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://nnusports.com/calendar.aspx?game_id=9564&sport_id=13": {
@@ -21027,13 +21111,13 @@
     "https://nnusports.com/calendar.aspx?game_id=9573&sport_id=2": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://nnusports.com/calendar.aspx?game_id=9574&sport_id=2": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://nnusports.com/calendar.aspx?game_id=9575&sport_id=2": {
@@ -21615,7 +21699,7 @@
     "https://sapphiresocietyboise.com/events/febfenley-chza3": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://sapphiresocietyboise.com/events/fomo": {
@@ -21645,7 +21729,7 @@
     "https://sapphiresocietyboise.com/events/halfmaccs": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://sapphiresocietyboise.com/events/highwaymanshow": {
@@ -21663,7 +21747,7 @@
     "https://sapphiresocietyboise.com/events/hillfolk10": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://sapphiresocietyboise.com/events/hot8": {
@@ -21825,7 +21909,7 @@
     "https://sapphiresocietyboise.com/events/rdh-9sd2h": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://sapphiresocietyboise.com/events/rockabetty13": {
@@ -21915,7 +21999,7 @@
     "https://sapphiresocietyboise.com/events/swapdonkeys": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://sapphiresocietyboise.com/events/tc21": {
@@ -21975,7 +22059,7 @@
     "https://sapphiresocietyboise.com/events/tyherndon": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://sapphiresocietyboise.com/events/tytrain": {
@@ -22023,7 +22107,7 @@
     "https://shrinesocialclub.com/shows/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://shrinesocialclub.com/shows/%C2%A0https://shrinesocialclub.com/free-show/": {
@@ -22095,7 +22179,7 @@
     "https://staridahochamber.com/events/details/adult-quilters-star-library-02-09-2027-1989": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/adult-quilters-star-library-02-16-2027-1990": {
@@ -22257,7 +22341,7 @@
     "https://staridahochamber.com/events/details/adults-nogi-west-idaho-brazilian-jiu-jitsu-02-10-2027-4630": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/adults-nogi-west-idaho-brazilian-jiu-jitsu-02-17-2027-4631": {
@@ -22419,7 +22503,7 @@
     "https://staridahochamber.com/events/details/chair-yoga-star-library-02-10-2027-2400": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/chair-yoga-star-library-02-17-2027-2401": {
@@ -22611,13 +22695,13 @@
     "https://staridahochamber.com/events/details/dog-tales-star-library-02-06-2027-3607": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/dog-tales-star-library-02-08-2027-2803": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/dog-tales-star-library-02-13-2027-3608": {
@@ -22893,7 +22977,7 @@
     "https://staridahochamber.com/events/details/fiber-arts-star-library-02-10-2027-2194": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/fiber-arts-star-library-02-17-2027-2195": {
@@ -23097,13 +23181,13 @@
     "https://staridahochamber.com/events/details/homeschool-pe-02-08-2027-4001": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/homeschool-pe-02-11-2027-4002": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/homeschool-pe-02-15-2027-4003": {
@@ -23397,7 +23481,7 @@
     "https://staridahochamber.com/events/details/karoake-friday-helina-marie-s-02-05-2027-4830": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/karoake-friday-helina-marie-s-02-12-2027-4831": {
@@ -23559,7 +23643,7 @@
     "https://staridahochamber.com/events/details/story-time-02-08-2027-2601": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/story-time-02-15-2027-2602": {
@@ -23787,19 +23871,19 @@
     "https://staridahochamber.com/events/details/the-dirt-on-gardening-star-library-02-06-2027-1785": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/the-dirt-on-gardening-star-library-02-08-2027-1185": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/the-dirt-on-gardening-star-library-02-11-2027-1385": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/the-dirt-on-gardening-star-library-02-13-2027-1786": {
@@ -24219,7 +24303,7 @@
     "https://staridahochamber.com/events/details/tween-teen-program-star-library-02-10-2027-3204": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://staridahochamber.com/events/details/tween-teen-program-star-library-02-17-2027-3205": {
@@ -24375,7 +24459,7 @@
     "https://tamarackidaho.com/events/big-mess-camp-basecamp": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://tamarackidaho.com/events/breakfast-with-santa-2": {
@@ -24621,7 +24705,7 @@
     "https://telayawine.com/event/christmas-eve-special-tasting-room-hours/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://telayawine.com/event/closed-for-thanksgiving/": {
@@ -24693,7 +24777,7 @@
     "https://telayawine.com/event/new-years-eve-special-tasting-room-hours/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://telayawine.com/event/nye-raid-the-cellar-speakeasy-2/": {
@@ -24813,7 +24897,7 @@
     "https://telayawine.com/event/telaya-tasting-room-closed-for-christmas/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://telayawine.com/event/telaya-wine-club-social/": {
@@ -24831,7 +24915,7 @@
     "https://telayawine.com/event/telayas-tasting-room-closed-for-new-years-day/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://theduckclub.com/free-show/": {
@@ -24873,7 +24957,7 @@
     "https://veterans.idaho.gov/event/payette-breakfast-fundraiser-american-legion-33-32/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://veterans.idaho.gov/event/payette-breakfast-fundraiser-american-legion-33-33/": {
@@ -24963,7 +25047,7 @@
     "https://visitmccall.org/event/christmas-story-movie-night-at-little-ski-hill/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://visitmccall.org/event/donnelly-christmas-tree-lighting-2/": {
@@ -25017,7 +25101,7 @@
     "https://visitmccall.org/event/holiday-rail-jam-at-little-ski-hill/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://visitmccall.org/event/idaho-potato-swag-workshop/": {
@@ -25047,7 +25131,7 @@
     "https://visitmccall.org/event/little-ski-hill-opening-day/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://visitmccall.org/event/local-author-event/": {
@@ -25101,7 +25185,7 @@
     "https://visitmccall.org/event/santa-visits-little-ski-hill/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://visitmccall.org/event/shop-local-shop-late/": {
@@ -25131,7 +25215,7 @@
     "https://visitmccall.org/event/ugly-sweater-bingo-at-little-ski-hill/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://visitmccall.org/event/university-of-idaho-open-house-hotdog-party/": {
@@ -25149,7 +25233,7 @@
     "https://visitmccall.org/event/winter-solstice-tiki-lit-nordic-ski-bear-basin-nordic-center/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://visitmccall.org/event/wreath-bar/": {
@@ -25185,7 +25269,7 @@
     "https://warhawkairmuseum.org/event/homeschool-family-days-february/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://warhawkairmuseum.org/event/homeschool-family-days-march/": {
@@ -25716,6 +25800,12 @@
       "checkedAt": "2026-12-03T07:30:00Z",
       "failures": 0
     },
+    "https://www.caldwellpubliclibrary.org/events/teen-book-club-2026-12-21-17-30": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
     "https://www.caldwellpubliclibrary.org/events/teen-thursday-2026-12-03-16-30": {
       "verdict": "ok",
       "status": 200,
@@ -26007,7 +26097,7 @@
     "https://www.cityofboise.org/events/library/2027/february/library-board-of-trustees/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.cityofboise.org/events/library/2027/january/library-board-of-trustees/": {
@@ -26247,7 +26337,7 @@
     "https://www.cityofboise.org/events/parks/2027/february/3-thursdays-at-zoo-boise-1-1-1/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.cityofboise.org/events/parks/2027/february/3-thursdays-at-zoo-boise-1-1/": {
@@ -26259,7 +26349,7 @@
     "https://www.cityofboise.org/events/parks/2027/february/development-impact-fee-advisory-committee/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.cityofboise.org/events/parks/2027/february/parks-and-recreation-commission/": {
@@ -26373,7 +26463,7 @@
     "https://www.cityofboise.org/events/police/2027/february/neighborhood-shelter-home-community-meeting/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.cityofboise.org/events/police/2027/january/neighborhood-shelter-home-community-meeting/": {
@@ -26410,6 +26500,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-27T07:24:59Z",
+      "failures": 0
+    },
+    "https://www.cityofcaldwell.org/City-Calendar/New-Year-New-Notes": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.cityofcaldwell.org/City-Calendar/Rake-Up-Caldwell": {
@@ -26470,7 +26566,7 @@
     "https://www.dcidaho.org/events/homeschool-days-february-eighth": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.dcidaho.org/events/homeschool-days-january-twentyfifth": {
@@ -26495,6 +26591,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-11-29T07:29:52Z",
+      "failures": 0
+    },
+    "https://www.estatesales.net/ID/Boise/83704/5190369": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.estatesales.net/ID/Boise/83705/5138340": {
@@ -26668,7 +26770,7 @@
     "https://www.fordidahocenter.com/events/detail/gigs-43": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.fordidahocenter.com/events/detail/gigs-44": {
@@ -26860,7 +26962,7 @@
     "https://www.google.com/calendar/event?eid=b25rMHRub241Y2x0aWo5aHBzdHY5cm9zYXFfMjAyNzAyMTBUMjMzMDAwWiBwYXlldHRlcHVibGljbGlicmFyeUBt&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=b25rMHRub241Y2x0aWo5aHBzdHY5cm9zYXFfMjAyNzAyMTBUMjMzMDAwWiBwYXlldHRlcHVibGljbGlicmFyeUBt&ctz=America/Denver": {
@@ -26950,7 +27052,7 @@
     "https://www.google.com/calendar/event?eid=bHZ1aDE0b2I1OXBmdGhwa2R0N2p2ajg3YjVfMjAyNzAyMTBUMDEzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=bHZ1aDE0b2I1OXBmdGhwa2R0N2p2ajg3YjVfMjAyNzAyMTdUMDEzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
@@ -27034,7 +27136,7 @@
     "https://www.google.com/calendar/event?eid=bmJsYnI5YWk5azFuMzIyZGx0MDVkdTlscjdfMjAyNzAyMTBUMTczMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=bmJsYnI5YWk5azFuMzIyZGx0MDVkdTlscjdfMjAyNzAyMTBUMTczMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Denver": {
@@ -27154,7 +27256,7 @@
     "https://www.google.com/calendar/event?eid=cGlrZW1wYTJsOGtiNTYwdTZkZTcxdjlrazFfMjAyNzAyMDhUMTcwMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=cGlrZW1wYTJsOGtiNTYwdTZkZTcxdjlrazFfMjAyNzAyMjJUMTcwMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
@@ -27262,7 +27364,7 @@
     "https://www.google.com/calendar/event?eid=dmk2dWV2anJrcG43dmdsZGk2czRwbmw2dmlfMjAyNzAyMDhUMjMzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=dmk2dWV2anJrcG43dmdsZGk2czRwbmw2dmlfMjAyNzAyMjJUMjMzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
@@ -27352,7 +27454,7 @@
     "https://www.google.com/calendar/event?eid=dW50cWQ4N2s4c2ttanJtdmx2aGZjb2RsdGhfMjAyNzAyMDlUMjMzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=dW50cWQ4N2s4c2ttanJtdmx2aGZjb2RsdGhfMjAyNzAyMjNUMjMzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
@@ -27484,7 +27586,7 @@
     "https://www.google.com/calendar/event?eid=MG04cWJxNGI4a28wb2kxdjNpYWVqbmQwcm1fMjAyNzAyMTBUMDAzMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=MG1rMmJkMXQzZ2RhYWtyOHFnYWw2ODdhM3JfMjAyNjEyMTJUMTgwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
@@ -27508,7 +27610,7 @@
     "https://www.google.com/calendar/event?eid=MG1rMmJkMXQzZ2RhYWtyOHFnYWw2ODdhM3JfMjAyNzAyMDZUMTgwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=MG1rMmJkMXQzZ2RhYWtyOHFnYWw2ODdhM3JfMjAyNzAyMjBUMTgwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
@@ -27604,7 +27706,7 @@
     "https://www.google.com/calendar/event?eid=MGc0Y20zNTFoYnNxOGV0NXBzMzNiZ2JlY2VfMjAyNzAyMDhUMjMzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=MGc0Y20zNTFoYnNxOGV0NXBzMzNiZ2JlY2VfMjAyNzAyMjJUMjMzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
@@ -27706,7 +27808,7 @@
     "https://www.google.com/calendar/event?eid=MGJhNzk0MW9sc280ZmhxNTdvaGUxbG45MmtfMjAyNzAyMTFUMDEzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=MGJhNzk0MW9sc280ZmhxNTdvaGUxbG45MmtfMjAyNzAyMTFUMDEzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Denver": {
@@ -27874,7 +27976,7 @@
     "https://www.google.com/calendar/event?eid=MHJhb2VudTNlYTNkOGwyZDNiOWNpcjEyODVfMjAyNzAyMDlUMTczMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=MHJhb2VudTNlYTNkOGwyZDNiOWNpcjEyODVfMjAyNzAyMjNUMTczMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
@@ -27970,7 +28072,7 @@
     "https://www.google.com/calendar/event?eid=MHNiYTRqNG5kNnU1amtuZHMzcGdkZjB2aThfMjAyNzAyMTFUMTczMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=MHNiYTRqNG5kNnU1amtuZHMzcGdkZjB2aThfMjAyNzAyMThUMTczMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
@@ -28024,7 +28126,7 @@
     "https://www.google.com/calendar/event?eid=MjE0cnRlMjMybmwwOHJpcTJpZmRhZnU0bjZfMjAyNzAyMDhUMTczMDAwWiBhZGFsaWIub3JnX3FsMXF0NHZmaDJwbnZqZmZodDk4YmZrbXNvQGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=MjE0cnRlMjMybmwwOHJpcTJpZmRhZnU0bjZfMjAyNzAyMjJUMTczMDAwWiBhZGFsaWIub3JnX3FsMXF0NHZmaDJwbnZqZmZodDk4YmZrbXNvQGc&ctz=America/Boise": {
@@ -28138,7 +28240,7 @@
     "https://www.google.com/calendar/event?eid=MjlyY3JydnE0dmdzdW92OHJ0Zmg4N21kYWVfMjAyNzAyMDlUMTczMDAwWiBwYXlldHRlcHVibGljbGlicmFyeUBt&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=MjlyY3JydnE0dmdzdW92OHJ0Zmg4N21kYWVfMjAyNzAyMjNUMTczMDAwWiBwYXlldHRlcHVibGljbGlicmFyeUBt&ctz=America/Boise": {
@@ -28360,7 +28462,7 @@
     "https://www.google.com/calendar/event?eid=MmJzNmhoOGttYWNtYmo1dmJkOXNsbWEyZDZfMjAyNzAyMDhUMTczMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=MmJzNmhoOGttYWNtYmo1dmJkOXNsbWEyZDZfMjAyNzAyMjJUMTczMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
@@ -28456,7 +28558,7 @@
     "https://www.google.com/calendar/event?eid=MmlyMmE4ZjBhMzRzbGwwMzNhMnI0NnBhMHBfMjAyNzAyMDlUMjMwMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=MmlyMmE4ZjBhMzRzbGwwMzNhMnI0NnBhMHBfMjAyNzAyMjNUMjMwMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
@@ -28549,6 +28651,12 @@
       "checkedAt": "2026-11-30T07:26:10Z",
       "failures": 0
     },
+    "https://www.google.com/calendar/event?eid=MWE5cTFlZWI5ODI4N3ZsYWI5M2JsbHIwYjQgbWlkZGxldG9ubGlicmFyeTMwN0Bt&ctz=America/Boise": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
     "https://www.google.com/calendar/event?eid=MWE5MXQwMDBobWE3ZTNibG01MTNiaDQ2ZHZfMjAyNjExMjRUMDIwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
@@ -28624,7 +28732,7 @@
     "https://www.google.com/calendar/event?eid=MWE5MXQwMDBobWE3ZTNibG01MTNiaDQ2ZHZfMjAyNzAyMDlUMDIwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=MWE5MXQwMDBobWE3ZTNibG01MTNiaDQ2ZHZfMjAyNzAyMjNUMDIwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
@@ -28816,7 +28924,7 @@
     "https://www.google.com/calendar/event?eid=MXNncXFrbzdlbzZpNW0wMGgxajYwMTl1b3FfMjAyNzAyMDlUMTczMDAwWiBtaWRkbGV0b25saWJyYXJ5MzA3QG0&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=MXNncXFrbzdlbzZpNW0wMGgxajYwMTl1b3FfMjAyNzAyMjNUMTczMDAwWiBtaWRkbGV0b25saWJyYXJ5MzA3QG0&ctz=America/Boise": {
@@ -29128,7 +29236,7 @@
     "https://www.google.com/calendar/event?eid=N3JoZ3Zqa3IxcnZndjUyM2h1NXMxN2tlb2ZfMjAyNzAyMTBUMTczMDAwWiBtaWRkbGV0b25saWJyYXJ5MzA3QG0&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=N3JoZ3Zqa3IxcnZndjUyM2h1NXMxN2tlb2ZfMjAyNzAyMTBUMTczMDAwWiBtaWRkbGV0b25saWJyYXJ5MzA3QG0&ctz=America/Denver": {
@@ -29296,7 +29404,7 @@
     "https://www.google.com/calendar/event?eid=NDQyazNjbjdpbnZlY3I5ZWh2b21tZnY5aXRfMjAyNzAyMTFUMjAwMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=NDQzZzI1ZXZhM2Jlc3NjMWk2ajZ0Y3E0MXZfMjAyNjEyMTJUMTgwMDAwWiBjYXNjYWRlbGlicmFyeWlkYWhvQG0&ctz=America/Boise": {
@@ -29434,7 +29542,7 @@
     "https://www.google.com/calendar/event?eid=NGx0ZjNrOXNlMGxvb3YybDlqNTBhamtuZGpfMjAyNzAyMTFUMjIzMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=NGx0ZjNrOXNlMGxvb3YybDlqNTBhamtuZGpfMjAyNzAyMThUMjIzMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
@@ -29482,7 +29590,7 @@
     "https://www.google.com/calendar/event?eid=NHAwNXRiNTBjdGI5ZDZ1ODYyODQ2YTdoZzRfMjAyNzAyMTFUMTczMDAwWiBhZGFsaWIub3JnX3FsMXF0NHZmaDJwbnZqZmZodDk4YmZrbXNvQGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=NHAwNXRiNTBjdGI5ZDZ1ODYyODQ2YTdoZzRfMjAyNzAyMThUMTczMDAwWiBhZGFsaWIub3JnX3FsMXF0NHZmaDJwbnZqZmZodDk4YmZrbXNvQGc&ctz=America/Boise": {
@@ -29578,7 +29686,7 @@
     "https://www.google.com/calendar/event?eid=NHBjbzdvYjIyczBmczk3NzUwbjAwdWhhZzVfMjAyNzAyMTBUMTczMDAwWiBwYXlldHRlcHVibGljbGlicmFyeUBt&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=NHBjbzdvYjIyczBmczk3NzUwbjAwdWhhZzVfMjAyNzAyMTBUMTczMDAwWiBwYXlldHRlcHVibGljbGlicmFyeUBt&ctz=America/Denver": {
@@ -29746,7 +29854,7 @@
     "https://www.google.com/calendar/event?eid=Njd2cXQxdXFiMGRkbzVxY3VmODNmbG9tNGxfMjAyNzAyMDlUMjEwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=Njd2cXQxdXFiMGRkbzVxY3VmODNmbG9tNGxfMjAyNzAyMjNUMjEwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
@@ -29962,7 +30070,7 @@
     "https://www.google.com/calendar/event?eid=NnIzajZmYWdqaGZtbHU0MnQ2MjIyMjFtOGlfMjAyNzAyMTBUMjMzMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=NnIzajZmYWdqaGZtbHU0MnQ2MjIyMjFtOGlfMjAyNzAyMTBUMjMzMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Denver": {
@@ -30052,7 +30160,7 @@
     "https://www.google.com/calendar/event?eid=NnNvMzJkcGw2NHFqaWI5cDY4c202YjlrNjVnamViOXA3NWkzaWI5a2NncWppYzFrY2tzMzhlMWxjb18yMDI3MDIxMFQxNzMwMDBaIGFkYWxpYi5vcmdfdXNwOTlqcWY1ZGhlaGg2Z2Q1NWwxdmRxbDhAZw&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=NnNvMzJkcGw2NHFqaWI5cDY4c202YjlrNjVnamViOXA3NWkzaWI5a2NncWppYzFrY2tzMzhlMWxjb18yMDI3MDIxMFQxNzMwMDBaIGFkYWxpYi5vcmdfdXNwOTlqcWY1ZGhlaGg2Z2Q1NWwxdmRxbDhAZw&ctz=America/Denver": {
@@ -30202,7 +30310,7 @@
     "https://www.google.com/calendar/event?eid=NnZrY3E4dXU4c2FkbGx1MnFrZHN2MTZrYmhfMjAyNzAyMDlUMTkwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=NnZrY3E4dXU4c2FkbGx1MnFrZHN2MTZrYmhfMjAyNzAyMDRUMTkwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
@@ -30322,7 +30430,7 @@
     "https://www.google.com/calendar/event?eid=NTB2NW9wbGxxczFwZTRibWJkNzRtMDdvY2lfMjAyNzAyMTFUMTczMDAwWiBtaWRkbGV0b25saWJyYXJ5MzA3QG0&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=NTB2NW9wbGxxczFwZTRibWJkNzRtMDdvY2lfMjAyNzAyMThUMTczMDAwWiBtaWRkbGV0b25saWJyYXJ5MzA3QG0&ctz=America/Boise": {
@@ -30400,7 +30508,7 @@
     "https://www.google.com/calendar/event?eid=NTFvYXRoNHRnN2ExMzY0aWRnZDFidm1janBfMjAyNzAyMDlUMjIwMDAwWiBwYXlldHRlcHVibGljbGlicmFyeUBt&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=NW9jN2poM2ZydHRkM2llcHRkZ3EwOXBubjEgYWRhbGliLm9yZ19iMzRzbHRlOGhva2ZuN2NvbWFpdm11dTA5MEBn&ctz=America/Boise": {
@@ -30472,7 +30580,7 @@
     "https://www.google.com/calendar/event?eid=NWF1bGM2M2tpZ3Q0OXJnZzNqZDZyNHR0Y3FfMjAyNzAyMDlUMTczMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=NWF1bGM2M2tpZ3Q0OXJnZzNqZDZyNHR0Y3FfMjAyNzAyMjNUMTczMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
@@ -30808,7 +30916,7 @@
     "https://www.google.com/calendar/event?eid=NXY5aGxvZDZ0Y243NnA2OG4ydHM2cGJ0bWNfMjAyNzAyMTBUMjMzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=NXY5aGxvZDZ0Y243NnA2OG4ydHM2cGJ0bWNfMjAyNzAyMTBUMjMzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Denver": {
@@ -31006,7 +31114,7 @@
     "https://www.google.com/calendar/event?eid=OW51c2Q3bzY4cWliNmttZmtiNG5sZGY0bnZfMjAyNzAyMDZUMTcwMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=OW51c2Q3bzY4cWliNmttZmtiNG5sZGY0bnZfMjAyNzAyMjBUMTcwMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
@@ -31240,7 +31348,7 @@
     "https://www.google.com/calendar/event?eid=Z2JzcGRrdmNoZW50ampjM29jMmVhaTJycDRfMjAyNzAyMDhUMTgwMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.google.com/calendar/event?eid=Z2JzcGRrdmNoZW50ampjM29jMmVhaTJycDRfMjAyNzAyMjJUMTgwMDAwWiBhZGFsaWIub3JnX2IzNHNsdGU4aG9rZm43Y29tYWl2bXV1MDkwQGc&ctz=America/Boise": {
@@ -31690,7 +31798,7 @@
     "https://www.meetup.com/ada-community-library/events/317079045/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/ada-community-library/events/317079101/": {
@@ -31715,6 +31823,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-01T07:30:46Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/ada-community-library/events/317782526/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/adult-board-game-night/events/314865474/": {
@@ -31804,7 +31918,7 @@
     "https://www.meetup.com/amor-immortalem/events/cvwnbvykcdblb/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/amor-immortalem/events/nbjjbvyjcqbcc/": {
@@ -32125,6 +32239,18 @@
       "checkedAt": "2026-11-15T04:18:35Z",
       "failures": 0
     },
+    "https://www.meetup.com/boise-arts-community/events/316927869/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/boise-arts-community/events/316928068/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
     "https://www.meetup.com/boise-arts-community/events/316984378/": {
       "verdict": "ok",
       "status": 200,
@@ -32135,6 +32261,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-06T07:21:23Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/boise-arts-community/events/317085611/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/boise-arts-community/events/317137038/": {
@@ -32539,6 +32671,12 @@
       "checkedAt": "2026-12-10T07:27:59Z",
       "failures": 0
     },
+    "https://www.meetup.com/boise-arts-community/events/317435322/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
     "https://www.meetup.com/boise-arts-community/events/317441978/": {
       "verdict": "ok",
       "status": 200,
@@ -32740,7 +32878,7 @@
     "https://www.meetup.com/boise-center-for-spiritual-living/events/fjvxktykcdbmb/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/boise-center-for-spiritual-living/events/fjvxktykcdbvb/": {
@@ -33037,6 +33175,12 @@
       "checkedAt": "2026-12-11T07:26:18Z",
       "failures": 0
     },
+    "https://www.meetup.com/boise-country-dancers/events/317613869/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
     "https://www.meetup.com/boise-country-dancers/events/317618192/": {
       "verdict": "ok",
       "status": 200,
@@ -33047,6 +33191,18 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-09T07:23:19Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/boise-country-dancers/events/317624079/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/boise-country-dancers/events/317637397/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/boise-crafts-cardmaking-meetup-group/events/316715736/": {
@@ -33304,7 +33460,7 @@
     "https://www.meetup.com/boise-sukyo-mahikari/events/vkqcttykcdbmb/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/boise-sukyo-mahikari/events/vkqcttykcdbvb/": {
@@ -33346,7 +33502,7 @@
     "https://www.meetup.com/boise-womens-singing-meetup/events/317613831/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/boise-womens-singing-meetup/events/317710200/": {
@@ -33418,7 +33574,7 @@
     "https://www.meetup.com/boise-womens-singing-meetup/events/nqfsztykcdbpb/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/boiseareaboardgameenthusiasts/events/317183141/": {
@@ -33928,7 +34084,7 @@
     "https://www.meetup.com/bsdg-meetup/events/317698433/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/buddhist-philosophy-discussion-group/events/317388110/": {
@@ -33964,7 +34120,7 @@
     "https://www.meetup.com/chakradancetreasurevalley/events/317196188/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/chakradancetreasurevalley/events/317196201/": {
@@ -34057,6 +34213,12 @@
       "checkedAt": "2026-11-24T16:32:32Z",
       "failures": 0
     },
+    "https://www.meetup.com/conservative-genx-connect/events/317800753/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
     "https://www.meetup.com/district-207-toastmasters-meetup/events/317293100/": {
       "verdict": "ok",
       "status": 200,
@@ -34135,6 +34297,12 @@
       "checkedAt": "2026-11-14T07:28:35Z",
       "failures": 0
     },
+    "https://www.meetup.com/explorer-chicks-of-boise/events/314915395/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
     "https://www.meetup.com/explorer-chicks-of-boise/events/315133338/": {
       "verdict": "ok",
       "status": 200,
@@ -34150,7 +34318,7 @@
     "https://www.meetup.com/floating-idaho-waterways/events/316545462/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/idaho-hikers-backpackers/events/315781260/": {
@@ -34276,7 +34444,7 @@
     "https://www.meetup.com/kuna-kung-fu/events/317613564/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/kuna-kung-fu/events/317666425/": {
@@ -34642,7 +34810,7 @@
     "https://www.meetup.com/meetup-group-nsdbawui/events/317162742/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/meetup-group-nsdbawui/events/317162743/": {
@@ -34774,7 +34942,7 @@
     "https://www.meetup.com/nampa-board-games-group/events/mskcvtykcdbjb/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/nampa-board-games-group/events/mskcvtykcfbbc/": {
@@ -34840,7 +35008,7 @@
     "https://www.meetup.com/nature-act-nature-journaling-workshops/events/317459463/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/neurodivergence-book-club/events/316918957/": {
@@ -34972,7 +35140,13 @@
     "https://www.meetup.com/pawnsandpintsboise/events/wfctztykccbmb/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/pawnsandpintsboise/events/wfctztykccbvb/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/pawnsandpintsboise/events/wsjzwtyjcqbfc/": {
@@ -35098,7 +35272,7 @@
     "https://www.meetup.com/playyourcourt-boise-tennis/events/317613787/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/playyourcourt-boise-tennis/events/317637307/": {
@@ -35215,6 +35389,12 @@
       "checkedAt": "2026-12-11T07:26:18Z",
       "failures": 0
     },
+    "https://www.meetup.com/playyourcourt-boise-tennis/events/kvmxrqykccbhb/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
+      "failures": 0
+    },
     "https://www.meetup.com/plug-in-boise/events/317358076/": {
       "verdict": "ok",
       "status": 200,
@@ -35242,7 +35422,7 @@
     "https://www.meetup.com/plug-in-boise/events/plrdcvykcdbmb/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/plug-in-boise/events/plrdcvykcfbmb/": {
@@ -35314,7 +35494,7 @@
     "https://www.meetup.com/practical-magic-society-a-creative-social-club-for-women/events/317608375/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/practical-magic-society-a-creative-social-club-for-women/events/317635516/": {
@@ -35458,13 +35638,19 @@
     "https://www.meetup.com/recoverydharmaboise/events/317665912/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/recoverydharmaboise/events/317695649/": {
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-07T07:21:54Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/recoverydharmaboise/events/317756143/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/sheworks-boise/events/317276842/": {
@@ -35549,6 +35735,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-08T07:24:38Z",
+      "failures": 0
+    },
+    "https://www.meetup.com/the-fun-seekers-connection/events/317802360/": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/treasure-valley-musicians-aspiring-artist/events/317069472/": {
@@ -35668,7 +35860,7 @@
     "https://www.meetup.com/waypoint-a-meditative-service-for-pilgrims/events/pxvqztykcdbnb/": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.meetup.com/waypoint-a-meditative-service-for-pilgrims/events/pxvqztykcdbwb/": {
@@ -36406,7 +36598,7 @@
     "https://www.thecabinidaho.org/all-events/arthur-sze": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.thecabinidaho.org/all-events/ayad-akhtar": {
@@ -36843,8 +37035,8 @@
     },
     "https://www.ticketweb.com/event/mouse-powell-amp-melo-neurolux-lounge-tickets/14449534": {
       "verdict": "blocked",
-      "status": 506,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "status": 530,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.ticketweb.com/event/mudhoney-knitting-factory-boise-tickets/14378924": {
@@ -36855,8 +37047,8 @@
     },
     "https://www.ticketweb.com/event/music-bingo-night-ugly-sweater-9th-st-parallel-at-knitting-tickets/15063883": {
       "verdict": "blocked",
-      "status": 506,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "status": 530,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.ticketweb.com/event/noah-gundersen-rites-of-neurolux-lounge-tickets/14449564": {
@@ -36873,8 +37065,8 @@
     },
     "https://www.ticketweb.com/event/rare-americans-naethan-apollo-knitting-factory-boise-tickets/14357004": {
       "verdict": "blocked",
-      "status": 506,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "status": 530,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.ticketweb.com/event/rediviva-playdead-bifurcated-monkey-neurolux-lounge-tickets/15101053": {
@@ -37013,6 +37205,12 @@
       "verdict": "ok",
       "status": 200,
       "checkedAt": "2026-12-12T07:27:06Z",
+      "failures": 0
+    },
+    "https://www.vividseats.com/christmas-in-color-tickets-meridian-roaring-springs-water-park-12-13-2026--theater-other-theater/production/7906645": {
+      "verdict": "ok",
+      "status": 200,
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.vividseats.com/daniel-eachus-tickets-boise-the-comedy-lounge---boise-1-7-2027--theater-comedy/production/7834967": {
@@ -37204,13 +37402,13 @@
     "https://www.yoteathletics.com/calendar.aspx?game_id=8388&sport_id=3": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.yoteathletics.com/calendar.aspx?game_id=8389&sport_id=3": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.yoteathletics.com/calendar.aspx?game_id=8392&sport_id=3": {
@@ -37270,7 +37468,7 @@
     "https://www.yoteathletics.com/calendar.aspx?game_id=8409&sport_id=11": {
       "verdict": "ok",
       "status": 200,
-      "checkedAt": "2026-12-06T07:21:23Z",
+      "checkedAt": "2026-12-13T07:21:27Z",
       "failures": 0
     },
     "https://www.yoteathletics.com/calendar.aspx?game_id=8412&sport_id=11": {
