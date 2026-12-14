@@ -30244,7 +30244,6 @@
     ],
     "size": "M",
     "url": "https://www.yoteathletics.com/calendar.aspx?game_id=8552&sport_id=11",
-    "description": "Streaming Video: https://www.cascadesportsnetwork.com/collegeofidaho/",
     "sources": [
       {
         "name": "college-of-idaho-athletics",
@@ -30256,7 +30255,8 @@
         "url": "https://nnusports.com/calendar.aspx?game_id=9547&sport_id=13",
         "fetchedAt": "2026-11-02T21:24:51Z"
       }
-    ]
+    ],
+    "description": "W 71-61 Streaming Video: https://www.cascadesportsnetwork.com/collegeofidaho/"
   },
   {
     "id": "cb4838071b5e",
@@ -30375,6 +30375,27 @@
         "name": "little-gym-boise-west",
         "url": "https://store.unleashedbrands.com/the-little-gym/boisewestid/schedule/class?date=2026-12-12&eventType=Parents%27%20Survival%20Night",
         "fetchedAt": "2026-11-06T23:33:12Z"
+      }
+    ]
+  },
+  {
+    "id": "705fd7401c5c",
+    "title": "Holidays in The Back Door Lounge",
+    "start": "2026-12-12T18:00:00-07:00",
+    "allDay": false,
+    "venue": "The Balcony Club",
+    "venueKey": "the-balcony-club",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "http://www.thebalconyclub.com/",
+    "description": "The Backdoor Lounge at The Balcony Club is open for the holidays. Leave the cold at the door and slip into something a little more magical. Inside, you'll find specialty cocktails shaken with seasonal flair, private booths made for lingering, and a warm glow in every corner. The newest addition t...",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "http://www.thebalconyclub.com/",
+        "fetchedAt": "2026-12-14T07:16:31Z"
       }
     ]
   },
@@ -30941,6 +30962,1009 @@
         "name": "recycled-minds",
         "url": "https://recycledmindsllc.thundertix.com/events/272773",
         "fetchedAt": "2026-11-17T07:05:02Z"
+      }
+    ]
+  },
+  {
+    "id": "6c99b1b63a8c",
+    "title": "Free 4×6 Santa Photo | Cabela’s Boise",
+    "start": "2026-12-13",
+    "allDay": true,
+    "venue": "Cabela’s",
+    "venueKey": "cabelas",
+    "city": "Boise",
+    "category": "holiday-seasonal",
+    "tags": [
+      "free-admission",
+      "holiday-event",
+      "santa"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://boisemom.com/event/free-4x6-santa-photo-cabelas-boise/2026-12-13/",
+    "description": "Choose your free photo appointment with Santa Appointments are available 1 week from the current day. All new appointments are released at 12:01 AM for the next available day. If all slots show UNAVAILABLE this means all bookings have been reserved for those dates and times. Please try again late...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/free-4x6-santa-photo-cabelas-boise/2026-12-13/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "8d85df200e68",
+    "title": "Christmas At CCE",
+    "start": "2026-12-13",
+    "allDay": true,
+    "venue": "Calvary Chapel Eagle",
+    "venueKey": "calvary-chapel-eagle",
+    "city": "Eagle",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://cceagle.com/event/christmas-at-cce-2026/2026-12-13/",
+    "description": "Christmas at Calvary Chapel Eagle will be an incredible time for everyone! Our “Christmas At CCE” Bible series kicks off on Sunday, Dec 13th. Dec 20th is Part 2 with a performance by our precious CKids ministry. And it all concludes with an unforgettable experience on Christmas Eve with candle-li...",
+    "sources": [
+      {
+        "name": "calvary-chapel-eagle",
+        "url": "https://cceagle.com/event/christmas-at-cce-2026/2026-12-13/",
+        "fetchedAt": "2026-12-08T07:04:04Z"
+      }
+    ]
+  },
+  {
+    "id": "dc43dcc8ad7d",
+    "title": "Christmas in Color",
+    "start": "2026-12-13",
+    "allDay": true,
+    "venue": "Roaring Springs Water Park",
+    "venueKey": "roaring-springs-water-park",
+    "city": "Meridian",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/christmas-in-color-tickets-meridian-roaring-springs-water-park-12-13-2026--theater-other-theater/production/7906645",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/christmas-in-color-tickets-meridian-roaring-springs-water-park-12-13-2026--theater-other-theater/production/7906645",
+        "fetchedAt": "2026-12-13T07:04:26Z"
+      }
+    ]
+  },
+  {
+    "id": "e920dc9a94e9",
+    "title": "Great Idaho Gun Show",
+    "start": "2026-12-13T09:00:00-07:00",
+    "allDay": false,
+    "venue": "Ford Idaho Center",
+    "venueKey": "ford-idaho-center-horse-park",
+    "city": "Nampa",
+    "category": "markets-shopping",
+    "tags": [
+      "home-show"
+    ],
+    "size": "L",
+    "costTier": "$",
+    "url": "https://www.fordidahocenter.com/events/detail/gigs-40",
+    "sources": [
+      {
+        "name": "ford-idaho-center",
+        "url": "https://www.fordidahocenter.com/events/detail/gigs-40",
+        "fetchedAt": "2026-12-13T07:04:26Z"
+      }
+    ]
+  },
+  {
+    "id": "f2abeee99863",
+    "title": "Sunday Recovery Dharma Book Study",
+    "start": "2026-12-13T09:00:00-07:00",
+    "end": "2026-12-13T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Boise Institute for Buddhist Studies",
+    "venueKey": "boise-institute-for-buddhist-studies",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/recoverydharmaboise/events/317552634/",
+    "description": "This meeting focuses on readings from the Recovery Dharma book. Recovery Dharma is a peer-led, weekly group meeting gathered in the spirit of investigation of a Buddhist approach to recovery from addiction of all kinds. All are welcome. We invite you to join us to find out for yourself if a Buddh...",
+    "sources": [
+      {
+        "name": "meetup-recoverydharmaboise",
+        "url": "https://www.meetup.com/recoverydharmaboise/events/317552634/",
+        "fetchedAt": "2026-11-26T07:04:51Z"
+      }
+    ]
+  },
+  {
+    "id": "312f9068e370",
+    "title": "Kids Christmas Service",
+    "start": "2026-12-13T09:30:00-07:00",
+    "end": "2026-12-13T11:30:00-07:00",
+    "allDay": false,
+    "venue": "Nampa First Church of the Nazarene",
+    "venueKey": "nampa-first-church-of-the-nazarene",
+    "city": "Nampa",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://nampafirst.org/event/kids-christmas-service-2/",
+    "sources": [
+      {
+        "name": "nampa-first-church",
+        "url": "https://nampafirst.org/event/kids-christmas-service-2/",
+        "fetchedAt": "2026-12-08T07:04:04Z"
+      }
+    ]
+  },
+  {
+    "id": "3af81db1b8e2",
+    "title": "Family Friendly Christmas Theme Hike | Boise Foot Hills",
+    "start": "2026-12-13T09:30:00-07:00",
+    "end": "2026-12-13T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Lulu's Fine Pizza & Sushi",
+    "venueKey": "lulus-fine-pizza-and-sushi",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [
+      "family-friendly",
+      "hike",
+      "kids"
+    ],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://www.meetup.com/idaho-hikers-backpackers/events/317599724/",
+    "description": "We have so many great hikers and backpackers in our group but I never get to meet your children and significant others. I would like to welcome families with children for a hike at Hull’s Gulch in the Boise foothills. However, hikers of all ages are welcomed. This is a Christmas themed hike so we...",
+    "sources": [
+      {
+        "name": "meetup-idaho-hikers-backpackers",
+        "url": "https://www.meetup.com/idaho-hikers-backpackers/events/317599724/",
+        "fetchedAt": "2026-11-27T07:05:04Z"
+      }
+    ]
+  },
+  {
+    "id": "6302132c6a19",
+    "title": "Guided Winter Snowshoe Tours",
+    "start": "2026-12-13T10:00:00-07:00",
+    "end": "2026-12-13T11:30:00-07:00",
+    "allDay": false,
+    "venue": "Bogus Basin",
+    "venueKey": "bogus-basin",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://bogusbasin.org/event/sunday-snowshoe-tours-bogusbasin-26-27/2026-12-13/",
+    "description": "Guided Snowshoe Tours @ What Hit the trails with local experts! These 1 ½ hour tours are perfect for those new to the area or anyone interested in learning a little more about Bogus Basin’s mountain ecosystem. Program outings will cover no more than 1.5 miles (usually less than 1 mile) out on the...",
+    "sources": [
+      {
+        "name": "bogus-basin",
+        "url": "https://bogusbasin.org/event/sunday-snowshoe-tours-bogusbasin-26-27/2026-12-13/",
+        "fetchedAt": "2026-12-11T07:06:34Z"
+      }
+    ]
+  },
+  {
+    "id": "f104f7a70759",
+    "title": "Columbia Village Wilderness",
+    "start": "2026-12-13T10:00:00-07:00",
+    "end": "2026-12-13T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Columbia Village Rec Center",
+    "venueKey": "columbia-village-rec-center",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/city-of-trees-orienteering-club/events/314249602/",
+    "description": "MAKE SURE THAT YOU PUT IN COMMENTS BELOW YOUR COURSE SELECTION BEFORE END OF DECEMBER 10 SO WE MAY PRINT MAPS. This is our traditional monthly meet with a Classic course format traveling in sequential order. New additions to the Columbia Village map with magnificent cliffs, rock features, and spe...",
+    "sources": [
+      {
+        "name": "meetup-city-of-trees-orienteering-club",
+        "url": "https://www.meetup.com/city-of-trees-orienteering-club/events/314249602/",
+        "fetchedAt": "2026-11-07T03:22:23Z"
+      }
+    ]
+  },
+  {
+    "id": "f954f3000364",
+    "title": "Beginner Figure Drawing",
+    "start": "2026-12-13T10:00:00-07:00",
+    "end": "2026-12-13T12:30:00-07:00",
+    "allDay": false,
+    "venue": "Catalyst Arts Collaborative",
+    "venueKey": "catalyst-arts-collaborative",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://www.meetup.com/boise-arts-community/events/317362798/",
+    "description": "Gain confidence drawing the human figure in this beginner-friendly, guided drawing class. Ages 16+ Ongoing, Biweekly Sundays: 10:00am - 12:30pm. Attendees must pre-register through this link: https://www.catalystartscollaborative.com/service-page/beginner-figure-drawing-sun-10am-1 Learn how to co...",
+    "sources": [
+      {
+        "name": "meetup-boise-arts-community",
+        "url": "https://www.meetup.com/boise-arts-community/events/317362798/",
+        "fetchedAt": "2026-12-09T07:06:27Z"
+      }
+    ]
+  },
+  {
+    "id": "fae9946fae62",
+    "title": "Distillery Tour",
+    "start": "2026-12-13T11:00:00-07:00",
+    "end": "2026-12-13T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Bardenay Distilling Co.",
+    "venueKey": "bardenay-distilling-co",
+    "city": "Boise",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.bardenaydistilling.com/",
+    "description": "Bardenay Distilling Co. — Idaho’s Original Craft Spirit Experience Established in Boise as the nation’s first restaurant-distillery post-Prohibition, Bardenay has been an Idaho icon for decades. Now, Bardenay Distilling Co. carries that pioneering spirit forward, offering complimentary tours that...",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://www.bardenaydistilling.com/",
+        "fetchedAt": "2026-12-14T07:16:31Z"
+      }
+    ]
+  },
+  {
+    "id": "1605c0162e98",
+    "title": "Christmas at Blue Cow",
+    "start": "2026-12-13T12:00:00-07:00",
+    "end": "2026-12-13T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "holiday-seasonal",
+    "tags": [
+      "holiday-event",
+      "kids"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://boisemom.com/event/christmas-at-blue-cow/",
+    "description": "Stop by Blue Cow Frozen Yogurt on Sunday, Dec. 13, from noon to 3 p.m. Bring the kids and snap a photo! 2333 S Apple St, Boise",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/christmas-at-blue-cow/",
+        "fetchedAt": "2026-12-12T07:04:44Z"
+      }
+    ],
+    "city": "Boise"
+  },
+  {
+    "id": "1ea2a4f3ecb9",
+    "title": "Burlesque in the Basement – A Brunch Affair!",
+    "start": "2026-12-13T12:00:00-07:00",
+    "end": "2026-12-13T13:30:00-07:00",
+    "allDay": false,
+    "venue": "Liquid Laughs Underground",
+    "venueKey": "liquid-laughs-underground",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [
+      "burlesque"
+    ],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://www.femmevonfollies.com/",
+    "description": "Sundays are meant for a delicious doses of daytime indulgence, come brunch with us at Burlesque in the Basement! Bring your friends, snag a table, sip mimosas and enjoy some cheeky entertainment full of silly & captivating burlesque, singing performances, and a whole lot of chaotic interactive fu...",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://www.femmevonfollies.com/",
+        "fetchedAt": "2026-12-14T07:16:31Z"
+      }
+    ]
+  },
+  {
+    "id": "6da6b1a437f3",
+    "title": "Boise Punk Flea",
+    "start": "2026-12-13T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Shrine Social Club",
+    "venueKey": "shrine-social-club",
+    "city": "Boise",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://theduckclub.com/free-show/",
+    "sources": [
+      {
+        "name": "shrine-social-club",
+        "url": "https://theduckclub.com/free-show/",
+        "fetchedAt": "2026-12-09T07:06:27Z"
+      }
+    ]
+  },
+  {
+    "id": "6db7f49325c7",
+    "title": "Indian Creek Plaza Ice Skating",
+    "start": "2026-12-13T12:00:00-07:00",
+    "end": "2026-12-13T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Indian Creek Plaza",
+    "venueKey": "indian-creek-plaza",
+    "city": "Caldwell",
+    "category": "sports",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event",
+      "ice-skating",
+      "kids"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://boisemom.com/event/indian-creek-plaza-ice-skating-4/2026-12-13/",
+    "description": "Experience the magic of winter at Indian Creek Plaza’s one-of-a-kind Ice Ribbon! For questions regarding ice skating, please call: Lactalis Skate Shoppe (208) 800-9032 THE 2026-2027 SKATE SEASON OPENS NOVEMBER 20, 2026! Reserve your skate sessions for the 2026–27 season now! Tickets fill up quick...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/indian-creek-plaza-ice-skating-4/2026-12-13/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "a00b6e7eacc8",
+    "title": "Winter Skate at The Village",
+    "start": "2026-12-13T12:00:00-07:00",
+    "end": "2026-12-13T18:00:00-07:00",
+    "allDay": false,
+    "venue": "The Village",
+    "venueKey": "the-village",
+    "city": "Meridian",
+    "category": "sports",
+    "tags": [
+      "family-friendly",
+      "holiday-event",
+      "ice-skating"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/winter-skate-at-the-village-3/2026-12-13/",
+    "description": "Ice Skating at The Village Rink! November 14th-January 19th (weather permitting) HOURS: Mon-Fri 3-9pm Saturday 12-9pm Sunday 12-6pm HOLIDAY HOURS: November 19th – Closed for Tree Lighting Thanksgiving – 12-6pm Christmas Eve – 12-6pm Christmas CLOSED Extended Hours during Thanksgiving & Christmas...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/winter-skate-at-the-village-3/2026-12-13/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "fd8ba6c37836",
+    "title": "Crafting at Caffe Capri",
+    "start": "2026-12-13T12:00:00-07:00",
+    "end": "2026-12-13T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Caffe Capri",
+    "venueKey": "caffe-capri",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boise-introverts-who-want-to-mingle/events/317574461/",
+    "description": "Join me for a couple of hours of bring-your-own crafting! I'm excited to see what everyone else is working on. I'll probably be crocheting, but you never know if something else might be in the works. Caffe Capri is at the corner of Gowen Road and Federal Way in the Albertson's parking lot. They h...",
+    "sources": [
+      {
+        "name": "meetup-boise-introverts-who-want-to-mingle",
+        "url": "https://www.meetup.com/boise-introverts-who-want-to-mingle/events/317574461/",
+        "fetchedAt": "2026-11-25T07:04:56Z"
+      }
+    ]
+  },
+  {
+    "id": "29e8aabf5133",
+    "title": "Women’s Basketball: Boise State vs. Santa Clara",
+    "start": "2026-12-13T14:00:00-07:00",
+    "end": "2026-12-13T16:00:00-07:00",
+    "allDay": false,
+    "venue": "ExtraMile Arena",
+    "venueKey": "extramile-arena",
+    "city": "Boise",
+    "category": "holiday-seasonal",
+    "tags": [
+      "santa"
+    ],
+    "size": "XL",
+    "url": "https://www.mikebrowngroup.com/event/womens-basketball-boise-state-vs-santa-clara/",
+    "description": "Boise State women’s basketball hosts Santa Clara at ExtraMile Arena in Boise on Sunday, December 13, 2026. Doors open at 1 PM, and tipoff is at 2 PM.",
+    "sources": [
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/womens-basketball-boise-state-vs-santa-clara/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      }
+    ]
+  },
+  {
+    "id": "6279bb682127",
+    "title": "Tis the Season by Meridian Symphony Orchestra",
+    "start": "2026-12-13T14:00:00-07:00",
+    "end": "2026-12-13T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "music",
+    "tags": [
+      "concert",
+      "family-friendly",
+      "holiday-event",
+      "symphony"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/tis-the-season-by-meridian-symphony-orchestra/2026-12-13/",
+    "description": "Celebrate the holidays with the Meridian Symphony Orchestra at “ Tis the Season , ” a festive concert filled with the warmth, wonder, and joy of the season. From beloved holiday favorites to sparkling orchestral selections, this program offers something for everyone and is sure to put the entire...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/tis-the-season-by-meridian-symphony-orchestra/2026-12-13/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ],
+    "city": "Meridian"
+  },
+  {
+    "id": "853b47a5d462",
+    "title": "Christmas Experience at the Castle Gardens",
+    "start": "2026-12-13T14:00:00-07:00",
+    "end": "2026-12-13T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "holiday-event",
+      "santa"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://boisemom.com/event/christmas-experience-at-the-castle-gardens/2026-12-13/",
+    "description": "🎄 CHRISTMAS EXPERIENCE AT THE CASTLE IS NOW OPEN! 🎅❄️ Experience the magic of Christmas at The Castle Gardens in Kuna, Idaho! 📅 Now through December 22 📍 2050 N Meridian Rd, Kuna, Idaho Space is limited for each experience. Reserve your family’s tickets today! Visit thecastlegardens.com/chris...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/christmas-experience-at-the-castle-gardens/2026-12-13/",
+        "fetchedAt": "2026-12-01T07:12:26Z"
+      }
+    ],
+    "city": "Kuna"
+  },
+  {
+    "id": "a924189a2b1c",
+    "title": "Boise State University Women's Basketball vs Santa Clara",
+    "start": "2026-12-13T14:00:00-07:00",
+    "end": "2026-12-13T16:00:00-07:00",
+    "allDay": false,
+    "venue": "ExtraMile Arena",
+    "venueKey": "extramile-arena",
+    "city": "Boise",
+    "category": "sports",
+    "tags": [
+      "college-sports",
+      "santa"
+    ],
+    "size": "XL",
+    "url": "https://admin.broncosports.com/calendar.aspx?game_id=23291&sport_id=10",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/bsu-womens-basketball-game/2026-12-13/",
+        "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "boise-state-athletics",
+        "url": "https://admin.broncosports.com/calendar.aspx?game_id=23291&sport_id=10",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/womens-basketball-boise-state-vs-santa-clara/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "visit-boise",
+        "url": "https://broncosports.com/sports/womens-basketball/schedule",
+        "fetchedAt": "2026-12-14T07:16:31Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/boise-state-broncos-womens-basketball-tickets-extramile-arena-12-13-2026--sports-ncaa-womens-basketball/production/7870699",
+        "fetchedAt": "2026-12-12T07:04:44Z"
+      }
+    ],
+    "description": "The Boise State Broncos women's basketball team represents Boise State University in Boise, Idaho, United States. The school's team currently competes in the Pac-12 Conference. They play their home games at ExtraMile Arena."
+  },
+  {
+    "id": "df38eb5123f7",
+    "title": "A Little Princess",
+    "start": "2026-12-13T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Boise Little Theater",
+    "venueKey": "boise-little-theater",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OO-",
+    "sources": [
+      {
+        "name": "ticketmaster-metro",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OO-",
+        "fetchedAt": "2026-11-03T17:00:01Z"
+      }
+    ]
+  },
+  {
+    "id": "0aad98f2f8f4",
+    "title": "Paint n’ Sip Idaho Ornaments",
+    "start": "2026-12-13T15:00:00-07:00",
+    "end": "2026-12-13T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Barbarian Brewing Downtown Beer Bar",
+    "venueKey": "barbarian-brewing-downtown-beer-bar",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [
+      "21-plus"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.facebook.com/events/1908771936771868/?acontext=%7B%22event_action_history%22%3A%5B%7B%22extra_data%22%3A%22%22%2C%22mechanism%22%3A%22unknown%22%2C%22surface%22%3A%22user_timeline%22%7D%2C%7B%22extra_data%22%3A%22%22%2C%22mechanism%22%3A%22events_section_for_community_additional_profile%22%2C%22surface%22%3A%22community_additional_profile%22%7D%2C%7B%22extra_data%22%3A%22%22%2C%22mechanism%22%3A%22surface%22%2C%22surface%22%3A%22create_dialog%22%7D%5D%2C%22ref_notif_type%22%3Anull%7D&onload_action=open_invite_flow&show_created_event_toast=true",
+    "description": "Grab a festive beverage, pick up a brush and get some holiday spirit this Sunday at Barbarian Downtown! 3-6pm • 21+ only",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://www.facebook.com/events/1908771936771868/?acontext=%7B%22event_action_history%22%3A%5B%7B%22extra_data%22%3A%22%22%2C%22mechanism%22%3A%22unknown%22%2C%22surface%22%3A%22user_timeline%22%7D%2C%7B%22extra_data%22%3A%22%22%2C%22mechanism%22%3A%22events_section_for_community_additional_profile%22%2C%22surface%22%3A%22community_additional_profile%22%7D%2C%7B%22extra_data%22%3A%22%22%2C%22mechanism%22%3A%22surface%22%2C%22surface%22%3A%22create_dialog%22%7D%5D%2C%22ref_notif_type%22%3Anull%7D&onload_action=open_invite_flow&show_created_event_toast=true",
+        "fetchedAt": "2026-12-14T07:16:31Z"
+      }
+    ]
+  },
+  {
+    "id": "2b5b558d9e54",
+    "title": "Christmas Spirits SET or SOLO | Family Paint Day!",
+    "start": "2026-12-13T15:00:00-07:00",
+    "end": "2026-12-13T16:30:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "holiday-seasonal",
+    "tags": [
+      "family-friendly",
+      "holiday-event",
+      "kids"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/christmas-spirits-set-or-solo-family-paint-day/",
+    "description": "9931 West Cable Car, Suite 160 Boise, ID 83709 Looking for a fun, screen-free way to spend quality time together? Join us for our Family Day Paint Class, a welcoming guided painting experience designed for families with kids ages 7 and up. No art experience is needed. Our instructor will guide ev...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/christmas-spirits-set-or-solo-family-paint-day/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      }
+    ],
+    "city": "Boise"
+  },
+  {
+    "id": "7921b01544f5",
+    "title": "Capital City Mulligan Band: Home for the Holidays",
+    "start": "2026-12-13T15:00:00-07:00",
+    "end": "2026-12-13T16:00:00-07:00",
+    "allDay": false,
+    "venue": "First Presbyterian Church | 950 W. State Street, Boise, ID 83702",
+    "venueKey": "first-presbyterian-church-950-w-state-street-boise-id-83702",
+    "city": "Boise",
+    "category": "arts-culture",
+    "tags": [],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://www.boiseartsandhistory.org/calendar/event?key=capital-city-mulligan-band-home-for-the-holidays_20261213",
+    "description": "You are invited to a concert by The Capital City Mulligan Band featuring the Mulligan Minstrels. The concert will be at the First Presbyterian Church located at 950 West State Street, Boise, ID. The Capital City Mulligan Band is comprised of members who played their instruments during high school...",
+    "sources": [
+      {
+        "name": "boise-arts-history",
+        "url": "https://www.boiseartsandhistory.org/calendar/event?key=capital-city-mulligan-band-home-for-the-holidays_20261213",
+        "fetchedAt": "2026-12-03T07:12:35Z"
+      },
+      {
+        "name": "city-of-boise",
+        "url": "https://www.cityofboise.org/events/arts-and-history/2026/december/capital-city-mulligan-band-home-for-the-holidays/",
+        "fetchedAt": "2026-12-03T07:12:35Z"
+      }
+    ]
+  },
+  {
+    "id": "c38cb834e118",
+    "title": "Crazy Reindeer | All Ages Family Day!",
+    "start": "2026-12-13T15:00:00-07:00",
+    "end": "2026-12-13T16:30:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "holiday-seasonal",
+    "tags": [
+      "family-friendly",
+      "holiday-event",
+      "kids"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/crazy-reindeer-all-ages-family-day/",
+    "description": "9931 West Cable Car, Suite 160 Boise, ID 83709 Looking for a fun, screen-free way to spend quality time together? Join us for our Family Day Paint Class, a welcoming guided painting experience designed for families with kids ages 7 and up. No art experience is needed. Our instructor will guide ev...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/crazy-reindeer-all-ages-family-day/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      }
+    ],
+    "city": "Boise"
+  },
+  {
+    "id": "161aa14adaae",
+    "title": "TRICA Snow Globe",
+    "start": "2026-12-13T16:00:00-07:00",
+    "end": "2026-12-13T19:00:00-07:00",
+    "allDay": false,
+    "venue": "TRICA",
+    "venueKey": "trica",
+    "city": "Boise",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event",
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://boisemom.com/event/trica-snow-globe/2026-12-13/",
+    "description": "This Decemeber our immersive indoor winter event is back! Designed specifically for families, and rooted in TRICA’s mission to empower youth through the arts, this sensory-rich experience celebrates community and artistic expression through vibrant performances and interactive spaces. Snow Globe...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/trica-snow-globe/2026-12-13/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ],
+    "costTier": "$$"
+  },
+  {
+    "id": "3fccd7e08c6a",
+    "title": "The Audio Book & Podcast Club",
+    "start": "2026-12-13T16:00:00-07:00",
+    "end": "2026-12-13T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Syringa",
+    "venueKey": "syringa",
+    "city": "Nampa",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/nampa-climate-change-meetup-group/events/317405857/",
+    "description": "### The Audio Book & Podcast Club 🎧 This month’s discussion will be about the topic: The Real Cost of AI Will Shock You-from YouTube! [https://youtu.be/YgoiujmwLKI?is=DFSJKLpk5BmBljK4](https://youtu.be/YgoiujmwLKI?is=DFSJKLpk5BmBljK4) Changing the world means changing the system — and we are the...",
+    "sources": [
+      {
+        "name": "meetup-nampa-climate-change-meetup-group",
+        "url": "https://www.meetup.com/nampa-climate-change-meetup-group/events/317405857/",
+        "fetchedAt": "2026-11-13T07:04:42Z"
+      }
+    ]
+  },
+  {
+    "id": "16794ed19735",
+    "title": "Christmas in Color",
+    "start": "2026-12-13T17:00:00-07:00",
+    "end": "2026-12-13T22:00:00-07:00",
+    "allDay": false,
+    "venue": "Roaring Springs",
+    "venueKey": "roaring-springs",
+    "city": "Meridian",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/christmas-in-color-2/2026-12-13/",
+    "description": "Christmas in Color is a popular, family-friendly drive-thru holiday light show located in the Boise area (at Roaring Springs Water Park in nearby Meridian, after previously running at Expo Idaho). Synchronized Lights & Music: Millions of colorful lights, giant candy canes, snowmen, and glowing ar...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/christmas-in-color-2/2026-12-13/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "visit-boise",
+        "url": "https://christmasincolor.net/",
+        "fetchedAt": "2026-12-14T07:16:31Z"
+      }
+    ],
+    "costTier": "$$"
+  },
+  {
+    "id": "e3a8208d2d9f",
+    "title": "Winter Garden aGlow (Santa!)",
+    "start": "2026-12-13T17:00:00-07:00",
+    "end": "2026-12-13T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Idaho Botanical Garden",
+    "venueKey": "idaho-botanical-garden",
+    "city": "Boise",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "holiday-event",
+      "santa"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/winter-garden-aglow-santa/2026-12-13/",
+    "description": "Come Together.Glow Together. Bundle up and wander a Garden glowing with 900,000 holiday lights, from lit-up trees and pathways to the all-new Lake of Lights on Outlaw Field. The lights are just the beginning Not a drive-through. You walk it, together: lights wrap the trees, follow winding paths a...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/winter-garden-aglow-santa/2026-12-13/",
+        "fetchedAt": "2026-11-03T17:00:01Z"
+      }
+    ]
+  },
+  {
+    "id": "b7b737d8926d",
+    "title": "Candy Cane Lane",
+    "start": "2026-12-13T17:30:00-07:00",
+    "end": "2026-12-13T23:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "free-admission",
+      "fundraiser",
+      "holiday-event"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://boisemom.com/event/candy-cane-lane/2026-12-13/",
+    "description": "The Story Behind Candy Cane Lane Eagle What started as a little friendly competition between neighbors has grown into a Christmas tradition that our family looks forward to every year! When we lived in our first neighborhood, we started decorating as a friendly competition with another family. Wh...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/candy-cane-lane/2026-12-13/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ],
+    "city": "Eagle"
+  },
+  {
+    "id": "1fbd4991d9ca",
+    "title": "Holidays in The Back Door Lounge",
+    "start": "2026-12-13T18:00:00-07:00",
+    "allDay": false,
+    "venue": "The Balcony Club",
+    "venueKey": "the-balcony-club",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "http://www.thebalconyclub.com/",
+    "description": "The Backdoor Lounge at The Balcony Club is open for the holidays. Leave the cold at the door and slip into something a little more magical. Inside, you'll find specialty cocktails shaken with seasonal flair, private booths made for lingering, and a warm glow in every corner. The newest addition t...",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "http://www.thebalconyclub.com/",
+        "fetchedAt": "2026-12-14T07:16:31Z"
+      }
+    ]
+  },
+  {
+    "id": "653be3523ed3",
+    "title": "Eyes Set To Kill",
+    "start": "2026-12-13T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Shrine Social Club",
+    "venueKey": "shrine-social-club",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://link.dice.fm/Tf8b6a94b2d5",
+    "sources": [
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/eyes-set-to-kill/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "shrine-social-club",
+        "url": "https://link.dice.fm/Tf8b6a94b2d5",
+        "fetchedAt": "2026-11-28T07:04:17Z"
+      }
+    ],
+    "description": "Metalcore band Eyes Set To Kill plays at the Shrine Social Club in Boise on Sunday, December 13, 2026. Twist It and Beyond The Apex open. Doors open at 6 PM.",
+    "costTier": "$$",
+    "end": "2026-12-13T22:30:00-07:00"
+  },
+  {
+    "id": "bdad2a4c20fb",
+    "title": "Bilingual Service",
+    "start": "2026-12-13T18:00:00-07:00",
+    "end": "2026-12-13T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Nampa First Church of the Nazarene",
+    "venueKey": "nampa-first-church-of-the-nazarene",
+    "city": "Nampa",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://nampafirst.org/event/bilingual-service-9/",
+    "sources": [
+      {
+        "name": "nampa-first-church",
+        "url": "https://nampafirst.org/event/bilingual-service-9/",
+        "fetchedAt": "2026-12-08T07:04:04Z"
+      }
+    ]
+  },
+  {
+    "id": "44cc0d4dfd91",
+    "title": "Mannheim Steamroller Christmas",
+    "start": "2026-12-13T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Ford Idaho Center Arena",
+    "venueKey": "ford-idaho-center-arena",
+    "city": "Nampa",
+    "category": "community-civic",
+    "tags": [
+      "concert",
+      "family-friendly",
+      "symphony"
+    ],
+    "size": "XL",
+    "url": "https://www.fordidahocenter.com/events/detail/steamroller",
+    "description": "Mannheim Steamroller Christmas Ford Idaho Center Arena December 13, 2026 The holiday tradition continues! MANNHEIM STEAMROLLER CHRISTMAS by Chip Davis has been America’s favorite holiday tradition for over 40 years! Grammy Award winner Chip Davis has created a show that features Mannheim Steamrol...",
+    "sources": [
+      {
+        "name": "ford-idaho-center",
+        "url": "https://www.fordidahocenter.com/events/detail/steamroller",
+        "fetchedAt": "2026-11-04T21:43:45Z"
+      },
+      {
+        "name": "ford-idaho-center-arena",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ7v3",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/mannheim-steamroller-christmas-3/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      },
+      {
+        "name": "ticketmaster-metro",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ7v3",
+        "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/mannheim-steamroller-tickets-nampa-ford-idaho-center-arena-12-13-2026/production/7256664",
+        "fetchedAt": "2026-12-11T20:45:22Z"
+      }
+    ],
+    "end": "2026-12-13T21:00:00-07:00"
+  },
+  {
+    "id": "4b5d5e228182",
+    "title": "Swiftgiving",
+    "start": "2026-12-13T19:00:00-07:00",
+    "end": "2026-12-13T22:00:00-07:00",
+    "allDay": false,
+    "venue": "JUMP",
+    "venueKey": "jump",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [
+      "free-admission",
+      "fundraiser"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://boisemom.com/event/swiftgiving/",
+    "description": "FRIDAY NOVEMBER 13 | 7-10PM | FREE with suggested Donation | All ages | JUMP Room For one Friday only, we’re asking you to forget about your plaid shirt nights and come make the whole place shimmer with your fellow Swifties for a free party! And because karma is a cat , we’re making the night a w...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/swiftgiving/",
+        "fetchedAt": "2026-11-04T06:01:16Z"
+      }
+    ]
+  },
+  {
+    "id": "7e4c2b18a487",
+    "title": "An Elijah Rock Christmas",
+    "start": "2026-12-13T19:00:00-07:00",
+    "end": "2026-12-13T21:15:00-07:00",
+    "allDay": false,
+    "venue": "The Riverside Hotel",
+    "venueKey": "the-riverside-hotel",
+    "city": "Garden City",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://sapphiresocietyboise.com/events/elijahrock13",
+    "sources": [
+      {
+        "name": "riverside-hotel",
+        "url": "https://sapphiresocietyboise.com/events/elijahrock13",
+        "fetchedAt": "2026-11-07T03:22:23Z"
+      }
+    ]
+  },
+  {
+    "id": "15bbcf550fab",
+    "title": "Tease Academy Burlesque!",
+    "start": "2026-12-13T20:00:00-07:00",
+    "end": "2026-12-13T21:30:00-07:00",
+    "allDay": false,
+    "venue": "Pengilly's Saloon",
+    "venueKey": "pengillys-saloon",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [
+      "burlesque",
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://www.femmevonfollies.com/",
+    "description": "Tease Academy just got out of winter session and is taking over Pengilly’s Saloon with a gaggle of Burlesque Babes bringing you an evening of a wide variety of burlesque from neo-classical to nerdlesque, comedy, and a chaotic good time! Door Prizes-Raffles-Games-Debuts Burlesque by: Rosalia Roja,...",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://www.femmevonfollies.com/",
+        "fetchedAt": "2026-12-14T07:16:31Z"
+      }
+    ]
+  },
+  {
+    "id": "c5f1ab528c8d",
+    "title": "Mannheim Steamroller",
+    "start": "2026-12-13T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Ford Idaho Center Arena",
+    "venueKey": "ford-idaho-center-arena",
+    "city": "Nampa",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "XL",
+    "url": "https://ictickets.evenue.net/events/MS?RSRC=FIC_STEAM&RDAT=FICVEN_WEB_EVENT",
+    "sources": [
+      {
+        "name": "ford-idaho-center-arena",
+        "url": "https://ictickets.evenue.net/events/MS?RSRC=FIC_STEAM&RDAT=FICVEN_WEB_EVENT",
+        "fetchedAt": "2026-11-06T19:12:30Z"
       }
     ]
   }

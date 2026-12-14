@@ -491,6 +491,13 @@
     "from": "page",
     "checked": "2026-12-13"
   },
+  "canyon-county-fairgrounds": {
+    "lat": 43.655893,
+    "lon": -116.671945,
+    "address": "111 22nd Street, Caldwell, ID 83606",
+    "from": "feed",
+    "checked": "2026-12-14"
+  },
   "capitol-blvd": {
     "lat": 43.6146864,
     "lon": -116.2026707,
@@ -834,11 +841,8 @@
     "checked": "2026-12-13"
   },
   "expo-idaho": {
-    "lat": 43.655915364264,
-    "lon": -116.27967814223,
-    "address": "5610 N Glenwood St, Boise, ID 83714",
-    "from": "address",
-    "checked": "2026-12-13"
+    "from": "placeholder",
+    "checked": "2026-12-14"
   },
   "extramile-arena": {
     "lat": 43.60358,
