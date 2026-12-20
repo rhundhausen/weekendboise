@@ -205,7 +205,7 @@
   },
   "beach-volleyball-complex": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "bernie-fisher-park": {
     "lat": 43.4904053,
@@ -286,7 +286,7 @@
   },
   "boise-arts-history": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "boise-bicycle-project": {
     "lat": 43.608510883491,
@@ -327,7 +327,7 @@
     "lat": 43.6020326,
     "lon": -116.2147089,
     "from": "lookup",
-    "checked": "2026-11-24"
+    "checked": "2026-12-20"
   },
   "boise-high-school": {
     "lat": 43.620777893375,
@@ -396,7 +396,7 @@
     "lat": 43.6032821,
     "lon": -116.1994141,
     "from": "lookup",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "boise-towne-square-mall": {
     "lat": 43.60935,
@@ -407,11 +407,11 @@
   },
   "boise-women-travel-explore-the-world-build-connections": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "boise-womens-singing-meetup": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "bold-boise-travel-women": {
     "from": "none",
@@ -482,7 +482,7 @@
   },
   "calvary-chapel-eagle": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "camels-back-park": {
     "lat": 43.633779416684,
@@ -490,6 +490,10 @@
     "address": "1200 Heron St, Boise, ID",
     "from": "page",
     "checked": "2026-12-13"
+  },
+  "canyon-county-environmental-task-force": {
+    "from": "none",
+    "checked": "2026-12-20"
   },
   "canyon-county-fairgrounds": {
     "lat": 43.655893,
@@ -507,7 +511,7 @@
   },
   "cascade": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "cascade-public-library": {
     "lat": 44.516419,
@@ -611,7 +615,7 @@
   },
   "city-of-star": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "cloverdale-church-of-god": {
     "from": "none",
@@ -652,6 +656,10 @@
     "address": "3655 E Lake Forest Dr, Boise, ID 83716",
     "from": "page",
     "checked": "2026-12-06"
+  },
+  "conrad-student-commons": {
+    "from": "none",
+    "checked": "2026-12-20"
   },
   "conservative-genx-connect": {
     "from": "none",
@@ -699,6 +707,10 @@
     "from": "page",
     "checked": "2026-11-27"
   },
+  "divorced-support-and-fun": {
+    "from": "none",
+    "checked": "2026-12-20"
+  },
   "donnelly-library": {
     "lat": 44.733048,
     "lon": -116.07911,
@@ -741,7 +753,7 @@
   },
   "downtown-kuna": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "downtown-library": {
     "lat": 43.610308,
@@ -761,11 +773,11 @@
     "lat": 43.6961628,
     "lon": -116.3512456,
     "from": "lookup",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "eagle-chamber": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "eagle-island-state-park": {
     "lat": 43.693356062288,
@@ -813,7 +825,7 @@
     "lat": 43.8633728,
     "lon": -116.5088123,
     "from": "lookup",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "emmett-high-school": {
     "lat": 43.86466,
@@ -845,7 +857,7 @@
   },
   "explorer-chicks-of-boise": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "expo-idaho": {
     "from": "placeholder",
@@ -857,6 +869,13 @@
     "address": "1401 Bronco Lane, Boise, ID 83725",
     "from": "feed",
     "checked": "2026-11-24"
+  },
+  "faith-journey-church": {
+    "lat": 43.707849236095,
+    "lon": -116.695532332411,
+    "address": "23057 Old Hwy. 30, Caldwell, ID 83607",
+    "from": "page",
+    "checked": "2026-12-20"
   },
   "fidelity-national-title-meridian": {
     "lat": 43.592236556784,
@@ -883,6 +902,20 @@
     "from": "page",
     "checked": "2026-11-27"
   },
+  "fleet-feet-meridian": {
+    "lat": 43.621702985061,
+    "lon": -116.350265085316,
+    "address": "3573 E Longwing Ln #105, Meridian, ID 83646",
+    "from": "page",
+    "checked": "2026-12-20"
+  },
+  "fleet-feet-nampa": {
+    "lat": 43.60619782501,
+    "lon": -116.60385249035,
+    "address": "1850 Caldwell Blvd, Nampa",
+    "from": "page",
+    "checked": "2026-12-20"
+  },
   "flying-m": {
     "lat": 43.577260867553,
     "lon": -116.559453808889,
@@ -905,10 +938,11 @@
     "checked": "2026-11-27"
   },
   "flying-m-coffeehouse": {
-    "lat": 43.6148398,
-    "lon": -116.1992929,
-    "from": "lookup",
-    "checked": "2026-11-24"
+    "lat": 43.614681807623,
+    "lon": -116.199235488673,
+    "address": "500 West Idaho Street, Boise, ID",
+    "from": "page",
+    "checked": "2026-12-20"
   },
   "ford-idaho-center-amphitheater": {
     "lat": 43.606732,
@@ -963,7 +997,7 @@
     "lat": 43.6738348,
     "lon": -116.2910763,
     "from": "lookup",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "garden-city-library": {
     "lat": 43.659436010572,
@@ -997,7 +1031,7 @@
     "lat": 43.8657698,
     "lon": -116.4994933,
     "from": "lookup",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "gem-county-fairgrounds": {
     "lat": 43.857408,
@@ -1008,7 +1042,7 @@
   },
   "gem-county-recreation-district": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "golden-star-restaurant": {
     "lat": 43.614729924708,
@@ -1150,7 +1184,7 @@
   },
   "idaho-hikers-and-backpackers-where-friends-and-nature-meet": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "idaho-hillcrest-cc": {
     "lat": 43.585251,
@@ -1208,6 +1242,13 @@
     "from": "page",
     "checked": "2026-11-27"
   },
+  "idaho-state-capitol-rotunda": {
+    "lat": 43.617359972006,
+    "lon": -116.200031318285,
+    "address": "700 W Jefferson St., Boise, ID 83702",
+    "from": "page",
+    "checked": "2026-12-20"
+  },
   "idaho-state-museum": {
     "lat": 43.610073633277,
     "lon": -116.204495181516,
@@ -1217,7 +1258,7 @@
   },
   "idaho-wineries": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "imperium-grill": {
     "lat": 43.619455,
@@ -1325,7 +1366,7 @@
     "lat": 43.4893808,
     "lon": -116.4213794,
     "from": "lookup",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "kuna-kung-fu": {
     "lat": 43.491631618136,
@@ -1438,6 +1479,13 @@
     "address": "1026 S La Pointe St, Boise, ID 83706",
     "from": "page",
     "checked": "2026-11-27"
+  },
+  "lucky-peak-reservoir-74-arrowrock-rd": {
+    "lat": 43.5715714,
+    "lon": -116.1101947,
+    "address": "74 Arrowrock Rd, Boise, ID 83716",
+    "from": "zip",
+    "checked": "2026-12-20"
   },
   "lulus-fine-pizza-and-sushi": {
     "lat": 43.64337226534,
@@ -1575,11 +1623,11 @@
     "lat": 43.1406294,
     "lon": -115.6657407,
     "from": "lookup",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "mountain-home-chamber": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "mountain-home-public-library": {
     "lat": 43.137373,
@@ -1611,7 +1659,7 @@
   },
   "nampa-first-church-of-the-nazarene": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "nampa-public-library": {
     "lat": 43.577963119303,
@@ -1670,6 +1718,17 @@
     "from": "placeholder",
     "checked": "2026-12-10"
   },
+  "on-the-water-estate-sales": {
+    "from": "none",
+    "checked": "2026-12-20"
+  },
+  "our-daily-walk-inc": {
+    "lat": 43.583709964097,
+    "lon": -116.276608759295,
+    "address": "7646 Lemhi St, Unit 2, Boise, ID 83709",
+    "from": "page",
+    "checked": "2026-12-20"
+  },
   "outlaw-field-at-the-idaho-botanical-garden": {
     "lat": 43.6009938,
     "lon": -116.1612744,
@@ -1705,6 +1764,13 @@
     "from": "page",
     "checked": "2026-11-27"
   },
+  "payette-brewing-company": {
+    "lat": 43.613165171134,
+    "lon": -116.214526171402,
+    "address": "733 S Pioneer St, Boise, ID 83702",
+    "from": "page",
+    "checked": "2026-12-20"
+  },
   "payette-public-library": {
     "lat": 44.074547,
     "lon": -116.932071,
@@ -1721,15 +1787,22 @@
   },
   "pioneer-elementary-school": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "plant-based-treasure-valley": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "playyourcourt-boise-tennis": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
+  },
+  "press-chiropractic": {
+    "lat": 43.613426041119,
+    "lon": -116.412441768446,
+    "address": "1530 W State St. Suite E, Meridian, ID 83642",
+    "from": "page",
+    "checked": "2026-12-20"
   },
   "primitive-grounds": {
     "lat": 43.612141531045,
@@ -1737,6 +1810,13 @@
     "address": "914 E Second St, Meridian, ID 83642",
     "from": "page",
     "checked": "2026-11-27"
+  },
+  "quinns-restaurant-and-lounge": {
+    "lat": 43.595141730861,
+    "lon": -116.213721113421,
+    "address": "1005 S Vista Ave, Boise, ID",
+    "from": "page",
+    "checked": "2026-12-20"
   },
   "realms-arcade": {
     "lat": 43.621661251489,
@@ -1818,7 +1898,7 @@
   },
   "salvation-army-boise-campus-9492-w-emerald-st": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "scheels": {
     "lat": 43.5985062,
@@ -1886,7 +1966,7 @@
   },
   "star-chamber": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "star-library": {
     "lat": 43.692045,
@@ -1932,7 +2012,7 @@
   },
   "tbd": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "telaya-wine-co": {
     "lat": 43.622538098313,
@@ -2060,6 +2140,10 @@
     "from": "manual",
     "checked": "2026-12-02"
   },
+  "the-hemingway-center-1819-w-friendship-ln-boise-idaho-83725": {
+    "from": "none",
+    "checked": "2026-12-20"
+  },
   "the-morrison-center": {
     "lat": 43.6068455,
     "lon": -116.2076237,
@@ -2087,7 +2171,7 @@
   },
   "the-reuseum": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "the-riverside-hotel": {
     "lat": 43.619825804171,
@@ -2101,7 +2185,7 @@
     "lon": -116.4285717,
     "address": "9809 W Sand Hill Dr #130, Nampa, ID 83687",
     "from": "zip",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "the-sapphire-room-at-the-riverside-hotel": {
     "lat": 43.619921,
@@ -2158,6 +2242,10 @@
     "address": "6411 N. Ancell Ave., Boise, ID 83714",
     "from": "page",
     "checked": "2026-11-27"
+  },
+  "treasure-valley-athletic-center": {
+    "from": "none",
+    "checked": "2026-12-20"
   },
   "treefort-music-festival": {
     "lat": 43.62706,
@@ -2218,7 +2306,7 @@
   },
   "virtual-event": {
     "from": "none",
-    "checked": "2026-12-13"
+    "checked": "2026-12-20"
   },
   "warhawk-air-museum": {
     "lat": 43.584904066556,
@@ -2272,6 +2360,13 @@
     "address": "2420 Griffiths Pkwy, Caldwell, ID 83605",
     "from": "manual",
     "checked": "2026-12-02"
+  },
+  "world-center-for-birds-of-prey": {
+    "lat": 43.516709908641,
+    "lon": -116.253066544261,
+    "address": "5668 W Flying Hawk Ln, Boise, ID 83709",
+    "from": "page",
+    "checked": "2026-12-20"
   },
   "ymca-homecourt": {
     "lat": 43.607008177092,
