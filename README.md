@@ -60,6 +60,8 @@ This repo holds only WeekendBoise's own files: `city.json` (the city's facts), `
 
 To work on it locally, check out the core next to this repo (`../weekend`) and run its scripts from here, for example `../weekend/ingestion/scripts/Test-Sources.ps1`, or build the site with `bash ../../weekend/website/build.sh` from `website/`. How the core is built, tested, and run: its `docs/development.md`.
 
+The nightly report email needs three GitHub Actions secrets in this repo: `RESEND_API_KEY`, `EMAIL_FROM`, and `EMAIL_TO`. The report job fails without them. The secrets for sources are listed in the core's `docs/development.md`.
+
 ## License
 
 The code is released into the public domain under the [Unlicense](LICENSE). Event data belongs to the venues and organizers who publish it.
