@@ -298,6 +298,21 @@
       "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06"
     },
     {
+      "name": "basque-museum",
+      "displayName": "Basque Museum & Cultural Center",
+      "status": "running",
+      "adapter": "tribe",
+      "url": "https://basquemuseum.eus/wp-json/tribe/events/v1/events",
+      "robotsChecked": "2026-12-22",
+      "category": "arts-culture",
+      "inferCategory": true,
+      "city": "Boise",
+      "venue": "Basque Museum & Cultural Center",
+      "venueKey": "basque-museum-cultural-center",
+      "priority": 20,
+      "notes": "Suggested 2026-12-22. The Events Calendar REST API answers: 3 upcoming on 2026-12-22 (benefit dinner, Running of the Bars, Winefest), none with a venue, so they use the museum. robots.txt has no rules. Terms not read"
+    },
+    {
       "displayName": "Bates Estate Sales",
       "status": "awaiting-reply",
       "url": "https://estatesalesboiseidaho.com",
@@ -508,6 +523,25 @@
       "venueKey": "meetup-bap-club",
       "priority": 70,
       "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06"
+    },
+    {
+      "name": "boise-art-museum",
+      "displayName": "Boise Art Museum",
+      "status": "running",
+      "adapter": "scrape",
+      "url": "https://boiseartmuseum.org/main-calendar/",
+      "robotsChecked": "2026-12-22",
+      "category": "arts-culture",
+      "inferCategory": true,
+      "city": "Boise",
+      "venue": "Boise Art Museum",
+      "venueKey": "boise-art-museum",
+      "priority": 20,
+      "scrapeMode": "ftcalendar",
+      "maxPages": 3,
+      "excludeTitlePattern": "(?i)^(museum closed|bam closes)",
+      "fixedVenue": true,
+      "notes": "Suggested 2026-12-22. Configured with scrapeMode ftcalendar, which reads the FT Calendar month grid. Closures and early closings are skipped by title. Terms not read. Before that: Checked 2026-10-30 with the project User-Agent. No tribe route and no schema.org Event data. ICS not tried. Rechecked 2026-11-06: the Cloudflare-managed robots.txt allows us (AI crawlers are blocked; Content-Signal search=yes, ai-train=no). /main-calendar/ is the FT Calendar plugin (ft-calendar), a server-rendered month grid: day cells with event links and times (First Thursday, Studio Art Exploration 4:30 pm, Family Art Saturday 12:00 pm, Museum Closed), later months at ?type=month&date=2026-12-01. The plugin's RSS and iCal feeds are switched off (show_rss_feed and show_ical_feed are 'off'). No tribe route, and no schema.org Event data on the calendar or on event pages (/bam_class/family-art-saturday/). cards mode can't read it: a day cell has only the day number, not the month"
     },
     {
       "name": "meetup-boise-arts-community",
@@ -930,6 +964,14 @@
       "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06"
     },
     {
+      "displayName": "Boise Township Tours",
+      "status": "ruled-out",
+      "url": "https://www.boisetownshiptours.com/",
+      "robotsChecked": "2026-12-22",
+      "reason": "No dated events: trolley tours are booked by request, and the site has no schedule or calendar",
+      "notes": "Suggested 2026-12-22. City tours year round, ghost tours in October, Christmas lights tours in December."
+    },
+    {
       "displayName": "Boise Twilight Criterium",
       "status": "investigating",
       "url": "https://boisetwilightcriterium.com/",
@@ -1181,6 +1223,14 @@
       "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06"
     },
     {
+      "displayName": "Capital City Public Market",
+      "status": "ruled-out",
+      "url": "https://www.capitalcitypublicmarket.com/",
+      "robotsChecked": "2026-12-22",
+      "reason": "Covered: Saturdays 10 am to 2 pm, April to December, at The Grove Plaza, which come from boise-mom. The site is Wix with no calendar or event data, only the season's dates in text",
+      "notes": "Suggested 2026-12-22. The 2026 season ended December 19. Check in April 2027 that Boise Mom lists the new season."
+    },
+    {
       "name": "meetup-capitol-mall-toastmasters",
       "displayName": "Capitol Mall Toastmasters! (Meetup)",
       "status": "running",
@@ -1404,6 +1454,13 @@
       "venueKey": "meetup-conservative-genx-connect",
       "priority": 70,
       "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 8 events in the feed on 2026-11-06"
+    },
+    {
+      "displayName": "Create Gallery & Frames",
+      "status": "ruled-out",
+      "url": "https://creategalleryandframes.com/",
+      "robotsChecked": "2026-12-22",
+      "reason": "HTTP 403 with a Cloudflare challenge on 2026-12-22. Refuses automated requests"
     },
     {
       "displayName": "Cumulus Boise stations (KBOI 670, Kissin 92.3, 96.9 The Eagle, Magic 97.9, 95.3 The Ticket)",
@@ -1724,6 +1781,13 @@
       "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 10 events in the feed on 2026-11-06"
     },
     {
+      "displayName": "Famous Idaho Potato Bowl",
+      "status": "ruled-out",
+      "url": "https://www.famousidahopotatobowl.com/",
+      "robotsChecked": "2026-12-22",
+      "reason": "Covered: one game a year, which came from albertsons-stadium (2026-12-21). No events page or calendar; robots.txt disallows /wp-json/"
+    },
+    {
       "name": "meetup-meridian-gravity-falls-larp-meetup",
       "displayName": "Fandom Live Action Role Play Group (Meetup)",
       "status": "running",
@@ -1778,6 +1842,14 @@
       "city": "Boise",
       "reason": "Terms (garagesalefinder.com/terms) allow personal, non-commercial use only and forbid copying, scraping or harvesting content 'via robots, spiders, scripts, scrapers, crawlers', aggregating or redistributing it, and automated access, with liquidated damages per page fetched by automated means. robots.txt allows everything. It also re-syndicates EstateSales.org and mixes in garage sales",
       "notes": "Checked 2026-11-08. The /export/kml/<city>-id/ files for star-id and boise-id came back empty ('GarageSaleFinder.com Saved <date>' with no placemarks): the export is a visitor's saved list, not the city's sales"
+    },
+    {
+      "displayName": "Gatsby",
+      "status": "ruled-out",
+      "url": "https://www.gatsby1920.com/",
+      "robotsChecked": "2026-12-22",
+      "reason": "No public events. A password-entry cocktail bar at 280 N 8th St; the site has menus, reservations, and private parties, and no calendar",
+      "notes": "Suggested 2026-12-22. Squarespace, robots.txt allows the pages. \"Mistletoe Magic\" is a seasonal theme, not a dated event."
     },
     {
       "name": "gem-county-chamber",
@@ -1958,6 +2030,14 @@
       "venueKey": "meetup-meetup-group-gojlqrtq",
       "priority": 70,
       "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06"
+    },
+    {
+      "displayName": "Idaho Potato Drop",
+      "status": "ruled-out",
+      "url": "https://idahopotatodrop.com/",
+      "robotsChecked": "2026-12-22",
+      "reason": "Covered: one event a year, December 31, which comes from mike-brown-group and boise-mom",
+      "notes": "Suggested 2026-12-22. The Events Calendar REST API answers but holds only the VIP ticket (\"VIP 2026/2027\"), not the public event. robots.txt Crawl-delay 10."
     },
     {
       "displayName": "Idaho Public Television",
@@ -3697,16 +3777,6 @@
       "notes": "Events usually have no venue object, so the fallback venue applies"
     },
     {
-      "displayName": "Boise Art Museum",
-      "status": "investigating",
-      "notes": "Checked 2026-10-30 with the project User-Agent. No tribe route and no schema.org Event data. ICS not tried. Rechecked 2026-11-06: the Cloudflare-managed robots.txt allows us (AI crawlers are blocked; Content-Signal search=yes, ai-train=no). /main-calendar/ is the FT Calendar plugin (ft-calendar), a server-rendered month grid: day cells with event links and times (First Thursday, Studio Art Exploration 4:30 pm, Family Art Saturday 12:00 pm, Museum Closed), later months at ?type=month&date=2026-12-01. The plugin's RSS and iCal feeds are switched off (show_rss_feed and show_ical_feed are 'off'). No tribe route, and no schema.org Event data on the calendar or on event pages (/bam_class/family-art-saturday/). cards mode can't read it: a day cell has only the day number, not the month",
-      "url": "https://boiseartmuseum.org/main-calendar/",
-      "robotsChecked": "2026-11-06",
-      "category": "arts-culture",
-      "city": "Boise",
-      "venue": "Boise Art Museum"
-    },
-    {
       "name": "boise-arts-history",
       "displayName": "Boise Arts and History",
       "status": "running",
@@ -4008,7 +4078,7 @@
       "displayName": "City of Eagle",
       "status": "ruled-out",
       "reason": "robots.txt disallows /common/modules/icalendar/ and asks for a 10 second crawl delay",
-      "notes": "Suggested again 2026-11-05: https://www.cityofeagle.org/calendar.aspx (path not confirmed), Eagle Saturday Market https://www.cityofeagle.org/170/Eagle-Saturday-Market, and Eagle Fun Days https://www.cityofeagle.org/498/Eagle-Fun-Days. Only the iCalendar export is disallowed; the calendar page itself may be readable with the 10 second delay, but it would need a new scrape mode. Recheck robots.txt first",
+      "notes": "Suggested again 2026-11-05: https://www.cityofeagle.org/calendar.aspx (path not confirmed), Eagle Saturday Market https://www.cityofeagle.org/170/Eagle-Saturday-Market, and Eagle Fun Days https://www.cityofeagle.org/498/Eagle-Fun-Days. Only the iCalendar export is disallowed; the calendar page itself may be readable with the 10 second delay, but it would need a new scrape mode. Recheck robots.txt first. 2026-12-22: cityofeagle.com was suggested, but it is not the city; it serves unrelated foreign-language spam. The city is cityofeagle.org",
       "robotsChecked": "2026-10-30"
     },
     {
@@ -4500,6 +4570,28 @@
       "notes": "Dictated as 'KTB'. Channel 7 community calendar"
     },
     {
+      "name": "led-boise",
+      "displayName": "LED Boise",
+      "status": "running",
+      "adapter": "scrape",
+      "url": "https://www.ledboise.com/",
+      "robotsChecked": "2026-12-22",
+      "category": "performing-arts",
+      "inferCategory": true,
+      "city": "Garden City",
+      "venue": "The Dixon",
+      "venueKey": "the-dixon",
+      "priority": 20,
+      "scrapeMode": "cards",
+      "itemPattern": "(?s)<li class=\"sp-item\".*?</li>",
+      "titlePattern": "(?s)<span class=\"display tracking-tight[^\"]*\">(?<title>.*?)</span>",
+      "titlePrefix": "LED: ",
+      "datePattern": "(?<month>[A-Z][a-z]{2}) (?<day>\\d{2})\\b",
+      "seasonPattern": "The (?<from>\\d\\d)/(?<to>\\d\\d) season",
+      "fixedVenue": true,
+      "notes": "Suggested 2026-12-22. Dance and film company at The Dixon, 3300 W Chinden Blvd, Garden City. No feed and no schema.org Event data. The home page lists the season as cards with a month and day but no year, so seasonPattern reads the years from \"The 26/27 season\"; cards mode alone would move October 2026 to 2027. Runs are all-day spans, because the cards give no times. The project (/projects/) and gala cards are read too. robots.txt allows everything. Terms not read"
+    },
+    {
       "displayName": "Meetup.com",
       "status": "ruled-out",
       "robotsChecked": "2026-11-06",
@@ -4538,6 +4630,14 @@
       "venueKey": "various-treasure-valley",
       "priority": 80,
       "notes": "Aggregator run by a real estate group. All-day events report timezone UTC+0, timed events don't. 2026-11-07: /local-events/ (suggested) is the same Events Calendar this reads"
+    },
+    {
+      "displayName": "Millennial Choirs & Orchestras",
+      "status": "ruled-out",
+      "url": "https://www.millennial.org/performances/",
+      "robotsChecked": "2026-12-22",
+      "reason": "Covered: its Boise concerts are at the Morrison Center and come from morrison-center and boise-state-arts",
+      "notes": "Suggested 2026-12-22. The next Boise concert is Thursday, April 15, 2027, with tickets on sale in February 2027, when it should appear. The page is national, with one line per city and no venue or time."
     },
     {
       "name": "morrison-center",
@@ -7005,6 +7105,38 @@
       "lastChecked": "2026-11-09"
     },
     {
+      "name": "surels-place",
+      "displayName": "Surel's Place",
+      "status": "running",
+      "adapter": "tribe",
+      "url": "https://surelsplace.org/wp-json/tribe/events/v1/events",
+      "robotsChecked": "2026-12-22",
+      "category": "arts-culture",
+      "inferCategory": true,
+      "city": "Garden City",
+      "venue": "Surel's Place",
+      "venueKey": "surels-place",
+      "priority": 20,
+      "notes": "Suggested 2026-12-22. Artist residency and workshops, 212 E 33rd St, Garden City. The Events Calendar REST API answers: 1 upcoming on 2026-12-22 (a workshop on 2027-01-23). robots.txt allows everything but /wp-admin/. Terms not read"
+    },
+    {
+      "name": "boise-farmers-market",
+      "displayName": "The Boise Farmers Market",
+      "status": "running",
+      "adapter": "scrape",
+      "url": "https://theboisefarmersmarket.com/events-1",
+      "robotsChecked": "2026-12-22",
+      "category": "markets-shopping",
+      "inferCategory": true,
+      "city": "Boise",
+      "venue": "The Boise Farmers Market",
+      "venueKey": "the-boise-farmers-market",
+      "priority": 20,
+      "scrapeMode": "jsonld",
+      "eventLinkPattern": "(?<=eventlist-event--upcoming[^>]*>\\s*<a href=\")/events-1/[a-z0-9-]+",
+      "notes": "Suggested 2026-12-22. Squarespace; robots.txt disallows format=ical and format=json, so this reads each upcoming event page linked from /events-1, whose schema.org Event data has correct offsets. Special events only (Shop with a Chef, Harvest Moon Dinner); the weekly market days are not on the calendar. All 26 listed events were past on 2026-12-22, so expect a \"no event links\" warning until the 2027 season is posted. Terms not read"
+    },
+    {
       "displayName": "Three Geckos Estate Services",
       "status": "out-of-scope",
       "type": "estate-sale",
@@ -7166,6 +7298,46 @@
       "localTimeAsUtc": true
     },
     {
+      "name": "trica-maypole-market",
+      "displayName": "TRICA Maypole Market",
+      "status": "running",
+      "adapter": "scrape",
+      "url": "https://www.trica.org/maypole",
+      "robotsChecked": "2026-12-22",
+      "category": "markets-shopping",
+      "inferCategory": true,
+      "city": "Boise",
+      "venue": "TRICA",
+      "venueKey": "trica",
+      "priority": 20,
+      "scrapeMode": "cards",
+      "itemPattern": "(?s)<link rel=\"canonical\".*?Date:.{0,300}?20\\d\\d",
+      "datePattern": "(?<month>[A-Z][a-z]+) (?<day>\\d{1,2})(?:st|nd|rd|th)?, (?<year>20\\d\\d)",
+      "fixedVenue": true,
+      "notes": "Suggested 2026-12-22. Children-led spring market in Hyde Park. The page gives the date in text (Saturday May 1st, 2027) and no time, so it is all-day. robots.txt allows the page. Terms not read",
+      "titlePattern": "<meta property=\"og:title\" content=\"(?<title>The Maypole Market)"
+    },
+    {
+      "name": "trica-north-end-bingo",
+      "displayName": "TRICA North End Bingo",
+      "status": "running",
+      "adapter": "scrape",
+      "url": "https://www.trica.org/north-end-bingo",
+      "robotsChecked": "2026-12-22",
+      "category": "community-civic",
+      "city": "Boise",
+      "venue": "TRICA",
+      "venueKey": "trica",
+      "priority": 20,
+      "scrapeMode": "cards",
+      "itemPattern": "(?s)North End Bingo at TRICA(?:(?!North End Bingo at TRICA).)*?<strong>Date:</strong>.*?<strong>Time:</strong>.*?</li>",
+      "titlePattern": "^(?<title>North End Bingo)",
+      "datePattern": "(?<month>[A-Z][a-z]+) (?<day>\\d{1,2})(?:st|nd|rd|th)?, (?<year>20\\d\\d)",
+      "timePattern": "<strong>Time:</strong>\\s*(?<start>\\d{1,2}(?::\\d{2})? ?[AP]M) to (?<end>\\d{1,2}(?::\\d{2})? ?[AP]M)",
+      "fixedVenue": true,
+      "notes": "Suggested 2026-12-22. Treasure Valley Institute for Children's Arts, Hyde Park. TRICA has no calendar, only a page per event; this one gives the date and time in text (Saturday, February 27th, 2027, 6:00 PM to 8:00 PM). Boise Mom lists TRICA's Snow Globe shows. The family club night and Spectacular Spectacular pages had no upcoming date on 2026-12-22. robots.txt allows the page. Terms not read"
+    },
+    {
       "displayName": "Weiser Public Library",
       "status": "ruled-out",
       "url": "https://weiserlibrary.org/events/",
@@ -7173,6 +7345,14 @@
       "city": "Weiser",
       "category": "learning-business",
       "reason": "The events page (checked 2026-11-09) is one JPEG of the month's calendar (Weiser-Library-NOVEMBER-Events-Calendar-2026), with no text, feed, or schema.org data, so there is nothing to read. robots.txt allows all but /wp-admin/"
+    },
+    {
+      "displayName": "YMCA (Treasure Valley)",
+      "status": "ruled-out",
+      "url": "https://ymcatvidaho.org/",
+      "robotsChecked": "2026-12-22",
+      "reason": "robots.txt itself answers HTTP 403 (2026-12-22), so we cannot tell what is allowed",
+      "notes": "Suggested 2026-12-22. Its races reach us through runsignup-treasure-valley (YMCA Famous Idaho Potato Marathon)."
     }
   ]
 }
