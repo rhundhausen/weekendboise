@@ -118,14 +118,23 @@
       "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06"
     },
     {
+      "name": "alley-repertory-theater",
       "displayName": "Alley Repertory Theater",
-      "status": "investigating",
+      "status": "running",
+      "adapter": "scrape",
       "url": "https://alleyrep.org/shows/",
-      "robotsChecked": "2026-11-07",
+      "robotsChecked": "2026-12-24",
       "category": "performing-arts",
+      "inferCategory": true,
       "city": "Garden City",
       "venue": "Alley Repertory Theater",
-      "notes": "Professional theater company, 3638 Osage St, Garden City. Checked 2026-11-07: robots.txt allows everything. WordPress, no tribe route (rest_no_route), no schema.org Event data. /shows/ still shows the 2025-26 season (Monsters of the American Cinema, Deep Blue Sound, Oklahoma!) as prose with no dates in markup and no ticketing feed; the 2026-27 season is not posted. Recheck when a new season is announced"
+      "venueKey": "alley-repertory-theater",
+      "priority": 20,
+      "fixedVenue": true,
+      "scrapeMode": "jsonld",
+      "eventLinkPattern": "https://alleyrep\\.org/event/[^\"?#]+",
+      "maxPages": 10,
+      "notes": "Professional theater company, 3638 Osage St, Garden City. Checked 2026-11-07: robots.txt allows everything. WordPress, no tribe route (rest_no_route), no schema.org Event data. /shows/ still shows the 2025-26 season (Monsters of the American Cinema, Deep Blue Sound, Oklahoma!) as prose with no dates in markup and no ticketing feed; the 2026-27 season is not posted. Recheck when a new season is announced 2026-12-24: rebuilt site: each show page now has schema.org Event data. The first show (Alley Palooza, Dec 18 and 19) is over, and no other 2026-27 show is posted yet."
     },
     {
       "displayName": "Always Estate Sales",
@@ -801,7 +810,7 @@
     {
       "name": "meetup-boise-night-life",
       "displayName": "Boise Night Life (Meetup)",
-      "status": "running",
+      "status": "defunct",
       "adapter": "meetup",
       "url": "https://www.meetup.com/boise-night-life/events/ical/",
       "robotsChecked": "2026-11-06",
@@ -811,7 +820,7 @@
       "venue": "Boise Night Life",
       "venueKey": "meetup-boise-night-life",
       "priority": 70,
-      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06"
+      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06. 2026-12-24: the iCal feed answers HTTP 404 and the group page says \"Group not found\", so the group is gone."
     },
     {
       "name": "meetup-boise-outdoor-gym-calisthenics-group",
@@ -1466,8 +1475,8 @@
       "displayName": "Cumulus Boise stations (KBOI 670, Kissin 92.3, 96.9 The Eagle, Magic 97.9, 95.3 The Ticket)",
       "status": "investigating",
       "url": "https://www.kboi.com/events/",
-      "robotsChecked": "2026-11-14",
-      "notes": "Radio, found 2026-11-14 under station calendars. The stations run on SoCast; robots.txt allows /events/. kboi.com/events/ and kizn.com/events/ (Kissin 92.3) show Upcoming and Past tabs with no events listed on 2026-11-14, and no schema.org Event data or feed. The other three stations' own sites were not found (969theeagle.com and 953theticket.com are other markets' stations). Recheck before a station promotion season."
+      "robotsChecked": "2026-12-24",
+      "notes": "Radio, found 2026-11-14 under station calendars. The stations run on SoCast; robots.txt allows /events/. kboi.com/events/ and kizn.com/events/ (Kissin 92.3) show Upcoming and Past tabs with no events listed on 2026-11-14, and no schema.org Event data or feed. The other three stations' own sites were not found (969theeagle.com and 953theticket.com are other markets' stations). Recheck before a station promotion season. 2026-12-24: KBOI and Kissin events pages still empty."
     },
     {
       "name": "meetup-boise-arts-entertainment-meetup-group",
@@ -1552,7 +1561,8 @@
     {
       "name": "eagle-chamber",
       "displayName": "Eagle Chamber of Commerce",
-      "status": "running",
+      "status": "ruled-out",
+      "reason": "HTTP 403 with a Cloudflare challenge page every night since 2026-12-03, and from a home connection on 2026-12-24, although robots.txt allows the calendar. It worked until 2026-12-02. Needs the chamber or GrowthZone to allow the WeekendBoise User-Agent",
       "adapter": "scrape",
       "url": "https://business.eaglechamber.com/events/calendar/",
       "robotsChecked": "2026-11-06",
@@ -1626,10 +1636,10 @@
     },
     {
       "city": "Emmett",
-      "robotsChecked": "2026-11-06",
+      "robotsChecked": "2026-12-24",
       "url": "https://www.emmettcherryfestival.com",
       "category": "festivals",
-      "notes": "Annual festival, second full week of June, added 2026-11-05. WordPress on Flywheel; robots.txt disallows old All-in-One Event Calendar views under /calendar/ and /events/action~*. On 2026-11-06 /events/ had no events, no schema.org data, and no ICS (2027 schedule not posted yet); no tribe plugin. One multi-day event a year: add it by hand, or recheck /events/ in spring 2027",
+      "notes": "Annual festival, second full week of June, added 2026-11-05. WordPress on Flywheel; robots.txt disallows old All-in-One Event Calendar views under /calendar/ and /events/action~*. On 2026-11-06 /events/ had no events, no schema.org data, and no ICS (2027 schedule not posted yet); no tribe plugin. One multi-day event a year: add it by hand, or recheck /events/ in spring 2027 2026-12-24: no dates posted for 2027.",
       "displayName": "Emmett Cherry Festival",
       "status": "investigating"
     },
@@ -1641,7 +1651,7 @@
       "displayName": "emmettidaho.com",
       "url": "https://www.emmettidaho.com",
       "status": "ruled-out",
-      "reason": "This is the Gem County Chamber of Commerce site; its calendar is the ChamberMaster one at business.emmettidaho.com, already read by gem-county-chamber"
+      "reason": "This is the Gem County Chamber of Commerce site; its calendar is the ChamberMaster one at business.emmettidaho.com, which gem-county-chamber read until it began refusing automated requests in December 2026"
     },
     {
       "name": "meetup-encore-creators-and-music-lovers",
@@ -1854,7 +1864,8 @@
     {
       "name": "gem-county-chamber",
       "displayName": "Gem County Chamber of Commerce",
-      "status": "running",
+      "status": "ruled-out",
+      "reason": "HTTP 403 with a Cloudflare challenge page every night since 2026-12-03, and from a home connection on 2026-12-24, although robots.txt allows the calendar. It worked until 2026-12-02. Needs the chamber or GrowthZone to allow the WeekendBoise User-Agent",
       "adapter": "scrape",
       "url": "https://business.emmettidaho.com/events/calendar/",
       "robotsChecked": "2026-11-05",
@@ -2108,159 +2119,218 @@
     },
     {
       "displayName": "Knock 'Em Dead Dinner Theatre",
-      "notes": "Boise dinner theater (KED Productions, kedproductions.org). Found by search 2026-11-07; the newest listings are from 2018 and 2019, so it may be dormant. Not probed"
+      "notes": "Boise dinner theater (KED Productions, kedproductions.org). Found by search 2026-11-07; the newest listings are from 2018 and 2019, so it may be dormant. Not probed",
+      "status": "ruled-out",
+      "reason": "2026-12-24: Site shows only an old Charlie Brown production; looks dormant"
     },
     {
       "displayName": "Arn Hold (SCA)",
-      "status": "idea",
+      "status": "ready",
       "url": "https://sites.google.com/artemisia.sca.org/arn-hold/activities/calendar",
-      "notes": "Society for Creative Anachronism group in the Kingdom of Artemisia; its calendar is a Google Sites page. Suggested 2026-11-12 to investigate later. Not probed"
+      "notes": "Society for Creative Anachronism group in the Kingdom of Artemisia; its calendar is a Google Sites page. Suggested 2026-11-12 to investigate later. Not probed 2026-12-24: Google Calendar, set up; needs a trial run with the API key.",
+      "robotsChecked": "2026-12-24",
+      "name": "arn-hold-sca",
+      "adapter": "googlecalendar",
+      "calendarId": "arnhold.baron@artemisia.sca.org",
+      "category": "community-civic",
+      "inferCategory": true,
+      "city": "Boise",
+      "venue": "Arn Hold (SCA)",
+      "venueKey": "arn-hold-sca",
+      "priority": 20
     },
     {
       "displayName": "Idaho Renaissance Faire",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://idahorenfair.org/2026-upcoming-events",
-      "notes": "Upcoming events page. Suggested 2026-11-12 to investigate later. Not probed"
+      "notes": "Upcoming events page. Suggested 2026-11-12 to investigate later. Not probed 2026-12-24: Three 2027 weekends (Jan 23-24, May 1-2, Oct 9-10) with no year, and no place given for the first.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Moore Productions",
-      "status": "idea",
+      "status": "blocked-by-terms",
       "url": "https://www.eventbrite.com/o/moore-productions-35163039263",
       "city": "Boise",
-      "notes": "Comedy. Comedy producer. Monthly Femme Fatale (2nd Saturday) and The Secret Show (4th Friday) at Liquid Lounge; Eventbrite lists upcoming shows. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Comedy producer. Monthly Femme Fatale (2nd Saturday) and The Secret Show (4th Friday) at Liquid Lounge; Eventbrite lists upcoming shows. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Sells on Eventbrite, whose terms have a section titled \"Scraping or Commercial Use of Site Content is Prohibited\". Section heading seen 2026-12-24; the full terms page refused our reader"
     },
     {
       "displayName": "Vibe or Die Comedy",
-      "status": "idea",
+      "status": "blocked-by-terms",
       "url": "https://www.eventbrite.com/o/vibe-or-die-comedy-110884206891",
       "city": "Boise",
-      "notes": "Comedy. Comedy producer of the monthly Stand Up in the Basement at Liquid Lounge; Eventbrite, about 19 events. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Comedy producer of the monthly Stand Up in the Basement at Liquid Lounge; Eventbrite, about 19 events. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Sells on Eventbrite, whose terms have a section titled \"Scraping or Commercial Use of Site Content is Prohibited\". Section heading seen 2026-12-24; the full terms page refused our reader"
     },
     {
       "displayName": "Please Laugh Comedy",
-      "status": "idea",
+      "status": "blocked-by-terms",
       "url": "https://www.eventbrite.com/o/please-laugh-comedy-118097237121",
       "city": "Boise",
-      "notes": "Comedy. Comedy producer: Cheap Laughs (every 3rd Friday, Liquid Lounge) and Punchline-Up Comedy Show (Voodoo Cellar, Watson's); Eventbrite, recurring dates. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Comedy producer: Cheap Laughs (every 3rd Friday, Liquid Lounge) and Punchline-Up Comedy Show (Voodoo Cellar, Watson's); Eventbrite, recurring dates. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Sells on Eventbrite, whose terms have a section titled \"Scraping or Commercial Use of Site Content is Prohibited\". Section heading seen 2026-12-24; the full terms page refused our reader"
     },
     {
       "displayName": "Megan McCaleb (Improv Team Culture)",
-      "status": "idea",
+      "status": "blocked-by-terms",
       "url": "https://www.eventbrite.com/o/megan-mccaleb-improv-team-culture-14732971906",
       "city": "Boise",
-      "notes": "Comedy. Comedian and improv trainer; Eventbrite lists comedy nights at Liquid Laughs and Comedy After Hours. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Comedian and improv trainer; Eventbrite lists comedy nights at Liquid Laughs and Comedy After Hours. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Sells on Eventbrite, whose terms have a section titled \"Scraping or Commercial Use of Site Content is Prohibited\". Section heading seen 2026-12-24; the full terms page refused our reader"
     },
     {
       "displayName": "Rocky Mountain Comedy Network",
-      "status": "idea",
+      "status": "blocked-by-terms",
       "url": "https://www.eventbrite.com/o/rocky-mountain-comedy-network-103866585011",
       "city": "Boise",
-      "notes": "Comedy. Regional touring comedy producer on Eventbrite; some stops are at Liquid Laughs Underground, many are outside the area. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Regional touring comedy producer on Eventbrite; some stops are at Liquid Laughs Underground, many are outside the area. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Sells on Eventbrite, whose terms have a section titled \"Scraping or Commercial Use of Site Content is Prohibited\". Section heading seen 2026-12-24; the full terms page refused our reader"
     },
     {
       "displayName": "Cowboy Room Comedy (Western Collective)",
-      "status": "idea",
+      "status": "blocked-by-terms",
       "url": "https://www.cowboyroomcomedy.com/shows",
       "city": "Garden City",
-      "notes": "Comedy. Stand-up club every Friday and Saturday plus open mic; Wix Events site, Eventbrite organizer 108980976891. Strong comedy lead. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Stand-up club every Friday and Saturday plus open mic; Wix Events site, Eventbrite organizer 108980976891. Strong comedy lead. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Its own page lists only New Year's Eve overflow tickets, an hour off; shows sell on Eventbrite, whose terms prohibit scraping. Section heading seen 2026-12-24; the full terms page refused our reader"
     },
     {
       "displayName": "Strangeville",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://events.humanitix.com/host/strangeville",
       "city": "Garden City",
-      "notes": "Comedy. Humanitix host of A Damn Good Comedy Show at Western Collective; only past 2025 dates seen. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Humanitix host of A Damn Good Comedy Show at Western Collective; only past 2025 dates seen. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Humanitix page: \"There are no live events\".",
+      "robotsChecked": "2026-12-24"
     },
     {
+      "name": "voodoo-cellar",
       "displayName": "Voodoo Cellar",
-      "status": "idea",
-      "url": "https://voodoocellarboise.com/stand-up-in-the-cellar",
+      "status": "running",
+      "adapter": "scrape",
+      "url": "https://cryptboise.com/stand-up-in-the-cellar",
+      "robotsChecked": "2026-12-24",
+      "category": "nightlife-social",
+      "inferCategory": true,
       "city": "Boise",
-      "notes": "Comedy. Downtown bar, Squarespace. Monday Stand-Up in the Cellar open mic plus listed shows; Eventbrite organizer 68310417983. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "venue": "The Voodoo Cellar",
+      "venueKey": "the-voodoo-cellar",
+      "priority": 20,
+      "fixedVenue": true,
+      "scrapeMode": "cards",
+      "itemPattern": "(?s)<a\\s+href=\"/[^\"]+\"\\s*>\\s*<span class=\"header-nav-folder-item-content\">\\s*\\d{1,2}/\\d{1,2}: [^<]+</span>",
+      "datePattern": "(?<month>\\d{1,2})/(?<day>\\d{1,2}):",
+      "titlePattern": "\\d{1,2}/\\d{1,2}: (?<title>[^<]+)",
+      "notes": "Comedy. Downtown bar, Squarespace. Monday Stand-Up in the Cellar open mic plus listed shows; Eventbrite organizer 68310417983. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: moved to cryptboise.com (Crypt Boise: The Voodoo Cellar). The menu lists one-time events with dates (\"1/9: Next Stop Comedy\"), read as cards. The weekly themes, such as the Monday open mic, have no dates and are not read."
     },
     {
       "displayName": "Mad Swede Brewing (Downtown Brew Hall)",
-      "status": "idea",
+      "status": "blocked-by-terms",
       "url": "https://www.eventbrite.com/o/mad-swede-brew-hall-33126156195",
       "city": "Boise",
-      "notes": "Comedy. Brewery comedy open mics (Monday on Cole Rd, Thursday downtown). Own site answered 403; Eventbrite showed no upcoming events. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Brewery comedy open mics (Monday on Cole Rd, Thursday downtown). Own site answered 403; Eventbrite showed no upcoming events. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Own site refuses our reader (HTTP 403 on robots.txt); shows sell on Eventbrite, whose terms prohibit scraping. Section heading seen 2026-12-24; the full terms page refused our reader"
     },
     {
       "displayName": "Blue City Comedy",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.bluecitycomedy.com/comedy-open-mics",
       "city": "Boise",
-      "notes": "Comedy. Comedy producer (Comic of the Year contest). Squarespace events with iCal, but nothing upcoming (last dated 2025); Eventbrite organizer 18574999146. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Comedy producer (Comic of the Year contest). Squarespace events with iCal, but nothing upcoming (last dated 2025); Eventbrite organizer 18574999146. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Latest listing is July 2025.",
+      "robotsChecked": "2026-12-24"
     },
     {
+      "name": "caldwell-fine-arts",
       "displayName": "Caldwell Fine Arts",
-      "status": "idea",
-      "url": "https://www.caldwellfinearts.org/drybarcomedytour/",
+      "status": "running",
+      "adapter": "scrape",
+      "url": "https://app.arts-people.com/index.php?ticketing=cfa",
+      "robotsChecked": "2026-12-24",
+      "category": "performing-arts",
+      "inferCategory": true,
       "city": "Caldwell",
-      "notes": "Comedy. Performing arts presenter, WordPress. Yearly Dry Bar Comedy show at Jewett Auditorium (next Feb 13, 2027); check its full season page too. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "venue": "Jewett Auditorium",
+      "venueKey": "jewett-auditorium",
+      "priority": 20,
+      "scrapeMode": "cards",
+      "itemPattern": "(?s)<TR[^>]*>(?:(?!</TR>).)*id=\"description\".*?</TR>",
+      "titlePattern": "(?s)<h1[^>]*>(?<title>.*?)</h1>",
+      "datePattern": "(?<month>[A-Z][a-z]{2,8}) (?<day>\\d{1,2})(?:st|nd|rd|th)?, (?<year>20\\d\\d)",
+      "timePattern": "(?s)\\A(?!.*?day, [A-Z][a-z]+ \\d{1,2}[a-z]*, 20\\d\\d.*?day, [A-Z][a-z]+ \\d{1,2}[a-z]*, 20\\d\\d).*?20\\d\\d,? *(?<start>\\d{1,2}:\\d\\d [ap]m)",
+      "venuePattern": "(?<venue>Jewett Auditorium|Caldwell High School)",
+      "notes": "Comedy. Performing arts presenter, WordPress. Yearly Dry Bar Comedy show at Jewett Auditorium (next Feb 13, 2027); check its full season page too. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: the season is on the group's Arts People ticket page (robots.txt allows it): title, date with year, time, and venue per show. A show with two dates becomes an all-day range."
     },
     {
       "displayName": "Payette Brewing Co.",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.payettebrewing.com/tap-room-events",
       "city": "Boise",
-      "notes": "Comedy. Brewery, Squarespace events page; occasional comedy nights ticketed on Eventbrite; no upcoming events when looked at. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Brewery, Squarespace events page; occasional comedy nights ticketed on Eventbrite; no upcoming events when looked at. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: No dated events on its tap room page"
     },
     {
       "displayName": "Late Night Laughs",
-      "status": "idea",
+      "status": "out-of-scope",
       "url": "https://www.instagram.com/landonblass/",
       "city": "Boise",
-      "notes": "Comedy. Free weekly Saturday show and open mic at Liquid Laughs Underground; Instagram only, overlaps Liquid Laughs. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Free weekly Saturday show and open mic at Liquid Laughs Underground; Instagram only, overlaps Liquid Laughs. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Instagram only, login required"
     },
     {
       "displayName": "Idaho Laugh Fest",
-      "status": "idea",
+      "status": "blocked-by-terms",
       "url": "https://www.eventbrite.com/o/megan-mccaleb-7760754649",
       "city": "Boise",
-      "notes": "Comedy. Comedy festival; idaholaughfest.com did not respond and the Jan 2026 show was canceled. Possibly dormant. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Comedy festival; idaholaughfest.com did not respond and the Jan 2026 show was canceled. Possibly dormant. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Sells on Eventbrite, whose terms have a section titled \"Scraping or Commercial Use of Site Content is Prohibited\". Section heading seen 2026-12-24; the full terms page refused our reader"
     },
     {
       "displayName": "Comedyfort (Treefort)",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://treefortmusicfest.com/comedyfort-2026/",
       "city": "Boise",
-      "notes": "Comedy. Comedy part of Treefort, Mar 31 to Apr 4 2027 at the Egyptian, BCT and others; check whether the Treefort source already covers it. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Comedy part of Treefort, Mar 31 to Apr 4 2027 at the Egyptian, BCT and others; check whether the Treefort source already covers it. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Part of Treefort Music Fest; not probed"
     },
     {
       "displayName": "Comedy Boise (@comedyboise)",
-      "status": "idea",
+      "status": "out-of-scope",
       "url": "https://www.instagram.com/comedyboise/",
       "city": "Boise",
-      "notes": "Comedy. Instagram-only promoter of local stand-up, improv and sketch, from Uproar's founder. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. Instagram-only promoter of local stand-up, improv and sketch, from Uproar's founder. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Instagram only, login required"
     },
     {
       "displayName": "Salmon River Brewery",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://visitmccall.org/event/adam-tiller-comedy-show-at-srb",
       "city": "Valley County",
-      "notes": "Comedy. McCall brewery with occasional comedy shows; posts on Facebook, found through Visit McCall (already running). Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. McCall brewery with occasional comedy shows; posts on Facebook, found through Visit McCall (already running). Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Visit McCall"
     },
     {
       "displayName": "Jug Mountain Ranch",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://visitmccall.org/event/comedy-curry-night-at-jmr",
       "city": "Valley County",
-      "notes": "Comedy. McCall-area resort with an occasional Comedy and Curry dinner show; found through Visit McCall (already running). Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Comedy. McCall-area resort with an occasional Comedy and Curry dinner show; found through Visit McCall (already running). Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Visit McCall"
     },
     {
       "displayName": "Iliad Media Group Boise (101.9 The Bull, MY 102.7, Wild 101, 101.5 Kool, 96.1 BOB FM)",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://boisebull.com/events/",
       "city": "Boise",
-      "notes": "Radio station. Employee-owned commercial group. Concert-only events list with 2 upcoming; sister sites on the same template: wild101fm.com/events 1 concert, my1027fm, koolboise and 961bobfm empty. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Employee-owned commercial group. Concert-only events list with 2 upcoming; sister sites on the same template: wild101fm.com/events 1 concert, my1027fm, koolboise and 961bobfm empty. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Lists arena and stadium concerts that Ford Idaho Center and ExtraMile Arena already give us"
     },
     {
       "displayName": "Lotus Boise (94.9 The River, 100.3 The X, 105.1 Jack FM, 107.1 Hank FM)",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.lotusboise.com/",
       "city": "Boise",
-      "notes": "Radio station. Commercial group. Group site links no events page; station sites (riverboise.com, xrock.com, jackboise.com, crankthehankboise.com) returned 403 to a fetch. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Commercial group. Group site links no events page; station sites (riverboise.com, xrock.com, jackboise.com, crankthehankboise.com) returned 403 to a fetch. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Station sites ask for 300 seconds between requests; our limit is 60. The company site has no events",
+      "robotsChecked": "2026-12-24"
     },
     {
       "name": "ktsy-community-events",
@@ -2280,193 +2350,261 @@
     },
     {
       "displayName": "Project 88.7 KOAY",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://myprojectnation.com/custom-events/",
       "city": "Middleton",
-      "notes": "Radio station. Sister of KTSY, Christian CHR. Community calendar empty when looked at; a separate upcoming-events page listed 1 event (Parma living nativity). Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Sister of KTSY, Christian CHR. Community calendar empty when looked at; a separate upcoming-events page listed 1 event (Parma living nativity). Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Working event feed, 0 events.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "KSPD 790 AM / 94.5",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.790kspd.com/events/",
       "city": "Boise",
-      "notes": "Radio station. Inspirational Family Radio, Christian talk. Events page showed 0 upcoming. Links a church directory, treasurevalleychurches.com. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Inspirational Family Radio, Christian talk. Events page showed 0 upcoming. Links a church directory, treasurevalleychurches.com. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Working event feed, 0 events.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "KBXL 94.1",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.myfaithradio.com/",
       "city": "Caldwell",
-      "notes": "Radio station. Christian talk; sale to Northwestern Media (Faith Radio) filed May 2025, unconfirmed. No Boise events page found. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Christian talk; sale to Northwestern Media (Faith Radio) filed May 2025, unconfirmed. No Boise events page found. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Working event feed, 0 events; the site is a national network.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "KDZY 98.3 / KUJJ 95.5",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://en.wikipedia.org/wiki/KDZY",
       "city": "Valley County",
-      "notes": "Radio station. McCall stations, Inspirational Family Radio. Old sites now unrelated; a McCall Chamber calendar airs on-air only. No website found. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. McCall stations, Inspirational Family Radio. Old sites now unrelated; a McCall Chamber calendar airs on-air only. No website found. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: No website"
     },
     {
       "displayName": "Salt and Light Catholic Radio (KGEM 1140, KCID 1490)",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.saltandlightradio.com/",
-      "notes": "Radio station. Catholic, Boise and Caldwell. Site returned 403 to a fetch. Points listeners to the Diocese of Boise calendar, dioceseofboise.org/calendar, which may be the better source. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Catholic, Boise and Caldwell. Site returned 403 to a fetch. Points listeners to the Diocese of Boise calendar, dioceseofboise.org/calendar, which may be the better source. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: HTTP 403, even for robots.txt",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "La Gran D 106.3 KDBI / KPDA 100.7",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.lagrand1063.com/events",
-      "notes": "Radio station. Radio Rancho, Regional Mexican, Homedale and Mountain Home. Events page said Coming Soon, 0 events. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Radio Rancho, Regional Mexican, Homedale and Mountain Home. Events page said Coming Soon, 0 events. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Events page says \"Coming Soon\".",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "KMHR 950 La Mejor",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "http://laley983.radiostream321.com",
       "city": "Boise",
-      "notes": "Radio station. Azteca Media, Regional Mexican. URL from Wikipedia, looks like a stream page; not checked. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Azteca Media, Regional Mexican. URL from Wikipedia, looks like a stream page; not checked. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Stream page, last news from 2020"
     },
     {
       "displayName": "KYWN 890 La Perla",
-      "status": "idea",
+      "status": "out-of-scope",
       "url": "https://www.facebook.com/laperla890",
       "city": "Meridian",
-      "notes": "Radio station. Impacto Network, Spanish Christian. Facebook only, no website. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Impacto Network, Spanish Christian. Facebook only, no website. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Facebook only, login required"
     },
     {
       "displayName": "KBGN 1060",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://kbgnradio.com/",
       "city": "Caldwell",
-      "notes": "Radio station. Locally owned Christian. Homepage shows only news and public-file links; no events page. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Locally owned Christian. Homepage shows only news and public-file links; no events page. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: No events page"
     },
     {
       "displayName": "KIDH-LP 97.5 Higher Rock Radio",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://listen.streamon.fm/kidhlp",
       "city": "Meridian",
-      "notes": "Radio station. Calvary Chapel Meridian, Christian teaching and music. No website, stream only. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Calvary Chapel Meridian, Christian teaching and music. No website, stream only. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Stream player only"
     },
     {
       "displayName": "Tropico FM (KFFI-LP 103.1)",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://tropico.fm/",
       "city": "Boise",
-      "notes": "Radio station. Vivo Latino nonprofit community radio. No calendar seen; past events were listed on Treefort. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Vivo Latino nonprofit community radio. No calendar seen; past events were listed on Treefort. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: No events page"
     },
     {
       "displayName": "KRRB 88.1 Rejoice Radio",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://rejoice.org",
-      "notes": "Radio station. Pensacola Christian College network, Kuna. National network, no local events expected. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Pensacola Christian College network, Kuna. National network, no local events expected. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: National network, no local events"
     },
     {
       "displayName": "KLXI 99.5 K-Love",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.klove.com",
-      "notes": "Radio station. Educational Media Foundation national network, Fruitland. No local calendar expected. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. Educational Media Foundation national network, Fruitland. No local calendar expected. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: National network, no local events page (not probed)"
     },
     {
       "displayName": "KAWS 89.1 / KMHI 1240 CSN",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://csnradio.com",
-      "notes": "Radio station. CSN International national religious network, Marsing and Mountain Home. No local events expected. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Radio station. CSN International national religious network, Marsing and Mountain Home. No local events expected. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: National network, no local events"
     },
     {
       "displayName": "Cathedral of St. John the Evangelist",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.boisecathedral.org/events",
       "city": "Boise",
-      "notes": "Church. Catholic cathedral, Diocese of Boise. LPi WeConnect site with flyer-style upcoming events; /calendar is ministry scheduling only. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Catholic cathedral, Diocese of Boise. LPi WeConnect site with flyer-style upcoming events; /calendar is ministry scheduling only. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Events page is empty"
     },
     {
       "displayName": "St. Michael's Episcopal Cathedral",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.stmichaelscathedral.org/e/calendar",
       "city": "Boise",
-      "notes": "Church. Episcopal cathedral. FaithConnector site; calendar redirects to calendar.churchart.com. Cathedral Concerts series and Tuttle House Concerts. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Episcopal cathedral. FaithConnector site; calendar redirects to calendar.churchart.com. Cathedral Concerts series and Tuttle House Concerts. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Calendar on ChurchArt, behind a login page.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Cathedral of the Rockies",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.cathedraloftherockies.org/events/",
       "city": "Boise",
-      "notes": "Church. United Methodist, Downtown and Amity campuses. Events from Church Center (cathedraloftherockies.churchcenter.com). Christmas concerts, Alternative Christmas Market. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. United Methodist, Downtown and Amity campuses. Events from Church Center (cathedraloftherockies.churchcenter.com). Christmas concerts, Alternative Christmas Market. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Church Center calendar, loaded by script; signup page is mostly classes.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "First Presbyterian Church Boise",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://fpcboise.org/events-calendar",
       "city": "Boise",
-      "notes": "Church. PC(USA), downtown since 1878. Squarespace calendar loaded dynamically. Fine Arts Weekend, Boise Baroque and Boise State choir concerts. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. PC(USA), downtown since 1878. Squarespace calendar loaded dynamically. Fine Arts Weekend, Boise Baroque and Boise State choir concerts. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Its feed is titled \"Internal Programming\": staff meetings, funerals, room notes"
     },
     {
       "displayName": "Immanuel Lutheran Church",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.ilcboise.org/news",
       "city": "Boise",
-      "notes": "Church. ELCA, downtown. Events Calendar section on its news page; embed platform not visible. Part of the Downtown Church Walk. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. ELCA, downtown. Events Calendar section on its news page; embed platform not visible. Part of the Downtown Church Walk. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: The calendar host (view-events.com) disallows it"
     },
     {
       "displayName": "St. Mark's Catholic Church",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.stmarksboise.org",
       "city": "Boise",
-      "notes": "Church. Large west Boise parish. LPi WeConnect site; events only as flyer images and bulletin, no structured calendar. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Large west Boise parish. LPi WeConnect site; events only as flyer images and bulletin, no structured calendar. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Only funerals are dated"
     },
     {
+      "name": "calvary-chapel-boise",
       "displayName": "Calvary Chapel Boise",
-      "status": "idea",
-      "url": "https://www.calvaryboise.com/events",
+      "status": "running",
+      "adapter": "scrape",
+      "url": "https://www.addevent.com/calendar/WZ877743",
+      "robotsChecked": "2026-12-24",
+      "category": "community-civic",
+      "inferCategory": true,
       "city": "Boise",
-      "notes": "Church. Calvary Chapel megachurch. Fostr.co site with Subsplash forms; events list empty when looked at. Hosts a public Missions Market. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "venue": "Calvary Chapel Boise",
+      "venueKey": "calvary-chapel-boise",
+      "priority": 20,
+      "fixedVenue": true,
+      "scrapeMode": "cards",
+      "itemPattern": "(?s)<p class=\"it tit evtlink\">.*?<p class=\"it dat\">.*?</p>",
+      "titlePattern": "(?s)<a[^>]*>(?<title>.*?)</a>",
+      "datePattern": "day, (?<month>[A-Z][a-z]+) (?<day>\\d{1,2})",
+      "timePattern": "day, [A-Z][a-z]+ \\d{1,2}, (?<start>\\d{1,2}:\\d\\d\\s[AP]M) \\S (?<end>\\d{1,2}:\\d\\d\\s[AP]M)",
+      "excludeTitlePattern": "(?i)sunday gathering|prayer|young adults|bible study|midweek",
+      "notes": "Church. Calvary Chapel megachurch. Fostr.co site with Subsplash forms; events list empty when looked at. Hosts a public Missions Market. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: the church site embeds this AddEvent calendar (robots.txt allows it), which lists about 10 days. Weekly gatherings, prayer, and classes are skipped."
     },
     {
       "displayName": "Vineyard Boise",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://vineyardboise.org/events",
       "city": "Garden City",
-      "notes": "Church. Vineyard megachurch on N Bradley St. Squarespace page with weekly rhythms and an Upcoming Events list (empty when looked at); forms use Church Center. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Vineyard megachurch on N Bradley St. Squarespace page with weekly rhythms and an Upcoming Events list (empty when looked at); forms use Church Center. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Weekly schedule in prose; signups load by script.",
+      "robotsChecked": "2026-12-24"
     },
     {
+      "name": "ten-mile-christian-church",
       "displayName": "Ten Mile Christian Church",
-      "status": "idea",
+      "status": "running",
+      "adapter": "scrape",
       "url": "https://www.tenmilecc.com/events",
+      "robotsChecked": "2026-12-24",
+      "category": "community-civic",
+      "inferCategory": true,
       "city": "Meridian",
-      "notes": "Church. Christian Church, about 1,300 attendance. Wix site, events from Church Center (tmc.churchcenter.com): Special Needs Santa Night, Night to Shine. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "venue": "Ten Mile Christian Church",
+      "venueKey": "ten-mile-christian-church",
+      "priority": 20,
+      "fixedVenue": true,
+      "scrapeMode": "jsonld",
+      "eventLinkPattern": "https://www\\.tenmilecc\\.com/event-details-registration/[a-z0-9-]+",
+      "excludeTitlePattern": "(?i)bible study|discovertmc|momco|winter camp",
+      "notes": "Church. Christian Church, about 1,300 attendance. Wix site, events from Church Center (tmc.churchcenter.com): Special Needs Santa Night, Night to Shine. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Wix; each event page has schema.org data with correct times."
     },
     {
+      "name": "holy-apostles",
       "displayName": "Holy Apostles Catholic Church",
-      "status": "idea",
+      "status": "running",
+      "adapter": "scrape",
       "url": "https://holyapostlesmeridian.net/events/",
+      "robotsChecked": "2026-12-24",
+      "category": "community-civic",
+      "inferCategory": true,
       "city": "Meridian",
-      "notes": "Church. Large Catholic parish. Diocesan.com events page: game nights, speaker events. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "venue": "Holy Apostles Catholic Church",
+      "venueKey": "holy-apostles-catholic-church",
+      "priority": 20,
+      "fixedVenue": true,
+      "scrapeMode": "cards",
+      "itemPattern": "(?s)<li class=\"simcal-event .*?</li>",
+      "titlePattern": "itemprop=\"name\">(?<title>[^<]+)<",
+      "datePattern": "simcal-event-start-date\"[^>]*content=\"(?<year>\\d{4})-(?<month>\\d\\d)-(?<day>\\d\\d)",
+      "timePattern": "simcal-event-start-time\"[^>]*>(?<start>[^<]+)<(?:.*?simcal-event-end-time\"[^>]*>(?<end>[^<]+)<)?",
+      "excludeTitlePattern": "(?i)\\bmass\\b|office closed|reconciliation|rosary|legion of mary|prayer|lectio|baptism|men.s group|moms group|flex-fit|fit & fall|griefshare|that man is you|beyond the bible|penance|youth|ignite|meeting|respect life|immaculate|coffee",
+      "notes": "Church. Large Catholic parish. Diocesan.com events page: game nights, speaker events. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Simple Calendar plugin; shows the current month with ISO dates. Masses, sacraments, prayer groups, and weekly parish groups are skipped, leaving events such as bingo night."
     },
     {
       "displayName": "Stonehill Church",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://stonehill.church",
       "city": "Meridian",
-      "notes": "Church. Nondenominational, 1,000+ attendance at Mountain View HS. No events page; signups on CCB (stonehill.ccbchurch.com). Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Nondenominational, 1,000+ attendance at Mountain View HS. No events page; signups on CCB (stonehill.ccbchurch.com). Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: No dated events"
     },
     {
       "displayName": "Capital Church",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://capitalchurch.co",
       "city": "Meridian",
-      "notes": "Church. Formerly Capital Christian Center. Runs the large free Capital Community Egg Hunt at Kleiner Park. Homepage gave no readable content to a fetch. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Formerly Capital Christian Center. Runs the large free Capital Community Egg Hunt at Kleiner Park. Homepage gave no readable content to a fetch. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Page is empty without its script"
     },
     {
       "displayName": "Calvary Chapel Meridian",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://ccmeridian.org/upcoming-events",
       "city": "Meridian",
-      "notes": "Church. Calvary Chapel. SnapPages Upcoming Events page; hosts the Endure leadership conference. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Calvary Chapel. SnapPages Upcoming Events page; hosts the Endure leadership conference. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Church Center calendar, loaded by script.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Christian Faith Center",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://experiencecfc.churchcenter.com/registrations",
-      "notes": "Church. Assemblies of God multisite (Nampa, Caldwell, Middleton, Emmett), about 2,000 weekly. Events and registrations on Church Center. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Assemblies of God multisite (Nampa, Caldwell, Middleton, Emmett), about 2,000 weekly. Events and registrations on Church Center. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Church Center signups, almost all classes, baptisms, and dedications.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "name": "nampa-first-church",
@@ -2487,38 +2625,51 @@
     },
     {
       "displayName": "St. Paul's Catholic Church Nampa",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://nampacatholic.church/events",
       "city": "Nampa",
-      "notes": "Church. Main Nampa Catholic parish with school. LPi WeConnect /events and /parish-calendar pages. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Main Nampa Catholic parish with school. LPi WeConnect /events and /parish-calendar pages. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: The calendar host (ccbchurch.com) disallows it"
     },
     {
       "displayName": "Karcher Church",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://karcherchurch.churchcenter.com/registrations",
       "city": "Nampa",
-      "notes": "Church. Nazarene, contemporary. Website events block empty; real events and registrations on Church Center. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Nazarene, contemporary. Website events block empty; real events and registrations on Church Center. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Church Center page, loaded by script.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Our Lady of the Valley Catholic Church",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://olvcaldwell.org/",
       "city": "Caldwell",
-      "notes": "Church. Main Caldwell Catholic parish, large Hispanic community. SSL certificate expired when looked at; calendar unverified. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Main Caldwell Catholic parish, large Hispanic community. SSL certificate expired when looked at; calendar unverified. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Security certificate is broken.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Canyon Hill Church of the Nazarene",
-      "status": "idea",
+      "status": "ready",
       "url": "https://canyonhill.org/events/calendar",
       "city": "Caldwell",
-      "notes": "Church. Nazarene. Clover site with an online church calendar. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Nazarene. Clover site with an online church calendar. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Google Calendar, set up; needs a trial run with the API key.",
+      "robotsChecked": "2026-12-24",
+      "name": "canyon-hill-church",
+      "adapter": "googlecalendar",
+      "calendarId": "c_q89j7g83ifsd9lhe0t307v25k0@group.calendar.google.com",
+      "category": "community-civic",
+      "inferCategory": true,
+      "venue": "Canyon Hill Church of the Nazarene",
+      "venueKey": "canyon-hill-church",
+      "priority": 20
     },
     {
       "displayName": "Eagle Christian Church",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.eaglechristianchurch.com/events",
       "city": "Eagle",
-      "notes": "Church. Nondenominational megachurch, about 4,500, campuses in Eagle, Boise, West Valley, Kuna, Garden City. SnapPages calendar loaded dynamically, campus filter. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Nondenominational megachurch, about 4,500, campuses in Eagle, Boise, West Valley, Kuna, Garden City. SnapPages calendar loaded dynamically, campus filter. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Subsplash calendar, loaded by script.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "name": "calvary-chapel-eagle",
@@ -2539,122 +2690,177 @@
     },
     {
       "displayName": "Sacred Heart Catholic Church",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.sacredheartemmett.com/upcoming-events.html",
       "city": "Emmett",
-      "notes": "Church. Catholic parish for Gem County. Simple upcoming events page, no feed. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Catholic parish for Gem County. Simple upcoming events page, no feed. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: No dated events"
     },
     {
       "displayName": "Our Lady of Good Counsel Catholic Church",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://goodcounselidaho.org",
       "city": "Mountain Home",
-      "notes": "Church. Catholic parish. Monthly calendar posted as an image; not machine-readable. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Catholic parish. Monthly calendar posted as an image; not machine-readable. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Calendar is an image"
     },
     {
       "displayName": "St. Agnes Catholic Church",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://catholicweiser.org",
       "city": "Weiser",
-      "notes": "Church. Catholic parish, known for its St. Patrick's Day dinner and Mardi Gras. Site returned 403 to a fetch. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Catholic parish, known for its St. Patrick's Day dinner and Mardi Gras. Site returned 403 to a fetch. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: HTTP 403, even for robots.txt",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Our Lady of the Lake Catholic Parish",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.ollidaho.org/events",
       "city": "Valley County",
-      "notes": "Church. Valley County Catholic parish, churches in McCall, Cascade and Riggins. Wix events page. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Valley County Catholic parish, churches in McCall, Cascade and Riggins. Wix events page. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Mass times in prose.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Community Congregational Church UCC McCall",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://visitmccall.org/event/second-sunday-sounds-at-six-4",
       "city": "Valley County",
-      "notes": "Church. UCC in McCall. No own website found; Visit McCall (already running) lists its free Second Sunday Sounds at Six concerts. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. UCC in McCall. No own website found; Visit McCall (already running) lists its free Second Sunday Sounds at Six concerts. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Visit McCall"
     },
     {
       "displayName": "Donnelly Bible Church",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://donnellybiblechurch.cloversites.com",
       "city": "Valley County",
-      "notes": "Church. Community Bible church with a food pantry. Clover site, no calendar seen. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Church. Community Bible church with a food pantry. Clover site, no calendar seen. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Clover calendar, loaded by script.",
+      "robotsChecked": "2026-12-24"
     },
     {
+      "name": "college-of-idaho",
       "displayName": "College of Idaho",
-      "status": "idea",
+      "status": "running",
+      "adapter": "scrape",
       "url": "https://collegeofidaho.edu/event/",
+      "robotsChecked": "2026-12-24",
+      "category": "learning-business",
+      "inferCategory": true,
       "city": "Caldwell",
-      "notes": "College. Main campus events (CA, read as C of I), separate from College of Idaho Athletics. WordPress page listing Feast of Carols, tree lighting, scholarship gala. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "venue": "College of Idaho",
+      "venueKey": "college-of-idaho",
+      "priority": 20,
+      "scrapeMode": "cards",
+      "itemPattern": "(?s)<li class=\"simple-events-item\">.*?</li>",
+      "titlePattern": "(?s)class=\"event-title\"><a[^>]*>(?<title>.*?)</a>",
+      "timePattern": "class=\"event-time\"[^>]*>(?<start>\\d{1,2}:\\d\\d [ap]m)(?: - (?<end>\\d{1,2}:\\d\\d [ap]m))?",
+      "venuePattern": "class=\"event-venue\">\\((?<venue>(?<city>Boise) Centre|[^)<]+)\\)",
+      "notes": "College. Main campus events (CA, read as C of I), separate from College of Idaho Athletics. WordPress page listing Feast of Carols, tree lighting, scholarship gala. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: WordPress list with month, day, time, and venue per event, read as cards. One event posted today."
     },
     {
+      "name": "eagle-theatre-company",
       "displayName": "Eagle Theatre Company",
-      "status": "idea",
+      "status": "running",
+      "adapter": "scrape",
       "url": "https://eagletc.org/events",
+      "robotsChecked": "2026-12-24",
+      "category": "performing-arts",
+      "inferCategory": true,
       "city": "Eagle",
-      "notes": "Theater. Community theater, own site with a /tickets page; 2026-2027 season banner, no titled upcoming shows yet. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "venue": "Eagle Performing Arts Center",
+      "venueKey": "eagle-performing-arts-center",
+      "priority": 20,
+      "fixedVenue": true,
+      "scrapeMode": "cards",
+      "itemPattern": "(?s)data-aid=\"CALENDAR_EVENT_DATE\"(?:(?!CALENDAR_EVENT_DATE|CALENDAR_EVENT_TITLE).)*data-aid=\"CALENDAR_EVENT_TITLE\"[^>]*>[^<]*Performances</h4>",
+      "titlePattern": "CALENDAR_EVENT_TITLE\"[^>]*>(?:&quot;|\")?(?<title>[^<]+?)(?:&quot;|\")? Performances<",
+      "datePattern": "(?<=<h3[^>]*>)(?<month>[A-Z][a-z]{2,8})\\.? (?<day>\\d{1,2})|(?<=<h3[^>]*>[^<]*(?<month>[A-Z][a-z]{2,8})\\.? [^A-Za-z<]*)(?<=[-\\s])(?<day>\\d{1,2})(?=</h3>)",
+      "notes": "Theater. Community theater, own site with a /tickets page; 2026-2027 season banner, no titled upcoming shows yet. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: GoDaddy page read as cards. Only entries titled \"Performances\" are kept (auditions are skipped); a run such as \"Jan. 29 - 31; Feb. 6-7, 13-14\" becomes one all-day range from first to last date."
     },
     {
       "displayName": "Treasure Valley Children's Theater",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.treasurevalleychildrenstheater.com/see/",
       "city": "Boise",
-      "notes": "Theater. Children's theater, Ludus (tvct.ludus.com); Miracle on 34th Street and Pooh's Christmas listed. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. Children's theater, Ludus (tvct.ludus.com); Miracle on 34th Street and Pooh's Christmas listed. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Last show closed Dec 12; dates are prose, tickets on Ludus, which blocks us.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "The Huckleberry Star Theater",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://thehuckleberrystar.com/",
       "city": "Meridian",
-      "notes": "Theater. Community musical theater at Owyhee High School, Ludus (thehuckleberrystar.ludus.com). Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. Community musical theater at Owyhee High School, Ludus (thehuckleberrystar.ludus.com). Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Last show closed Sept 19; tickets on Ludus, which blocks us.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Meridian CUE",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://sites.google.com/meridiancue.org/welcome",
       "city": "Meridian",
-      "notes": "Theater. Nonprofit community and youth theater, Google Sites; only camps listed, no upcoming shows. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. Nonprofit community and youth theater, Google Sites; only camps listed, no upcoming shows. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Lists no dated show.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Boise Bard Players",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://boisebardplayers.org",
       "city": "Boise",
-      "notes": "Theater. Touring Shakespeare company, own WordPress cart with per-show pages; nothing newer than Oct 2026. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. Touring Shakespeare company, own WordPress cart with per-show pages; nothing newer than Oct 2026. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: 2027 season announced on Instagram only.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "The Luminary Theatre Company",
-      "status": "idea",
+      "status": "blocked-by-terms",
       "url": "https://www.eventbrite.com/o/121379569733",
       "city": "Boise",
-      "notes": "Theater. New-work ensemble started 2024, sells on Eventbrite; may already come through the Eventbrite sources. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. New-work ensemble started 2024, sells on Eventbrite; may already come through the Eventbrite sources. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Sells on Eventbrite, whose terms have a section titled \"Scraping or Commercial Use of Site Content is Prohibited\". Section heading seen 2026-12-24; the full terms page refused our reader"
     },
     {
+      "name": "comedysportz-boise",
       "displayName": "ComedySportz Boise (The Green Room)",
-      "status": "idea",
+      "status": "running",
+      "adapter": "scrape",
       "url": "https://www.boisecomedy.com/upcomingshows",
+      "robotsChecked": "2026-12-24",
+      "category": "performing-arts",
+      "inferCategory": true,
       "city": "Boise",
-      "notes": "Theater. Weekly Saturday all-ages improv, CrowdWork (crowdwork.com/v/cszboise/shows). Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "venue": "The Green Room",
+      "venueKey": "the-green-room",
+      "priority": 20,
+      "fixedVenue": true,
+      "scrapeMode": "jsonld",
+      "eventLinkPattern": "https://crowdwork\\.com/e/[a-z0-9-]+",
+      "maxPages": 10,
+      "notes": "Theater. Weekly Saturday all-ages improv, CrowdWork (crowdwork.com/v/cszboise/shows). Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: robots.txt allows both sites. The Wix show page links each show's CrowdWork page, whose schema.org data lists every date with Boise times. allDates reads every date. The weekly ComedySportz show is linked on www.crowdwork.com, which answers HTTP 403, so it is not read; the other shows are.",
+      "allDates": true
     },
     {
       "displayName": "The Comedy Lounge",
-      "status": "idea",
+      "status": "blocked-by-terms",
       "url": "https://www.eventbrite.com/o/19861194931",
       "city": "Boise",
-      "notes": "Theater. Stand-up club on Bank Dr with touring headliners, Eventbrite organizer page; no own site found. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. Stand-up club on Bank Dr with touring headliners, Eventbrite organizer page; no own site found. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Sells on Eventbrite, whose terms have a section titled \"Scraping or Commercial Use of Site Content is Prohibited\". Section heading seen 2026-12-24; the full terms page refused our reader"
     },
     {
       "displayName": "Uproar Entertainment",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://beacons.ai/uproaridaho",
       "city": "Boise",
-      "notes": "Theater. Improv collective performing at Liquid Laughs Underground; overlap with Liquid Laughs unverified. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. Improv collective performing at Liquid Laughs Underground; overlap with Liquid Laughs unverified. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Cloudflare block on its only page (beacons.ai)",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "College of Idaho Theatre",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://collegeofidaho.edu/performing-arts/",
       "city": "Caldwell",
-      "notes": "Theater. College theater at Langroise, public season, TouchNet uStores tickets; only spring 2026 shows listed. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. College theater at Langroise, public season, TouchNet uStores tickets; only spring 2026 shows listed. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Its one listed concert is past; College of Idaho now running"
     },
     {
       "name": "nnu-events",
@@ -2674,59 +2880,87 @@
     },
     {
       "displayName": "Sound & Stage Academy",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://soundandstageacademy.com/",
       "city": "Nampa",
-      "notes": "Theater. Youth musical theater academy, shows at Nampa High Little Theatre; no events or ticketing on the site. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. Youth musical theater academy, shows at Nampa High Little Theatre; no events or ticketing on the site. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Wix calendar widget with no event links; mostly student classes.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Weiser Little Theater",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://sites.google.com/weiserlittletheater.org/home/current-production",
       "city": "Weiser",
-      "notes": "Theater. Community dinner theater, Google Sites plus Seat Your Self ticketing. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. Community dinner theater, Google Sites plus Seat Your Self ticketing. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Last show closed Oct 17.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Emmett Community Playhouse",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://ecp.beehiiv.com",
       "city": "Emmett",
-      "notes": "Theater. Community theater on S Johns Ave; no website, beehiiv newsletter, SimpleTix for youth camp. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. Community theater on S Johns Ave; no website, beehiiv newsletter, SimpleTix for youth camp. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Newsletter, last issue August 2023"
     },
     {
       "displayName": "Alpine Playhouse",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://visitmccall.org/event/the-alpine-playhouse-presents-sadie-flynn-comes-to-big-oak/",
       "city": "Valley County",
-      "notes": "Theater. McCall community theater since 1966; no own website, listed on Visit McCall (already running). Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. McCall community theater since 1966; no own website, listed on Visit McCall (already running). Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Visit McCall"
     },
     {
       "displayName": "Seven Devils Playwrights Conference",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://sevendevils.org",
       "city": "Valley County",
-      "notes": "Theater. Annual June new-play readings at Alpine Playhouse in McCall, free; URL from a 2024 article. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. Annual June new-play readings at Alpine Playhouse in McCall, free; URL from a 2024 article. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: No 2027 dates yet.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Pix Theatre",
-      "status": "idea",
+      "status": "defunct",
       "url": "https://cinematreasures.org/theaters/5668",
       "city": "Nampa",
-      "notes": "Theater. Historic 1946 movie house once planned for live events; no current site or schedule found. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Theater. Historic 1946 movie house once planned for live events; no current site or schedule found. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Closed cinema; only a history page"
     },
     {
+      "name": "cimba",
       "displayName": "CIMBA (Central Idaho Mountain Bike Association)",
-      "status": "idea",
-      "url": "https://cimbarides.org/calendar",
+      "status": "running",
+      "adapter": "scrape",
+      "url": "https://www.cimbarides.org/calendar",
+      "robotsChecked": "2026-12-24",
+      "category": "outdoors-recreation",
+      "inferCategory": true,
       "city": "Valley County",
-      "notes": "Bike shop or riding group. McCall riding group, Squarespace events with Google Calendar and ICS links; about 30 2026 events: group rides, dig days, races. Best bike lead. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "venue": "Valley County trails",
+      "venueKey": "valley-county-trails",
+      "priority": 20,
+      "scrapeMode": "jsonld",
+      "eventLinkPattern": "/calendar/\\d{4}/\\d{1,2}/\\d{1,2}/[^\"?#]+",
+      "excludeTitlePattern": "(?i)board meeting",
+      "notes": "Bike shop or riding group. McCall riding group, Squarespace events with Google Calendar and ICS links; about 30 2026 events: group rides, dig days, races. Best bike lead. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Squarespace; robots.txt allows event pages (not format=ical). The page keeps past events, so only upcoming ones are followed. None upcoming today; dig days and rides return in spring. Board meetings are skipped."
     },
     {
+      "name": "crank-queens",
       "displayName": "Crank Queens",
-      "status": "idea",
-      "url": "https://crankqueens.org/events",
+      "status": "running",
+      "adapter": "scrape",
+      "url": "https://www.crankqueens.org/events",
+      "robotsChecked": "2026-12-24",
+      "category": "outdoors-recreation",
+      "inferCategory": true,
       "city": "Boise",
-      "notes": "Bike shop or riding group. Women's MTB group, Squarespace events; very active: rides, clinics, festivals into Mar 2027. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "venue": "Various Treasure Valley locations",
+      "venueKey": "various-treasure-valley-locations",
+      "priority": 20,
+      "scrapeMode": "jsonld",
+      "eventLinkPattern": "(?<=eventlist-event--upcoming[^>]*>\\s*<a href=\")/events/[^\"?#]+",
+      "excludeTitlePattern": "(?i)members only|board meeting",
+      "notes": "Bike shop or riding group. Women's MTB group, Squarespace events; very active: rides, clinics, festivals into Mar 2027. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Squarespace; robots.txt allows event pages (not format=ical). Only upcoming events are followed. Members-only spin classes are skipped, and those were the only 3 listed; rides and clinics come back in spring."
     },
     {
       "name": "swimba",
@@ -2745,17 +2979,31 @@
     },
     {
       "displayName": "Boise Bicycle Project",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.boisebicycleproject.org/calendar",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Nonprofit, Squarespace calendar updated weekly: group rides, mechanic classes, Bike Prom, Holiday Kids Bike Giveaway. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Nonprofit, Squarespace calendar updated weekly: group rides, mechanic classes, Bike Prom, Holiday Kids Bike Giveaway. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Squarespace calendar block, loaded by script; its classes and rides are worth having.",
+      "robotsChecked": "2026-12-24"
     },
     {
+      "name": "weiser-river-trail",
       "displayName": "Friends of the Weiser River Trail",
-      "status": "idea",
+      "status": "running",
+      "adapter": "scrape",
       "url": "https://weiserrivertrail.org/events",
+      "robotsChecked": "2026-12-24",
+      "category": "outdoors-recreation",
+      "inferCategory": true,
       "city": "Weiser",
-      "notes": "Bike shop or riding group. Trail group, GoDaddy site; plain list with 2027 dates: 50K, Wagon Train, June bike event. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "venue": "Weiser River Trail",
+      "venueKey": "weiser-river-trail",
+      "priority": 20,
+      "fixedVenue": true,
+      "scrapeMode": "cards",
+      "itemPattern": "(?s)data-aid=\"CALENDAR_EVENT_DATE\"(?:(?!CALENDAR_EVENT_DATE|CALENDAR_EVENT_TITLE).)*data-aid=\"CALENDAR_EVENT_TITLE\"[^>]*>[^<]+</h4>",
+      "titlePattern": "CALENDAR_EVENT_TITLE\"[^>]*>(?<title>[^<]+)<",
+      "datePattern": "(?i)(?<=<h3[^>]*>(?:[a-z]+, )?)(?<month>[a-z]{3,9}) (?<day>\\d{1,2})(?:-\\d{1,2})?, (?<year>20\\d\\d)",
+      "notes": "Bike shop or riding group. Trail group, GoDaddy site; plain list with 2027 dates: 50K, Wagon Train, June bike event. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: GoDaddy page read as cards; only entries whose heading is a full date are kept. The Memorial Day wagon train and the monthly board meeting give no such date."
     },
     {
       "name": "idaho-trails-association",
@@ -2773,24 +3021,27 @@
     },
     {
       "displayName": "Idaho Adaptive Mountain Bike Club",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.challengedathletes.org/events/idaho-adaptive-mountain-bike-club/",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Challenged Athletes Foundation; first and third Saturday adaptive rides Apr to Oct; one season page. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Challenged Athletes Foundation; first and third Saturday adaptive rides Apr to Oct; one season page. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Season ended in October.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "George's Cycles",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.georgescycles.com/about/cycling-events-pg617.htm",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Bike shop; static events page (gravel race, Twilight Criterium, Bogus Hill Climb), no group ride calendar. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Bike shop; static events page (gravel race, Twilight Criterium, Bogus Hill Climb), no group ride calendar. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Only an October 2026 race.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Joyride Cycles",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.joyride-cycles.com/resources/local-community-events/",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Bike shop, Lightspeed; static list of local events; shop rides posted on social. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Bike shop, Lightspeed; static list of local events; shop rides posted on social. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Undated descriptions of other groups' events.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Idaho Mountain Touring",
@@ -2801,93 +3052,116 @@
     },
     {
       "displayName": "Ridgeline Bike & Ski",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.ridgelinebikenski.com/pages/events",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Bike shop, Shopify; events page generic text only; hosts Crank Queens clinics. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Bike shop, Shopify; events page generic text only; hosts Crank Queens clinics. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: No dated events"
     },
     {
       "displayName": "Reed Cycle",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.reed-cycle.com",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Bike shop, Boise and Eagle, Squarespace; no events page; Sunday club ride posted on Facebook and Instagram. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Bike shop, Boise and Eagle, Squarespace; no events page; Sunday club ride posted on Facebook and Instagram. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: No events"
     },
     {
       "displayName": "Trek Bicycle Boise West",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.trekbikes.com/us/en_US/store/386053",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Bike shop, Trek corporate page; Thursday Camel's Back rides posted on Facebook only. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Bike shop, Trek corporate page; Thursday Camel's Back rides posted on Facebook only. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: No local events on the store page"
     },
     {
       "displayName": "Meridian Cycles",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://meridian-cycles.com",
       "city": "Meridian",
-      "notes": "Bike shop or riding group. Bike shop, Shopify; no events page; rides on Facebook and Instagram. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Bike shop, Shopify; no events page; rides on Facebook and Instagram. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: No events"
     },
     {
       "displayName": "Rolling H Cycles",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.rollinghcycles.com",
       "city": "Nampa",
-      "notes": "Bike shop or riding group. Bike shop; no events page; Trails and Tacos rides on Instagram and Facebook only. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Bike shop; no events page; Trails and Tacos rides on Instagram and Facebook only. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: No events"
     },
     {
       "displayName": "208 Cycles",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://208cycles.com",
       "city": "Star",
-      "notes": "Bike shop or riding group. Bike shop, Lightspeed; no events or rides on site. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Bike shop, Lightspeed; no events or rides on site. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: No events"
     },
     {
       "displayName": "Gravity Sports",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://visitmccall.org/venue/gravity-sports",
       "city": "Valley County",
-      "notes": "Bike shop or riding group. McCall bike shop, Facebook only; its demo day and night rides appear on CIMBA and Visit McCall. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. McCall bike shop, Facebook only; its demo day and night rides appear on CIMBA and Visit McCall. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Visit McCall"
     },
     {
       "displayName": "Lactic Acid Cycling",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://lacticacid.clubexpress.com/Weekly_Ride_information",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Road club on ClubExpress (blocked a fetch); weekly no-drop rides Apr to Sep, Saturday rides all year. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Road club on ClubExpress (blocked a fetch); weekly no-drop rides Apr to Sep, Saturday rides all year. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: ClubExpress answers HTTP 403, even for robots.txt",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Community Bicycle Rides",
-      "status": "idea",
+      "status": "defunct",
       "url": "https://communitybicyclerides.wildapricot.org",
-      "notes": "Bike shop or riding group. Club, Boise and Meridian, Wild Apricot events; newest listings Aug 2025, one page says it wound down; probably inactive. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Club, Boise and Meridian, Wild Apricot events; newest listings Aug 2025, one page says it wound down; probably inactive. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Club site answers \"page not found\""
     },
     {
       "displayName": "Hoppy Cycling Club",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://hoppycycling.clubexpress.com",
       "city": "Boise",
-      "notes": "Bike shop or riding group. MTB and road club on ClubExpress (blocked a fetch); activity mostly on Facebook. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. MTB and road club on ClubExpress (blocked a fetch); activity mostly on Facebook. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: ClubExpress answers HTTP 403, even for robots.txt",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Lost River Cycling Club",
-      "status": "idea",
+      "status": "out-of-scope",
       "url": "https://groups.google.com/g/lostriver",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Road and MTB club; rides announced on a Google Group (Ronde van Boise, Sunday rides); own domain refused connection. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Road and MTB club; rides announced on a Google Group (Ronde van Boise, Sunday rides); own domain refused connection. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Google Group only"
     },
     {
       "displayName": "Boise State Cycle Learning Center",
-      "status": "idea",
+      "status": "investigating",
       "url": "https://www.boisestate.edu/clc/events-and-programs",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Campus program: Mountain Mondays foothills rides, monthly maintenance workshop; may already come through the Boise State calendar. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Campus program: Mountain Mondays foothills rides, monthly maintenance workshop; may already come through the Boise State calendar. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Recurring workshops and rides in prose, no dates.",
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Treasure Valley Cycling Alliance",
-      "status": "idea",
+      "status": "ready",
       "url": "https://www.biketreasurevalley.org",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Advocacy group that runs Boise Bike Week (May); domain from old coverage, not confirmed live. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Advocacy group that runs Boise Bike Week (May); domain from old coverage, not confirmed live. Suggested 2026-11-22 to investigate later; page looked at, not probed 2026-12-24: Google Calendar, set up; the site looks stale, so check it has events.",
+      "robotsChecked": "2026-12-24",
+      "name": "treasure-valley-cycling-alliance",
+      "adapter": "googlecalendar",
+      "calendarId": "biketvca@gmail.com",
+      "category": "outdoors-recreation",
+      "inferCategory": true,
+      "venue": "Treasure Valley Cycling Alliance",
+      "venueKey": "treasure-valley-cycling-alliance",
+      "priority": 20
     },
     {
       "displayName": "Idaho Walk Bike Alliance",
@@ -2898,10 +3172,11 @@
     },
     {
       "displayName": "Idaho Mt Biking and Outdoor Adventurers (Meetup)",
-      "status": "idea",
+      "status": "ruled-out",
       "url": "https://www.meetup.com/Idaho-Mt-Biking-and-Outdoor-Adventurers",
       "city": "Boise",
-      "notes": "Bike shop or riding group. Meetup group with MTB group rides; the Meetup iCal adapter would read it. Suggested 2026-11-22 to investigate later; page looked at, not probed"
+      "notes": "Bike shop or riding group. Meetup group with MTB group rides; the Meetup iCal adapter would read it. Suggested 2026-11-22 to investigate later; page looked at, not probed",
+      "reason": "2026-12-24: Duplicate entry; the group is already running"
     },
     {
       "notes": "Found while researching the Chambers of commerce idea, 2026-11-06. Runs Kuna Days (first weekend of August). Note: the homepage was requested once in the same step as robots.txt, before the rule was read; it was discarded. City of Kuna (city-of-kuna) lists Kuna city events",
@@ -2976,7 +3251,7 @@
     {
       "name": "meetup-boise-spanish-language-meetup-group",
       "displayName": "Learn Spanish Free - Speak Spanish Confidently - Boise (Meetup)",
-      "status": "running",
+      "status": "defunct",
       "adapter": "meetup",
       "url": "https://www.meetup.com/boise-spanish-language-meetup-group/events/ical/",
       "robotsChecked": "2026-11-06",
@@ -2986,7 +3261,7 @@
       "venue": "Learn Spanish Free - Speak Spanish Confidently - Boise",
       "venueKey": "meetup-boise-spanish-language-meetup-group",
       "priority": 70,
-      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 10 events in the feed on 2026-11-06"
+      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 10 events in the feed on 2026-11-06. 2026-12-24: the iCal feed answers HTTP 404 and the group page says \"Group not found\", so the group is gone."
     },
     {
       "name": "meetup-let-s-dance-treasure-valley",
@@ -3980,10 +4255,10 @@
       "category": "markets-shopping",
       "city": "Boise",
       "venue": "Boise Towne Square",
-      "notes": "Dictated as 'the town Square mall'. Checked 2026-11-06: Brookfield Properties mall site on Arc XP. robots.txt allows /en/events/ but disallows /*date=. The events page said 'There are no news or events available at this time', with no schema.org data, so there was nothing to test. Recheck before the holidays (Santa, tree lighting) to see the markup when events are posted",
+      "notes": "Dictated as 'the town Square mall'. Checked 2026-11-06: Brookfield Properties mall site on Arc XP. robots.txt allows /en/events/ but disallows /*date=. The events page said 'There are no news or events available at this time', with no schema.org data, so there was nothing to test. Recheck before the holidays (Santa, tree lighting) to see the markup when events are posted 2026-12-24: \"no news or events available at this time\".",
       "status": "investigating",
       "url": "https://www.boisetownesquare.com/en/events/",
-      "robotsChecked": "2026-11-06"
+      "robotsChecked": "2026-12-24"
     },
     {
       "displayName": "Boise Weekly",
@@ -4255,15 +4530,26 @@
       "displayName": "Facebook pages"
     },
     {
-      "robotsChecked": "2026-11-06",
-      "venue": "Firebird Raceway",
-      "adapter": "scrape",
-      "city": "Eagle",
-      "status": "investigating",
-      "notes": "Drag racing season schedule, 8551 Hwy 16, Eagle. firebirdonline.com is WordPress with WooCommerce; robots.txt allows /events/ (disallows add-to-cart and wp-admin), no tribe API (rest_no_route), no ICS, no schema.org Event data (checked 2026-11-06). /events/ embeds its list as JSON in window.__data: items[] with post_title, permalink, date \"Sat 11/21/26 - Sat 11/21/26\" (two-digit year) and free-text time. On 2026-11-06 it had 3 items: 58th Annual Awards Banquet (Nov 21, 2026), 54th Annual Boise Roadster Show (Mar 12 to 14, 2027, at Expo Idaho), 56th Annual Nightfire Nationals (Aug 5 to 8, 2027); the racing season appears in spring. Tickets on tickets.thefoat.com (robots allows, Crawl-delay 2), not probed further. mike-brown-group lists Nightfire Nationals",
+      "name": "firebird-raceway",
       "displayName": "Firebird Raceway",
+      "status": "running",
+      "adapter": "scrape",
       "url": "https://firebirdonline.com/events/",
-      "category": "sports"
+      "robotsChecked": "2026-12-24",
+      "category": "sports",
+      "inferCategory": false,
+      "city": "Eagle",
+      "venue": "Firebird Raceway",
+      "venueKey": "firebird-raceway",
+      "priority": 20,
+      "fixedVenue": true,
+      "scrapeMode": "cards",
+      "itemPattern": "(?s)\"post_title\":\"(?:[^\"\\\\]|\\\\.)*\".*?\"date\":\"[^\"]*\",\"time\":\"[^\"]*\"",
+      "titlePattern": "\"post_title\":\"(?<title>(?:[^\"\\\\]|\\\\.)*)\"",
+      "datePattern": "(?<=(\"date\":\"|\"date\":\"\\w{3} \\d\\d\\\\?/\\d\\d\\\\?/\\d\\d - )\\w{3} )(?<month>\\d\\d)\\\\?/(?<day>\\d\\d)\\\\?/(?<year>\\d\\d)",
+      "timePattern": "\"date\":\"(\\w{3} [\\d\\\\/]+) - \\1\",\"time\":\"(?<start>\\d{1,2}:\\d\\d [ap]m)",
+      "excludeTitlePattern": "(?i)roadster show",
+      "notes": "Drag racing season schedule, 8551 Hwy 16, Eagle. firebirdonline.com is WordPress with WooCommerce; robots.txt allows /events/ (disallows add-to-cart and wp-admin), no tribe API (rest_no_route), no ICS, no schema.org Event data (checked 2026-11-06). /events/ embeds its list as JSON in window.__data: items[] with post_title, permalink, date \"Sat 11/21/26 - Sat 11/21/26\" (two-digit year) and free-text time. On 2026-11-06 it had 3 items: 58th Annual Awards Banquet (Nov 21, 2026), 54th Annual Boise Roadster Show (Mar 12 to 14, 2027, at Expo Idaho), 56th Annual Nightfire Nationals (Aug 5 to 8, 2027); the racing season appears in spring. Tickets on tickets.thefoat.com (robots allows, Crawl-delay 2), not probed further. mike-brown-group lists Nightfire Nationals 2026-12-24: the 2027 season is posted (11 events). cards mode reads the JSON in window.__data; a time is kept only for one-day events. The Boise Roadster Show is skipped, since expo-idaho lists it."
     },
     {
       "name": "ford-idaho-center",
@@ -4423,16 +4709,16 @@
       "displayName": "Idaho Department of Fish and Game",
       "status": "investigating",
       "url": "https://idfg.idaho.gov/events",
-      "robotsChecked": "2026-11-06",
+      "robotsChecked": "2026-12-24",
       "category": "outdoors-recreation",
-      "notes": "Dictated as 'fishing game schedule'. Hunter education classes, clinics, and public meetings. 2026-11-06: robots.txt (Drupal) allows /events with a 10 second crawl delay. /events answered HTTP 503 'Website Under Maintenance', so nothing else was requested. Try again another day; the events are statewide, so a location filter will matter"
+      "notes": "Dictated as 'fishing game schedule'. Hunter education classes, clinics, and public meetings. 2026-11-06: robots.txt (Drupal) allows /events with a 10 second crawl delay. /events answered HTTP 503 'Website Under Maintenance', so nothing else was requested. Try again another day; the events are statewide, so a location filter will matter 2026-12-24: /event has only stocking schedules, licence notices, meetings, and jobs."
     },
     {
       "displayName": "Idaho Humanities Council",
       "status": "investigating",
       "url": "https://idahohumanities.org/calendar/",
-      "robotsChecked": "2026-11-06",
-      "notes": "Checked 2026-10-30 with the project User-Agent. No tribe route and no schema.org Event data. 2026-11-06: the calendar is All-in-One Event Calendar (ai1ec). Its ICS export (?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller) is disallowed in robots.txt, as are all the /calendar/action~*/ views. /calendar/ said 'There are no upcoming events'. /events/ is prose about statewide speaker visits (Caldwell Public Library, Ada Community Library and others), mostly past. Little valley content; recheck when lecture season is announced"
+      "robotsChecked": "2026-12-24",
+      "notes": "Checked 2026-10-30 with the project User-Agent. No tribe route and no schema.org Event data. 2026-11-06: the calendar is All-in-One Event Calendar (ai1ec). Its ICS export (?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller) is disallowed in robots.txt, as are all the /calendar/action~*/ views. /calendar/ said 'There are no upcoming events'. /events/ is prose about statewide speaker visits (Caldwell Public Library, Ada Community Library and others), mostly past. Little valley content; recheck when lecture season is announced 2026-12-24: \"no upcoming events\"."
     },
     {
       "name": "idaho-wine-commission",
@@ -4812,7 +5098,7 @@
     {
       "name": "meetup-occult-exchange",
       "displayName": "Occult Exchange (Meetup)",
-      "status": "running",
+      "status": "defunct",
       "adapter": "meetup",
       "url": "https://www.meetup.com/occult-exchange/events/ical/",
       "robotsChecked": "2026-11-06",
@@ -4822,7 +5108,7 @@
       "venue": "Occult Exchange",
       "venueKey": "meetup-occult-exchange",
       "priority": 70,
-      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06"
+      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06. 2026-12-24: the iCal feed answers HTTP 404 and the group page says \"Group not found\", so the group is gone."
     },
     {
       "name": "on-the-water-estate-sales",
@@ -4891,13 +5177,25 @@
       "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 10 events in the feed on 2026-11-06"
     },
     {
+      "name": "payette-chamber",
       "displayName": "Payette Chamber of Commerce",
-      "status": "investigating",
-      "url": "https://payettechamberofcommerce.wildapricot.org/events/RSS",
-      "robotsChecked": "2026-11-06",
-      "category": "learning-business",
+      "status": "running",
+      "adapter": "scrape",
+      "url": "https://payettechamberofcommerce.wildapricot.org/events",
+      "robotsChecked": "2026-12-24",
+      "category": "community-civic",
+      "inferCategory": true,
       "city": "Payette",
-      "notes": "Wild Apricot site, added 2026-11-05. No city calendar was found for Payette. robots.txt allows /events with 'Crawl-delay: 10' and 'Request-rate: 1/60' (it blocks /Sys/Api/ and &SelectedDate=). The events list links its own RSS, https://payettechamberofcommerce.wildapricot.org/events/RSS, which still had no items on 2026-11-06. Wild Apricot RSS is plain RSS 2.0 with no ev: event module, so the rss adapter (which needs ev:startdate) could not read its dates even when items appear. Check again when events are posted. 2026-11-08: suggested again. robots.txt unchanged (Crawl-delay 10, Request-rate 1/60; /events and /events/RSS allowed). No upcoming events (\"No events available\", RSS 0 items); the last was a luncheon on 2026-11-03. Only whole-list feed is plain RSS 2.0 without the ev: module, so the rss adapter cannot read dates; no whole-list iCal, only per-event iCal. Needs a Wild Apricot reader (or cards on /events) once events are posted; recheck in spring for Apple Blossom"
+      "venue": "Payette",
+      "venueKey": "payette",
+      "priority": 20,
+      "scrapeMode": "cards",
+      "itemPattern": "(?s)UpcomingEventsRepeater_ctl\\d+_eventDetailsLink\".*?class=\"eventInfoStartDate\".*?</li>.*?</li>",
+      "titlePattern": "(?s)eventDetailsLink\"[^>]*>(?<title>.*?)</a>",
+      "datePattern": "<strong>[A-Z][a-z]+day, (?<month>[A-Z][a-z]+) (?<day>\\d\\d), (?<year>\\d{4})",
+      "timePattern": "(?<start>\\d{1,2}:\\d\\d [AP]M) - (?<end>\\d{1,2}:\\d\\d [AP]M)",
+      "excludeTitlePattern": "(?i)luncheon|vendor|board meeting|ribbon",
+      "notes": "Wild Apricot site, added 2026-11-05. No city calendar was found for Payette. robots.txt allows /events with 'Crawl-delay: 10' and 'Request-rate: 1/60' (it blocks /Sys/Api/ and &SelectedDate=). The events list links its own RSS, https://payettechamberofcommerce.wildapricot.org/events/RSS, which still had no items on 2026-11-06. Wild Apricot RSS is plain RSS 2.0 with no ev: event module, so the rss adapter (which needs ev:startdate) could not read its dates even when items appear. Check again when events are posted. 2026-11-08: suggested again. robots.txt unchanged (Crawl-delay 10, Request-rate 1/60; /events and /events/RSS allowed). No upcoming events (\"No events available\", RSS 0 items); the last was a luncheon on 2026-11-03. Only whole-list feed is plain RSS 2.0 without the ev: module, so the rss adapter cannot read dates; no whole-list iCal, only per-event iCal. Needs a Wild Apricot reader (or cards on /events) once events are posted; recheck in spring for Apple Blossom 2026-12-24: events are posted again; cards mode reads the upcoming list (robots.txt allows /events, Crawl-delay 10). Luncheons and vendor sign-ups are skipped, so nothing is left today; Christmas in the Park and the car show were listed this fall."
     },
     {
       "name": "kuna-library",
@@ -5340,7 +5638,7 @@
     {
       "name": "meetup-dontspillthetea",
       "displayName": "Spill the Tea - Coffee and Tea Group (Meetup)",
-      "status": "running",
+      "status": "defunct",
       "adapter": "meetup",
       "url": "https://www.meetup.com/dontspillthetea/events/ical/",
       "robotsChecked": "2026-11-06",
@@ -5350,7 +5648,7 @@
       "venue": "Spill the Tea - Coffee and Tea Group",
       "venueKey": "meetup-dontspillthetea",
       "priority": 70,
-      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06"
+      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06. 2026-12-24: the iCal feed answers HTTP 404 and the group page says \"Group not found\", so the group is gone."
     },
     {
       "name": "meetup-actions-for-a-healthy-planet-in-idaho",
@@ -5390,7 +5688,7 @@
       "priority": 20,
       "scrapeMode": "sveltekit",
       "excludeTitlePattern": "(?i)\\bmeeting\\b|ribbon cutting|after hours|out to lunch|coffee klatch|\\blions club\\b|pre-order pickup",
-      "notes": "Chamber events, added 2026-11-05. staridahochamber.com robots.txt allows everything, but its events page renders with JavaScript; the page source points at the ChamberMaster host staridaho.chambermaster.com (customer 3601). That host disallows everything in robots.txt. Note: on 2026-11-06 one request was made to /events/calendar/ on that host in the same command as the robots.txt check, before the disallow was read; it was not repeated. Search results show it reposts Star branch library events. Ask the chamber for permission or an ICS export. 2026-11-08: the JavaScript note above is wrong. staridahochamber.com/events (robots.txt allows everything) embeds the whole calendar as data in the page source: an events list (Id, Name, StartTime, EndTime, IsAllDay, Slug) and eventDetails (EventName, EventLocation, Types), 573 events, about 207 public ones from Nov 8 to Feb 8 after dropping ribbon cuttings, After Hours, Out to Lunch, Coffee Klatch and meetings. Most are weekly Star Library programs, which nothing else gives us. business.staridahochamber.com/robots.txt answered 301 (to staridahochamber.com), so nothing else was sent there, and staridaho.chambermaster.com is still Disallow: /. No existing scrape mode reads the embedded data; it needs a new one. 2026-11-08: set running with the new sveltekit scrape mode, which reads the events list from the page's SvelteKit data (one request a night; event pages are /events/details/<slug>-<id>, and the sitemap lists no feed). Chamber business (luncheons, After Hours, ribbon cuttings, Coffee Klatch, meetings, Lions Club) and the REKO pre-order pickups are skipped by title. Venues come from '(@ Star Library)' or '@ Helina Marie's' in titles; the location field is nearly always empty"
+      "notes": "Chamber events, added 2026-11-05. staridahochamber.com robots.txt allows everything, but its events page renders with JavaScript; the page source points at the ChamberMaster host staridaho.chambermaster.com (customer 3601). That host disallows everything in robots.txt. Note: on 2026-11-06 one request was made to /events/calendar/ on that host in the same command as the robots.txt check, before the disallow was read; it was not repeated. Search results show it reposts Star branch library events. Ask the chamber for permission or an ICS export. 2026-11-08: the JavaScript note above is wrong. staridahochamber.com/events (robots.txt allows everything) embeds the whole calendar as data in the page source: an events list (Id, Name, StartTime, EndTime, IsAllDay, Slug) and eventDetails (EventName, EventLocation, Types), 573 events, about 207 public ones from Nov 8 to Feb 8 after dropping ribbon cuttings, After Hours, Out to Lunch, Coffee Klatch and meetings. Most are weekly Star Library programs, which nothing else gives us. business.staridahochamber.com/robots.txt answered 301 (to staridahochamber.com), so nothing else was sent there, and staridaho.chambermaster.com is still Disallow: /. No existing scrape mode reads the embedded data; it needs a new one. 2026-11-08: set running with the new sveltekit scrape mode, which reads the events list from the page's SvelteKit data (one request a night; event pages are /events/details/<slug>-<id>, and the sitemap lists no feed). Chamber business (luncheons, After Hours, ribbon cuttings, Coffee Klatch, meetings, Lions Club) and the REKO pre-order pickups are skipped by title. Venues come from '(@ Star Library)' or '@ Helina Marie's' in titles; the location field is nearly always empty. 2026-12-24: the site began declaring repeated values with let inside the payload function around 2026-12-14, which stopped the reader; it now reads both forms"
     },
     {
       "name": "meetup-start-boise",
@@ -5602,7 +5900,7 @@
     {
       "name": "meetup-meetup-group-geyxmlob",
       "displayName": "The Night Owls (Meetup)",
-      "status": "running",
+      "status": "defunct",
       "adapter": "meetup",
       "url": "https://www.meetup.com/meetup-group-geyxmlob/events/ical/",
       "robotsChecked": "2026-11-06",
@@ -5612,7 +5910,7 @@
       "venue": "The Night Owls",
       "venueKey": "meetup-meetup-group-geyxmlob",
       "priority": 70,
-      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06"
+      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06. 2026-12-24: the iCal feed answers HTTP 404 and the group page says \"Group not found\", so the group is gone."
     },
     {
       "name": "the-olympic",
@@ -5804,7 +6102,7 @@
     {
       "name": "meetup-tvcsfun",
       "displayName": "Treasure Valley Christian Singles Group (Meetup)",
-      "status": "running",
+      "status": "defunct",
       "adapter": "meetup",
       "url": "https://www.meetup.com/tvcsfun/events/ical/",
       "robotsChecked": "2026-11-06",
@@ -5814,7 +6112,7 @@
       "venue": "Treasure Valley Christian Singles Group",
       "venueKey": "meetup-tvcsfun",
       "priority": 70,
-      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06"
+      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06. 2026-12-24: the iCal feed answers HTTP 404 and the group page says \"Group not found\", so the group is gone."
     },
     {
       "name": "meetup-treasure-valley-couples-dining-group",
@@ -6116,10 +6414,10 @@
     },
     {
       "city": "Weiser",
-      "robotsChecked": "2026-11-06",
+      "robotsChecked": "2026-12-24",
       "url": "https://weiserchamber.com",
       "category": "community-civic",
-      "notes": "Found while researching the Chambers of commerce idea, 2026-11-06. weiserchamber.com robots.txt (Yoast) allows everything and points its sitemap at weiserchamber.info; the site has no tribe API (rest_no_route), and the homepage redirects to weiserchamber.info, which timed out on 2026-11-06. Retry later",
+      "notes": "Found while researching the Chambers of commerce idea, 2026-11-06. weiserchamber.com robots.txt (Yoast) allows everything and points its sitemap at weiserchamber.info; the site has no tribe API (rest_no_route), and the homepage redirects to weiserchamber.info, which timed out on 2026-11-06. Retry later 2026-12-24: site is back; its events list loads by script.",
       "displayName": "Weiser Chamber of Commerce",
       "status": "investigating"
     },
@@ -6170,7 +6468,7 @@
     {
       "name": "meetup-what-does-the-bible-say-a-discourse-on-theology",
       "displayName": "What Does the Bible Say?  A Discourse on Theology (Meetup)",
-      "status": "running",
+      "status": "defunct",
       "adapter": "meetup",
       "url": "https://www.meetup.com/what-does-the-bible-say-a-discourse-on-theology/events/ical/",
       "robotsChecked": "2026-11-06",
@@ -6180,7 +6478,7 @@
       "venue": "What Does the Bible Say?  A Discourse on Theology",
       "venueKey": "meetup-what-does-the-bible-say-a-discourse-on-theology",
       "priority": 70,
-      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 10 events in the feed on 2026-11-06"
+      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 10 events in the feed on 2026-11-06. 2026-12-24: the iCal feed answers HTTP 404 and the group page says \"Group not found\", so the group is gone."
     },
     {
       "name": "meetup-writers-bloc-meridian",
@@ -6222,7 +6520,7 @@
     {
       "name": "meetup-yoga-love-boise-yoga-wellness-events",
       "displayName": "YOGA LOVE | Boise Yoga & Wellness Events (Meetup)",
-      "status": "running",
+      "status": "defunct",
       "adapter": "meetup",
       "url": "https://www.meetup.com/yoga-love-boise-yoga-wellness-events/events/ical/",
       "robotsChecked": "2026-11-06",
@@ -6232,7 +6530,7 @@
       "venue": "YOGA LOVE | Boise Yoga & Wellness Events",
       "venueKey": "meetup-yoga-love-boise-yoga-wellness-events",
       "priority": 70,
-      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06"
+      "notes": "Meetup group, added 2026-11-06. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 0 events in the feed on 2026-11-06. 2026-12-24: the iCal feed answers HTTP 404 and the group page says \"Group not found\", so the group is gone."
     },
     {
       "name": "meetup-boiseinvestorgroup",
@@ -6267,7 +6565,7 @@
     {
       "name": "meetup-healthy-fun-choices",
       "displayName": "Healthy & Fun Choices (Meetup)",
-      "status": "running",
+      "status": "defunct",
       "adapter": "meetup",
       "url": "https://www.meetup.com/healthy-fun-choices/events/ical/",
       "robotsChecked": "2026-11-09",
@@ -6277,7 +6575,7 @@
       "venue": "Healthy & Fun Choices",
       "venueKey": "meetup-healthy-fun-choices",
       "priority": 70,
-      "notes": "Meetup group, added 2026-11-09. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 10 events in the feed on 2026-11-09"
+      "notes": "Meetup group, added 2026-11-09. iCal feed for the events, and each new event's page for its venue and city; online events and other cities are dropped. 10 events in the feed on 2026-11-09. 2026-12-24: the iCal feed answers HTTP 404 and the group page says \"Group not found\", so the group is gone."
     },
     {
       "name": "meetup-idaho-hikers-backpackers",
@@ -6532,7 +6830,8 @@
     {
       "name": "donnelly-library",
       "displayName": "Donnelly Library",
-      "status": "running",
+      "status": "ruled-out",
+      "reason": "HTTP 403 every night since 2026-12-08, and for robots.txt itself on 2026-12-24, so it refuses automated requests. It worked until 2026-12-07",
       "adapter": "tribe",
       "url": "https://donnelly.lili.org/wp-json/tribe/events/v1/events",
       "robotsChecked": "2026-11-08",
@@ -6621,16 +6920,20 @@
       "name": "visit-mccall",
       "displayName": "Visit McCall",
       "status": "running",
-      "adapter": "eventastic",
+      "adapter": "scrape",
       "url": "https://visitmccall.org/events/",
-      "robotsChecked": "2026-11-08",
+      "robotsChecked": "2026-12-24",
       "category": "community-civic",
       "inferCategory": true,
       "city": "Valley County",
       "venue": "McCall area",
       "venueKey": "mccall-area",
       "priority": 60,
-      "notes": "Visitor bureau, suggested 2026-11-08 as https://visitmccall.org/events/?ical=1. robots.txt allows everything and sets Crawl-delay 10. ?ical=1 returns the HTML page: the site does not run The Events Calendar but the Eventastic plugin (Madden Media), like Visit Nampa. /events/ embeds a few events as JSON (window.preLoadData), and the calendar posts action=get_events_date_ordered with start_date and end_date to /wp-admin/admin-ajax.php, which returns event_objects (title, start_date, end_date, start_time, end_time, pattern_dates, addr1, city, permalink, categories). On 2026-11-08 the range to 2027-05-07 held only 4 events (56 dates): Trivia Tuesdays at Seven Devils and Friday Night Singo (both Tamarack, which tamarack-resort reads), Broken Horn Thursday Trivia (McCall), and a chamber Fall Membership Breakfast. Needs an eventastic adapter, which would also open Visit Nampa. Terms not read. 2026-11-08: now read by the eventastic adapter, one POST a night for the next 180 days. Weekly events are listed once per date (Trivia Tuesdays and Friday Singo at Tamarack, which tamarack-resort skips because its feed lists them as one months-long event). Priority 60, so an organizer's own listing wins when both have an event"
+      "scrapeMode": "jsonld",
+      "eventLinkPattern": "https://visitmccall\\.org/event/[a-z0-9-]+/",
+      "pageVenuePattern": "<div class=\"flex flex-col gap-1 md:text-center\">\\s*(?:<p[^>]*font-bold![^>]*>(?<venue>[^<]+)</p>\\s*)?<p[^>]*>(?<city>[^<]*\\d{5})\\s*</p>",
+      "maxPages": 30,
+      "notes": "Visitor bureau, suggested 2026-11-08 as https://visitmccall.org/events/?ical=1. robots.txt allows everything and sets Crawl-delay 10. ?ical=1 returns the HTML page: the site does not run The Events Calendar but the Eventastic plugin (Madden Media), like Visit Nampa. /events/ embeds a few events as JSON (window.preLoadData), and the calendar posts action=get_events_date_ordered with start_date and end_date to /wp-admin/admin-ajax.php, which returns event_objects (title, start_date, end_date, start_time, end_time, pattern_dates, addr1, city, permalink, categories). On 2026-11-08 the range to 2027-05-07 held only 4 events (56 dates): Trivia Tuesdays at Seven Devils and Friday Night Singo (both Tamarack, which tamarack-resort reads), Broken Horn Thursday Trivia (McCall), and a chamber Fall Membership Breakfast. Needs an eventastic adapter, which would also open Visit Nampa. Terms not read. 2026-11-08: now read by the eventastic adapter, one POST a night for the next 180 days. Weekly events are listed once per date (Trivia Tuesdays and Friday Singo at Tamarack, which tamarack-resort skips because its feed lists them as one months-long event). Priority 60, so an organizer's own listing wins when both have an event. 2026-12-24: the site was rebuilt around 2026-12-14 on WP Event Manager, so the Eventastic request answers HTTP 400. /events/ now links each event page, whose schema.org Event data has the title and dates but \"-\" for the venue, so pageVenuePattern reads that from the page. An event with no time carries the time the page was saved (such as 23:00:12) and is read as all day. Only the next date of a weekly event is given. robots.txt still asks for 10 seconds between requests, above its User-agent line"
     },
     {
       "displayName": "Valley County",
