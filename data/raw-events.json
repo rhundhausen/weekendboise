@@ -73169,63 +73169,63 @@
       "events": []
     },
     "eventbrite-emmett": {
-      "fetchedAt": "2026-12-11T18:45:06Z",
+      "fetchedAt": "2026-12-24T23:21:51Z",
       "events": [
         {
-          "id": "d0c1d6f9fbb4",
-          "title": "A Very Merry Bing Comedy Hour",
-          "start": "2026-12-11T18:30:00-07:00",
-          "end": "2026-12-11T21:00:00-07:00",
+          "id": "52e97e368c09",
+          "title": "Put 2026 to Bed: A New Year's Evening Slumber Party",
+          "start": "2026-12-31T18:00:00-07:00",
+          "end": "2026-12-31T22:00:00-07:00",
           "allDay": false,
-          "venue": "Brown Beard Brewing Company",
-          "venueKey": "brown-beard-brewing-company",
+          "venue": "Oldspeak",
+          "venueKey": "oldspeak",
           "city": "Garden City",
-          "category": "performing-arts",
-          "tags": [
-            "comedy"
-          ],
-          "size": "M",
-          "costTier": "$$",
-          "url": "https://www.eventbrite.com/e/a-very-merry-bing-comedy-hour-tickets-2003434462408",
-          "description": "The Bing Comedy Hour brings its most festive show of the year to Brown Beard Brewing!",
-          "location": {
-            "lat": 43.6454311,
-            "lon": -116.2720423,
-            "address": "5270 W Chinden Blvd, Garden City, ID 83714"
-          },
-          "sources": [
-            {
-              "name": "eventbrite-emmett",
-              "url": "https://www.eventbrite.com/e/a-very-merry-bing-comedy-hour-tickets-2003434462408",
-              "fetchedAt": "2026-12-11T18:45:06Z"
-            }
-          ]
-        },
-        {
-          "id": "ff69c1610977",
-          "title": "Cantus Youth Choirs presents LIGHT OF THE WORLD",
-          "start": "2026-12-12T19:00:00-07:00",
-          "end": "2026-12-12T21:30:00-07:00",
-          "allDay": false,
-          "venue": "NNU Brandt Center",
-          "venueKey": "nnu-brandt-center",
-          "city": "Nampa",
           "category": "community-civic",
           "tags": [],
           "size": "S",
           "costTier": "$$",
-          "url": "https://www.eventbrite.com/e/cantus-youth-choirs-presents-light-of-the-world-tickets-2002311258876",
-          "description": "Celebrate Christmas with Cantus Youth Choirs. Join us for an evening of sacred, secular, and seasonal music. Featuring Kacee Cambron.",
+          "url": "https://www.eventbrite.com/e/put-2026-to-bed-a-new-years-evening-slumber-party-tickets-2004400648296",
+          "description": "A Slumber party on NYE, but you can still go to bed at a reasonable hour! PJs, Board Games, Vision Boards, Hot Cocoa & More!",
           "location": {
-            "lat": 43.56245,
-            "lon": -116.5615123,
-            "address": "707 Fern St, Nampa, ID 83686"
+            "lat": 43.62466,
+            "lon": -116.2417762,
+            "address": "3640 West Chinden Boulevard, Garden City, ID 83714"
           },
           "sources": [
             {
               "name": "eventbrite-emmett",
-              "url": "https://www.eventbrite.com/e/cantus-youth-choirs-presents-light-of-the-world-tickets-2002311258876",
-              "fetchedAt": "2026-11-10T17:37:18Z"
+              "url": "https://www.eventbrite.com/e/put-2026-to-bed-a-new-years-evening-slumber-party-tickets-2004400648296",
+              "fetchedAt": "2026-12-24T23:21:51Z"
+            }
+          ]
+        },
+        {
+          "id": "f63ab0db68dc",
+          "title": "Topgolf Boise - New Year’s Eve 2027",
+          "start": "2026-12-31T21:00:00-07:00",
+          "end": "2027-01-01T01:00:00-07:00",
+          "allDay": false,
+          "venue": "Topgolf Boise",
+          "venueKey": "topgolf-boise",
+          "city": "Meridian",
+          "category": "holiday-seasonal",
+          "tags": [
+            "new-years"
+          ],
+          "size": "L",
+          "costTier": "$$$",
+          "url": "https://www.eventbrite.com/e/topgolf-boise-new-years-eve-2027-tickets-2005475134112",
+          "description": "New year. Same crew. Better plans. Swing into 2027 with 4 hours of Topgolf game play, a chef-curated buffet, a live DJ & more!",
+          "location": {
+            "lat": 43.5962668,
+            "lon": -116.3473048,
+            "address": "1050 South Silverstone Way, Meridian, ID 83642"
+          },
+          "sources": [
+            {
+              "name": "eventbrite-emmett",
+              "url": "https://www.eventbrite.com/e/topgolf-boise-new-years-eve-2027-tickets-2005475134112",
+              "fetchedAt": "2026-12-24T23:21:51Z"
             }
           ]
         },
@@ -80179,56 +80179,8 @@
       ]
     },
     "idaho-steelheads": {
-      "fetchedAt": "2026-12-11T18:45:06Z",
+      "fetchedAt": "2026-12-24T23:21:51Z",
       "events": [
-        {
-          "id": "2c739ff577e8",
-          "title": "Tulsa Oilers @ Idaho Steelheads",
-          "start": "2026-12-11T19:10:00-07:00",
-          "end": "2026-12-11T22:10:00-07:00",
-          "allDay": false,
-          "venue": "Idaho Central Arena",
-          "venueKey": "idaho-central-arena",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://idahosteelheads.com/games/2026/12/11/tulsa-oilers",
-          "description": "Tulsa Oilers at Idaho Steelheads",
-          "sources": [
-            {
-              "name": "idaho-steelheads",
-              "url": "https://idahosteelheads.com/games/2026/12/11/tulsa-oilers",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "d0b94b9e8a4c",
-          "title": "Tulsa Oilers @ Idaho Steelheads",
-          "start": "2026-12-12T19:10:00-07:00",
-          "end": "2026-12-12T22:10:00-07:00",
-          "allDay": false,
-          "venue": "Idaho Central Arena",
-          "venueKey": "idaho-central-arena",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "hockey"
-          ],
-          "size": "L",
-          "url": "https://idahosteelheads.com/games/2026/12/12/tulsa-oilers",
-          "description": "Tulsa Oilers at Idaho Steelheads",
-          "sources": [
-            {
-              "name": "idaho-steelheads",
-              "url": "https://idahosteelheads.com/games/2026/12/12/tulsa-oilers",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
         {
           "id": "14d914a92924",
           "title": "New Mexico Goatheads @ Idaho Steelheads",
@@ -133844,7 +133796,7 @@
       ]
     },
     "runsignup-treasure-valley": {
-      "fetchedAt": "2026-12-11T18:45:06Z",
+      "fetchedAt": "2026-12-24T23:21:51Z",
       "events": [
         {
           "id": "5214ac52f18d",
@@ -133872,47 +133824,74 @@
           ]
         },
         {
-          "id": "143d4a90c49c",
-          "title": "Holiday Hot Cocoa Hustle 5K & 1-Miler",
-          "start": "2026-12-12T09:30:00-07:00",
-          "end": "2026-12-12T10:45:59-07:00",
+          "id": "35e1f0f7d261",
+          "title": "2027 New Year's Day Virtual 5K",
+          "start": "2027-01-01T06:00:00-07:00",
+          "end": "2027-01-01T20:59:59-07:00",
           "allDay": false,
-          "venue": "Eagle",
-          "venueKey": "eagle",
-          "city": "Eagle",
+          "venue": "Nampa",
+          "venueKey": "nampa",
+          "city": "Nampa",
           "category": "sports",
           "tags": [
             "race"
           ],
           "size": "L",
-          "url": "https://runsignup.com/Race/ID/Eagle/holidayhustlerun",
-          "description": "**** Please Read in Entirety **** Holiday Hot Cocoa Hustle 5K - Produced by Hi5K In Support of Girls on the Run Treasure Valley Sponsored by FLEET FEET TREASURE VALLEY A portion of all registration fees will be benefitting Girls on the Run! 100% of additional donations received through the donati...",
+          "url": "https://runsignup.com/Race/ID/Nampa/NewYearSDayVirtual5KNampa",
+          "description": "📍 VIRTUAL EVENT ONLY(There is no in-person race or official starting location) 🏁 COMPETE LOCALLY — RANK NATIONALLY! Start 2027 with the New Year’s Day Virtual 5K on Friday, January 1. Run your own route, see how you placed locally, and compare your time with runners across the country once resu...",
           "sources": [
             {
               "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Eagle/holidayhustlerun",
-              "fetchedAt": "2026-12-11T18:45:06Z"
+              "url": "https://runsignup.com/Race/ID/Nampa/NewYearSDayVirtual5KNampa",
+              "fetchedAt": "2026-12-24T23:21:51Z"
             }
           ]
         },
         {
-          "id": "8e336e8ca2f4",
-          "title": "The YMCA Christmas Run presented by FORD",
-          "start": "2026-12-19T10:00:00-07:00",
+          "id": "cde8249309a7",
+          "title": "2027 New Year's Day Virtual 5K",
+          "start": "2027-01-01T06:00:00-07:00",
+          "end": "2027-01-01T20:59:59-07:00",
+          "allDay": false,
+          "venue": "Meridian",
+          "venueKey": "meridian",
+          "city": "Meridian",
+          "category": "sports",
+          "tags": [
+            "race"
+          ],
+          "size": "L",
+          "url": "https://runsignup.com/Race/ID/Meridian/NewYearSDayVirtual5KMeridian",
+          "description": "📍 VIRTUAL EVENT ONLY(There is no in-person race or official starting location) 🏁 COMPETE LOCALLY — RANK NATIONALLY! Start 2027 with the New Year’s Day Virtual 5K on Friday, January 1. Run your own route, see how you placed locally, and compare your time with runners across the country once resu...",
+          "sources": [
+            {
+              "name": "runsignup-treasure-valley",
+              "url": "https://runsignup.com/Race/ID/Meridian/NewYearSDayVirtual5KMeridian",
+              "fetchedAt": "2026-12-24T23:21:51Z"
+            }
+          ]
+        },
+        {
+          "id": "e39adbd02a45",
+          "title": "2027 New Year's Day Virtual 5K",
+          "start": "2027-01-01T06:00:00-07:00",
+          "end": "2027-01-01T20:59:59-07:00",
           "allDay": false,
           "venue": "Boise",
           "venueKey": "boise",
           "city": "Boise",
           "category": "sports",
-          "tags": [],
-          "size": "M",
-          "url": "https://runsignup.com/Race/ID/Boise/YMCAChristmasRun",
-          "description": "‘Tis the season to sparkle! Make this a December to remember with Santa, family, and friends at the YMCA Christmas Run! Create a new tradition or continue a long-standing one! Celebrate the holiday season as a family by running or walking together. We are so excited for this Treasure Valley tradi...",
+          "tags": [
+            "race"
+          ],
+          "size": "L",
+          "url": "https://runsignup.com/Race/ID/Boise/NewYearSDayVirtual5KBoise",
+          "description": "📍 VIRTUAL EVENT ONLY(There is no in-person race or official starting location) 🏁 COMPETE LOCALLY — RANK NATIONALLY! Start 2027 with the New Year’s Day Virtual 5K on Friday, January 1. Run your own route, see how you placed locally, and compare your time with runners across the country once resu...",
           "sources": [
             {
               "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Boise/YMCAChristmasRun",
-              "fetchedAt": "2026-11-10T17:37:18Z"
+              "url": "https://runsignup.com/Race/ID/Boise/NewYearSDayVirtual5KBoise",
+              "fetchedAt": "2026-12-24T23:21:51Z"
             }
           ]
         },
@@ -134078,7 +134057,7 @@
           "id": "46e0f81947be",
           "title": "Boise Greenbelt Relays & 50 Mile Ultra",
           "start": "2027-04-24T07:00:00-06:00",
-          "end": "2027-04-24T17:00:59-06:00",
+          "end": "2027-04-24T20:38:59-06:00",
           "allDay": false,
           "venue": "Boise",
           "venueKey": "boise",
@@ -134166,30 +134145,6 @@
           ]
         },
         {
-          "id": "6a615e2b6f4f",
-          "title": "Memorial Day 5K/10K/15K",
-          "start": "2027-05-24T07:30:00-06:00",
-          "allDay": false,
-          "venue": "Boise",
-          "venueKey": "boise",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "race",
-            "veterans"
-          ],
-          "size": "L",
-          "url": "https://runsignup.com/Race/ID/Boise/MemorialDay5K10K15KBoise",
-          "description": "Join us this Memorial Day as we come together to honor and remember the brave men and women who lost their lives while serving our country. The Memorial Day 5K/10K/15K is a meaningful way to pay tribute to our fallen heroes—by gathering as a community, celebrating their legacy, and moving forward...",
-          "sources": [
-            {
-              "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Boise/MemorialDay5K10K15KBoise",
-              "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
           "id": "4fb03a8508ef",
           "title": "Telaya Wine Run 5k",
           "start": "2027-05-29T09:00:00-06:00",
@@ -134260,6 +134215,30 @@
           ]
         },
         {
+          "id": "597c7d4ae9e0",
+          "title": "Memorial Day 5K/10K/15K",
+          "start": "2027-05-31T07:30:00-06:00",
+          "allDay": false,
+          "venue": "Boise",
+          "venueKey": "boise",
+          "city": "Boise",
+          "category": "sports",
+          "tags": [
+            "race",
+            "veterans"
+          ],
+          "size": "L",
+          "url": "https://runsignup.com/Race/ID/Boise/MemorialDay5K10K15KBoise",
+          "description": "Join us this Memorial Day as we come together to honor and remember the brave men and women who lost their lives while serving our country. The Memorial Day 5K/10K/15K is a meaningful way to pay tribute to our fallen heroes—by gathering as a community, celebrating their legacy, and moving forward...",
+          "sources": [
+            {
+              "name": "runsignup-treasure-valley",
+              "url": "https://runsignup.com/Race/ID/Boise/MemorialDay5K10K15KBoise",
+              "fetchedAt": "2026-12-24T23:21:51Z"
+            }
+          ]
+        },
+        {
           "id": "33b0380530f7",
           "title": "Treasure Valley Triathlon",
           "start": "2027-06-05T08:00:00-06:00",
@@ -134295,7 +134274,7 @@
           "tags": [],
           "size": "M",
           "url": "https://runsignup.com/Race/ID/Caldwell/TheCaldwellClassic",
-          "description": "Join us Saturday, June 5, 2027 for the 3rd Caldwell Classic 5K & 1-Mile. Fast, fun, and community-driven race that’s perfect for runners of all levels. For course information and a full list of FAQs, click HERE WHY YOU'LL LOVE THIS RACE Scenic & Fast Course – Whether you’re chasing a PR or just o...",
+          "description": "Join us Saturday, June 5, 2027 for the 3rd Caldwell Classic 5K & 1-Mile. Fast, fun, and community-driven race that’s perfect for runners of all levels. For course information and a full list of FAQs, click HERE Bundle & Save Race more, save more! Register for multiple Boise Running races at once...",
           "sources": [
             {
               "name": "runsignup-treasure-valley",
@@ -134318,7 +134297,7 @@
           ],
           "size": "M",
           "url": "https://runsignup.com/Race/ID/Eagle/TreasureValleyRescueRun",
-          "description": "Join us for a beautiful race along the Eagle section of the Greenbelt. The Treasure Valley Rescue Run starts and finishes at Reid Merrill Park. There are 5K & 10K course options with a FREE Kids Dash!",
+          "description": "Join us for a beautiful race along the Eagle section of the Greenbelt. The Treasure Valley Rescue Run starts and finishes at Reid Merrill Park. There are 5K & 10K course options with a FREE Kids Dash! Bundle & Save Race more, save more! Register for multiple Boise Running races at once and save o...",
           "sources": [
             {
               "name": "runsignup-treasure-valley",
@@ -134346,6 +134325,28 @@
               "name": "runsignup-treasure-valley",
               "url": "https://runsignup.com/Race/ID/MountainHome/FreedomForFighters5KWalkRun",
               "fetchedAt": "2026-12-11T18:45:06Z"
+            }
+          ]
+        },
+        {
+          "id": "428b8ba01432",
+          "title": "Bogus Trail Series",
+          "start": "2027-07-09T18:00:00-06:00",
+          "end": "2027-07-30T20:00:59-06:00",
+          "allDay": false,
+          "venue": "Boise",
+          "venueKey": "boise",
+          "city": "Boise",
+          "category": "sports",
+          "tags": [],
+          "size": "M",
+          "url": "https://runsignup.com/Race/ID/Boise/BogusTrailSeries",
+          "description": "The Bogus Trail Series is back on the beautiful trails our local ski hill. This series is a challenging and exhilarating way to hit some trails with other members of the community. Races are on Friday nights in July. There are 3 races in the entire Bogus Trail Series. 2027 Series Dates: July 9th...",
+          "sources": [
+            {
+              "name": "runsignup-treasure-valley",
+              "url": "https://runsignup.com/Race/ID/Boise/BogusTrailSeries",
+              "fetchedAt": "2026-12-24T23:21:51Z"
             }
           ]
         },
@@ -134415,54 +134416,6 @@
               "name": "runsignup-treasure-valley",
               "url": "https://runsignup.com/Race/ID/Emmett/sunkencitytrail",
               "fetchedAt": "2026-11-10T17:37:18Z"
-            }
-          ]
-        },
-        {
-          "id": "3601f0250261",
-          "title": "Wild River Dash",
-          "start": "2027-08-21T09:00:00-06:00",
-          "end": "2027-08-21T12:00:59-06:00",
-          "allDay": false,
-          "venue": "Boise",
-          "venueKey": "boise",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "family-friendly",
-            "kids"
-          ],
-          "size": "M",
-          "url": "https://runsignup.com/Race/ID/Boise/WildRiverDash",
-          "description": "Join Boise Running for the Sixth Annual Wild River Dash, produced in partnership with Wild Hearts Idaho. This family-friendly paddle board-and-run duathlon is open to all ages and celebrates women and the outdoors. The course begins with an out-and-back paddle (on a paddleboard) across Quinn’s Po...",
-          "sources": [
-            {
-              "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Boise/WildRiverDash",
-              "fetchedAt": "2026-12-11T18:45:06Z"
-            }
-          ]
-        },
-        {
-          "id": "add4770766ce",
-          "title": "Popsicle 5K/10K/Half",
-          "start": "2027-08-22T08:00:00-06:00",
-          "allDay": false,
-          "venue": "Boise",
-          "venueKey": "boise",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "race"
-          ],
-          "size": "L",
-          "url": "https://runsignup.com/Race/ID/Boise/Popsicle5K10KHalfBoise",
-          "description": "Beat the heat and treat yourself at the Popsicle 5K/10K/Half Marathon—a sweet celebration of summer miles and frozen rewards. Whether you’re racing the speedy 5K, cruising through the 10K, or going the distance in the Half Marathon, this event is designed to be fun, festive, and refreshingly cool...",
-          "sources": [
-            {
-              "name": "runsignup-treasure-valley",
-              "url": "https://runsignup.com/Race/ID/Boise/Popsicle5K10KHalfBoise",
-              "fetchedAt": "2026-12-11T18:45:06Z"
             }
           ]
         }
@@ -150763,7 +150716,7 @@
       ]
     },
     "visual-arts-collective": {
-      "fetchedAt": "2026-12-11T18:45:06Z",
+      "fetchedAt": "2026-12-24T23:21:51Z",
       "events": [
         {
           "id": "86fe4af083f1",
