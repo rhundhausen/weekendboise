@@ -8,10 +8,11 @@ name: ingest
 
 on:
   # Cron is UTC and Boise is UTC-6 in summer and UTC-7 in winter, so both hours are scheduled
-  # and the core skips the one that isn't midnight in the city's time zone (city.json).
+  # and the core skips the one that isn't for midnight in the city's time zone (city.json). GitHub
+  # starts scheduled runs late, so both are 45 minutes early and the core waits for midnight.
   schedule:
-    - cron: '0 6 * * *'
-    - cron: '0 7 * * *'
+    - cron: '15 5 * * *'
+    - cron: '15 6 * * *'
   workflow_dispatch:
     inputs:
       source:
@@ -35,4 +36,5 @@ jobs:
     with:
       source: ${{ inputs.source || '' }}
       hour: 0
+      early_minutes: 45
     secrets: inherit
