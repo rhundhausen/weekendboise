@@ -1715,8 +1715,11 @@
     "checked": "2026-12-02"
   },
   "oldspeak": {
-    "from": "placeholder",
-    "checked": "2026-12-10"
+    "lat": 43.62466,
+    "lon": -116.2417762,
+    "address": "3640 West Chinden Boulevard, Garden City, ID 83714",
+    "from": "feed",
+    "checked": "2026-12-24"
   },
   "on-the-water-estate-sales": {
     "from": "placeholder",
@@ -2242,6 +2245,13 @@
     "address": "6411 N. Ancell Ave., Boise, ID 83714",
     "from": "page",
     "checked": "2026-11-27"
+  },
+  "topgolf-boise": {
+    "lat": 43.5962668,
+    "lon": -116.3473048,
+    "address": "1050 South Silverstone Way, Meridian, ID 83642",
+    "from": "feed",
+    "checked": "2026-12-24"
   },
   "treasure-valley-athletic-center": {
     "from": "none",
