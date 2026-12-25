@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-24T22:55:19Z",
+  "asOf": "2026-12-25T07:00:00Z",
   "sources": {
     "ada-library-connect": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "568e1145ec62",
@@ -164,31 +164,8 @@
       ]
     },
     "ada-library-hidden-springs": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "0fcbed4f469a",
-          "title": "Library Closing Early for Christmas Eve",
-          "start": "2026-12-24T15:00:00-07:00",
-          "end": "2026-12-24T18:00:00-07:00",
-          "allDay": false,
-          "venue": "Ada Community Library, Hidden Springs Branch",
-          "venueKey": "ada-community-library-hidden-springs-branch",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://www.google.com/calendar/event?eid=NmNyNzVzNm80ZmttdWQ5bWQzMmUzczlmamYgYWRhbGliLm9yZ18yZW0wdmpycDBpYmdyMXFpOGRnNWtqaHZrZ0Bn&ctz=America/Boise",
-          "sources": [
-            {
-              "name": "ada-library-hidden-springs",
-              "url": "https://www.google.com/calendar/event?eid=NmNyNzVzNm80ZmttdWQ5bWQzMmUzczlmamYgYWRhbGliLm9yZ18yZW0wdmpycDBpYmdyMXFpOGRnNWtqaHZrZ0Bn&ctz=America/Boise",
-              "fetchedAt": "2026-11-11T00:10:09Z"
-            }
-          ]
-        },
         {
           "id": "5f2fb77c9d14",
           "title": "Fit and Fall Proof",
@@ -1140,29 +1117,8 @@
       ]
     },
     "ada-library-lake-hazel": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "a910c5501894",
-          "title": "Early Closing @ 3:00pm",
-          "start": "2026-12-24T15:00:00-07:00",
-          "end": "2026-12-24T21:00:00-07:00",
-          "allDay": false,
-          "venue": "Ada Community Library, Lake Hazel Branch",
-          "venueKey": "ada-community-library-lake-hazel-branch",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.google.com/calendar/event?eid=NGE2c2c0NDFrdHBsY2Rkc2YwZ2s0Ymg2YW1fMjAyNjEyMjRUMjIwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise",
-          "sources": [
-            {
-              "name": "ada-library-lake-hazel",
-              "url": "https://www.google.com/calendar/event?eid=NGE2c2c0NDFrdHBsY2Rkc2YwZ2s0Ymg2YW1fMjAyNjEyMjRUMjIwMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise",
-              "fetchedAt": "2026-11-11T00:10:09Z"
-            }
-          ]
-        },
         {
           "id": "f527732bcb36",
           "title": "Fiber Arts Circle",
@@ -5244,32 +5200,34 @@
               "fetchedAt": "2026-12-24T22:55:19Z"
             }
           ]
+        },
+        {
+          "id": "9fdd4948dfbd",
+          "title": "English Conversation Club",
+          "start": "2027-03-24T18:30:00-06:00",
+          "end": "2027-03-24T19:30:00-06:00",
+          "allDay": false,
+          "venue": "Ada Community Library, Lake Hazel Branch",
+          "venueKey": "ada-community-library-lake-hazel-branch",
+          "city": "Boise",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.google.com/calendar/event?eid=MGJhNzk0MW9sc280ZmhxNTdvaGUxbG45MmtfMjAyNzAzMjVUMDAzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise",
+          "description": "Want a welcoming, fun place to practice speaking English? Join us for English Conversation Club! Ages 18+",
+          "sources": [
+            {
+              "name": "ada-library-lake-hazel",
+              "url": "https://www.google.com/calendar/event?eid=MGJhNzk0MW9sc280ZmhxNTdvaGUxbG45MmtfMjAyNzAzMjVUMDAzMDAwWiBhZGFsaWIub3JnX3VzcDk5anFmNWRoZWhoNmdkNTVsMXZkcWw4QGc&ctz=America/Boise",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
         }
       ]
     },
     "ada-library-star": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "8cce657c5ee9",
-          "title": "Closing at 3 PM",
-          "start": "2026-12-24",
-          "allDay": true,
-          "venue": "Ada Community Library, Star Branch",
-          "venueKey": "ada-community-library-star-branch",
-          "city": "Star",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.google.com/calendar/event?eid=N3Nsc2QycDFvaTBjMjljbG42MjJiOHRuczMgYWRhbGliLm9yZ19xbDFxdDR2ZmgycG52amZmaHQ5OGJma21zb0Bn&ctz=America/Boise",
-          "sources": [
-            {
-              "name": "ada-library-star",
-              "url": "https://www.google.com/calendar/event?eid=N3Nsc2QycDFvaTBjMjljbG42MjJiOHRuczMgYWRhbGliLm9yZ19xbDFxdDR2ZmgycG52amZmaHQ5OGJma21zb0Bn&ctz=America/Boise",
-              "fetchedAt": "2026-11-11T00:10:09Z"
-            }
-          ]
-        },
         {
           "id": "220ff4372235",
           "title": "Friends of the Star Library Meeting",
@@ -6271,7 +6229,7 @@
       ]
     },
     "ada-library-victory": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "b63d8307c5cb",
@@ -9863,7 +9821,7 @@
       ]
     },
     "albertsons-stadium": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "e683db649aa4",
@@ -9977,7 +9935,7 @@
       ]
     },
     "alley-repertory-theater": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "5fdf60d5264f",
@@ -10003,7 +9961,7 @@
       ]
     },
     "barnes-noble-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "ed0a4a743d39",
@@ -10200,7 +10158,7 @@
       ]
     },
     "basque-museum": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "a2169c95023c",
@@ -10327,11 +10285,11 @@
       ]
     },
     "bluebird-social": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "bogus-basin": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "b84abb55df14",
@@ -13895,7 +13853,7 @@
       ]
     },
     "boise-art-museum": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "0452480e4f4c",
@@ -14090,7 +14048,7 @@
       ]
     },
     "boise-arts-history": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "29363b0c8561",
@@ -14339,372 +14297,20 @@
       ]
     },
     "boise-centre": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "boise-farmers-market": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "boise-hawks": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "boise-mom": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "9999a447daf0",
-          "title": "Free 4×6 Santa Photo | Cabela’s Boise",
-          "start": "2026-12-24",
-          "allDay": true,
-          "venue": "Cabela’s",
-          "venueKey": "cabelas",
-          "city": "Boise",
-          "category": "holiday-seasonal",
-          "tags": [
-            "free-admission",
-            "holiday-event",
-            "santa"
-          ],
-          "size": "S",
-          "costTier": "free",
-          "url": "https://boisemom.com/event/free-4x6-santa-photo-cabelas-boise/2026-12-24/",
-          "description": "Choose your free photo appointment with Santa Appointments are available 1 week from the current day. All new appointments are released at 12:01 AM for the next available day. If all slots show UNAVAILABLE this means all bookings have been reserved for those dates and times. Please try again late...",
-          "location": {
-            "address": "8109 W Franklin Rd, Boise, ID 83709"
-          },
-          "sources": [
-            {
-              "name": "boise-mom",
-              "url": "https://boisemom.com/event/free-4x6-santa-photo-cabelas-boise/2026-12-24/",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "61c6fb0f0e65",
-          "title": "Zoo Boise $3 Admission Winter Break",
-          "start": "2026-12-24T10:00:00-07:00",
-          "end": "2027-01-05T17:00:00-07:00",
-          "allDay": false,
-          "venue": "Zoo Boise",
-          "venueKey": "zoo-boise",
-          "city": "Boise",
-          "category": "outdoors-recreation",
-          "tags": [
-            "family-friendly",
-            "kids",
-            "zoo"
-          ],
-          "size": "M",
-          "costTier": "$",
-          "url": "https://boisemom.com/event/zoo-boise-3-admission-winter-break-3/2026-12-24/",
-          "description": "An inexpensive way to have a wild adventure in Boise! (Open 10AM – 5PM, last admission at 4PM. Closed on Christmas Day.)",
-          "location": {
-            "address": "355 E Julia Davis Dr., Boise, ID 83702"
-          },
-          "sources": [
-            {
-              "name": "boise-mom",
-              "url": "https://boisemom.com/event/zoo-boise-3-admission-winter-break-3/2026-12-24/",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "6469b8f1f304",
-          "title": "$3 Admission Day at Zoo Boise",
-          "start": "2026-12-24T10:00:00-07:00",
-          "end": "2026-12-24T17:00:00-07:00",
-          "allDay": false,
-          "venue": "Various Treasure Valley locations",
-          "venueKey": "various-treasure-valley",
-          "city": "Other",
-          "category": "outdoors-recreation",
-          "tags": [
-            "family-friendly",
-            "zoo"
-          ],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://boisemom.com/event/3-admission-day-at-zoo-boise/2026-12-24/",
-          "description": "An inexpensive way to have a fun day or wild family adventure in Boise! (Open 10AM – 5PM, last admission at 4PM, Zoo Boise is closed on Thanksgiving, Christmas Day, and New Year’s Day.)",
-          "sources": [
-            {
-              "name": "boise-mom",
-              "url": "https://boisemom.com/event/3-admission-day-at-zoo-boise/2026-12-24/",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "216d66e7e31d",
-          "title": "Indian Creek Plaza Ice Skating",
-          "start": "2026-12-24T12:00:00-07:00",
-          "end": "2026-12-24T18:00:00-07:00",
-          "allDay": false,
-          "venue": "Indian Creek Plaza",
-          "venueKey": "indian-creek-plaza",
-          "city": "Caldwell",
-          "category": "sports",
-          "tags": [
-            "christmas-lights",
-            "family-friendly",
-            "holiday-event",
-            "ice-skating",
-            "kids"
-          ],
-          "size": "M",
-          "costTier": "$",
-          "url": "https://boisemom.com/event/indian-creek-plaza-ice-skating-4/2026-12-24/",
-          "description": "Experience the magic of winter at Indian Creek Plaza’s one-of-a-kind Ice Ribbon! For questions regarding ice skating, please call: Lactalis Skate Shoppe (208) 800-9032 THE 2026-2027 SKATE SEASON OPENS NOVEMBER 20, 2026! Reserve your skate sessions for the 2026–27 season now! Tickets fill up quick...",
-          "location": {
-            "address": "120 S Kimball Ave, Caldwell, ID"
-          },
-          "sources": [
-            {
-              "name": "boise-mom",
-              "url": "https://boisemom.com/event/indian-creek-plaza-ice-skating-4/2026-12-24/",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "2aea1de1318d",
-          "title": "Winter Skate at The Village",
-          "start": "2026-12-24T12:00:00-07:00",
-          "end": "2026-12-24T18:00:00-07:00",
-          "allDay": false,
-          "venue": "The Village",
-          "venueKey": "the-village",
-          "city": "Meridian",
-          "category": "sports",
-          "tags": [
-            "family-friendly",
-            "holiday-event",
-            "ice-skating"
-          ],
-          "size": "M",
-          "url": "https://boisemom.com/event/winter-skate-at-the-village-4/2026-12-24/",
-          "description": "Ice Skating at The Village Rink! November 14th-January 19th (weather permitting) HOURS: Mon-Fri 3-9pm Saturday 12-9pm Sunday 12-6pm HOLIDAY HOURS: November 19th – Closed for Tree Lighting Thanksgiving – 12-6pm Christmas Eve – 12-6pm Christmas CLOSED Extended Hours during Thanksgiving & Christmas...",
-          "location": {
-            "address": "3597 E. Monarch Sky Ln., Meridian, ID 83646"
-          },
-          "sources": [
-            {
-              "name": "boise-mom",
-              "url": "https://boisemom.com/event/winter-skate-at-the-village-4/2026-12-24/",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "05842337fc28",
-          "title": "Skate with Santa Public Skate 🎅",
-          "start": "2026-12-24T13:00:00-07:00",
-          "end": "2026-12-24T15:00:00-07:00",
-          "allDay": false,
-          "venue": "Idaho Ice World",
-          "venueKey": "idaho-ice-world",
-          "city": "Boise",
-          "category": "holiday-seasonal",
-          "tags": [
-            "family-friendly",
-            "holiday-event",
-            "ice-skating",
-            "santa"
-          ],
-          "size": "M",
-          "costTier": "$$",
-          "url": "https://boisemom.com/event/skate-with-santa-public-skate-%f0%9f%8e%85-3/",
-          "description": "Date: 12/24/2026 1:00 PM – 12/24/2026 3:00 PM Come skate with Santa at Idaho IceWorld! Santa Clause will be on the ice for this special event to celebrate the season. This is a ticketed event with limited capacity and tickets must be purchased in advance. Please check back on this page for a link...",
-          "location": {
-            "address": "072 S Eisenman Rd, Boise, ID 83716"
-          },
-          "sources": [
-            {
-              "name": "boise-mom",
-              "url": "https://boisemom.com/event/skate-with-santa-public-skate-%f0%9f%8e%85-3/",
-              "fetchedAt": "2026-11-07T03:22:23Z"
-            }
-          ]
-        },
-        {
-          "id": "5f980d00b638",
-          "title": "Public Skate at Idaho IceWorld",
-          "start": "2026-12-24T13:30:00-07:00",
-          "end": "2026-12-24T15:30:00-07:00",
-          "allDay": false,
-          "venue": "Idaho Ice World",
-          "venueKey": "idaho-ice-world",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "family-friendly",
-            "holiday-event",
-            "ice-skating"
-          ],
-          "size": "M",
-          "costTier": "$",
-          "url": "https://boisemom.com/event/public-skate-at-idaho-iceworld-2/2026-12-24/",
-          "description": "Public Skate at Idaho IceWorld is your time to enjoy skating with your friends and family. Skate times vary. Please check our Activity Calendar for all Public Skate times. Times are subject to change and/or cancellations. Please check our website calendar or call us ahead of time for possible las...",
-          "location": {
-            "address": "072 S Eisenman Rd, Boise, ID 83716"
-          },
-          "sources": [
-            {
-              "name": "boise-mom",
-              "url": "https://boisemom.com/event/public-skate-at-idaho-iceworld-2/2026-12-24/",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "08d1b6c3fca4",
-          "title": "Winter Garden aGlow (Santa!)",
-          "start": "2026-12-24T17:00:00-07:00",
-          "end": "2026-12-24T20:00:00-07:00",
-          "allDay": false,
-          "venue": "Idaho Botanical Garden",
-          "venueKey": "idaho-botanical-garden",
-          "city": "Boise",
-          "category": "holiday-seasonal",
-          "tags": [
-            "christmas-lights",
-            "holiday-event",
-            "santa"
-          ],
-          "size": "M",
-          "url": "https://boisemom.com/event/winter-garden-aglow-santa/2026-12-24/",
-          "description": "Come Together.Glow Together. Bundle up and wander a Garden glowing with 900,000 holiday lights, from lit-up trees and pathways to the all-new Lake of Lights on Outlaw Field. The lights are just the beginning Not a drive-through. You walk it, together: lights wrap the trees, follow winding paths a...",
-          "location": {
-            "address": "2355 N Old Penitentiary Rd, Boise, ID 83712"
-          },
-          "sources": [
-            {
-              "name": "boise-mom",
-              "url": "https://boisemom.com/event/winter-garden-aglow-santa/2026-12-24/",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "9b47804ef104",
-          "title": "Christmas in Color",
-          "start": "2026-12-24T17:00:00-07:00",
-          "end": "2026-12-24T22:00:00-07:00",
-          "allDay": false,
-          "venue": "Roaring Springs",
-          "venueKey": "roaring-springs",
-          "city": "Meridian",
-          "category": "holiday-seasonal",
-          "tags": [
-            "christmas-lights",
-            "family-friendly",
-            "holiday-event"
-          ],
-          "size": "M",
-          "url": "https://boisemom.com/event/christmas-in-color-2/2026-12-24/",
-          "description": "Christmas in Color is a popular, family-friendly drive-thru holiday light show located in the Boise area (at Roaring Springs Water Park in nearby Meridian, after previously running at Expo Idaho). Synchronized Lights & Music: Millions of colorful lights, giant candy canes, snowmen, and glowing ar...",
-          "location": {
-            "address": "400 W Overland Rd, Meridian, ID 83642"
-          },
-          "sources": [
-            {
-              "name": "boise-mom",
-              "url": "https://boisemom.com/event/christmas-in-color-2/2026-12-24/",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "498ed41ece7d",
-          "title": "Candy Cane Lane",
-          "start": "2026-12-24T17:30:00-07:00",
-          "end": "2026-12-24T23:00:00-07:00",
-          "allDay": false,
-          "venue": "Various Treasure Valley locations",
-          "venueKey": "various-treasure-valley",
-          "city": "Other",
-          "category": "holiday-seasonal",
-          "tags": [
-            "christmas-lights",
-            "family-friendly",
-            "free-admission",
-            "fundraiser",
-            "holiday-event"
-          ],
-          "size": "M",
-          "costTier": "free",
-          "url": "https://boisemom.com/event/candy-cane-lane/2026-12-24/",
-          "description": "The Story Behind Candy Cane Lane Eagle What started as a little friendly competition between neighbors has grown into a Christmas tradition that our family looks forward to every year! When we lived in our first neighborhood, we started decorating as a friendly competition with another family. Wh...",
-          "sources": [
-            {
-              "name": "boise-mom",
-              "url": "https://boisemom.com/event/candy-cane-lane/2026-12-24/",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "a41e4da867c9",
-          "title": "FREE Flow Arts Spin Jam",
-          "start": "2026-12-24T17:30:00-07:00",
-          "end": "2026-12-24T19:30:00-07:00",
-          "allDay": false,
-          "venue": "JUMP",
-          "venueKey": "jump",
-          "city": "Boise",
-          "category": "performing-arts",
-          "tags": [
-            "family-friendly",
-            "theater"
-          ],
-          "size": "M",
-          "costTier": "free",
-          "url": "https://boisemom.com/event/free-flow-arts-spin-jam/2026-12-24/",
-          "description": "FREE Flow Arts Spin Jams Led by Krissy Humphreys JUMP Boise Thursday’s 5:30-7:30pm Flow arts is a dynamic practice that blends elements of dance, skill-based object manipulation, and creative expression. It often incorporates props such as poi, hula hoops, staff, fans, and juggling equipment, whi...",
-          "location": {
-            "address": "1000 West Myrtle Street, Boise, ID, USA, Boise, ID 83702"
-          },
-          "sources": [
-            {
-              "name": "boise-mom",
-              "url": "https://boisemom.com/event/free-flow-arts-spin-jam/2026-12-24/",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "f443517ad34a",
-          "title": "Kid’s Fix-It Night at Boise Bicycle Project",
-          "start": "2026-12-24T18:00:00-07:00",
-          "end": "2026-12-24T19:00:00-07:00",
-          "allDay": false,
-          "venue": "Boise Bicycle Project",
-          "venueKey": "boise-bicycle-project",
-          "city": "Boise",
-          "category": "community-civic",
-          "tags": [
-            "free-admission",
-            "kids"
-          ],
-          "size": "S",
-          "costTier": "free",
-          "url": "https://boisemom.com/event/kids-fix-it-night-at-boise-bicycle-project/2026-12-24/",
-          "description": "Every Thursday night, teens and kids can bring their bike to BBP between 6 p.m and 7 p.m to work hands on with our team of volunteer mechanics to repair or maintain their bicycle free of charge! Everyone welcome from 6pm-7pm",
-          "location": {
-            "address": "1027 S. Lusk St., Boise, ID 83706"
-          },
-          "sources": [
-            {
-              "name": "boise-mom",
-              "url": "https://boisemom.com/event/kids-fix-it-night-at-boise-bicycle-project/2026-12-24/",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
         {
           "id": "a4533ad4b352",
           "title": "Zoo Boise $3 Admission Winter Break",
@@ -16554,11 +16160,12 @@
           "tags": [
             "free-admission",
             "holiday-event",
-            "library-program"
+            "kids",
+            "workshop"
           ],
           "size": "S",
           "costTier": "free",
-          "url": "https://boisemom.com/event/teens-new-years-vision-boards-2/",
+          "url": "https://boisemom.com/event/teens-new-years-vision-boards/",
           "description": "Create a vision board for the New Year! Location: Library Corner",
           "location": {
             "address": "100 N Stierman Way, Eagle, ID 83616"
@@ -16566,7 +16173,7 @@
           "sources": [
             {
               "name": "boise-mom",
-              "url": "https://boisemom.com/event/teens-new-years-vision-boards-2/",
+              "url": "https://boisemom.com/event/teens-new-years-vision-boards/",
               "fetchedAt": "2026-11-06T19:12:30Z"
             }
           ]
@@ -16584,12 +16191,11 @@
           "tags": [
             "free-admission",
             "holiday-event",
-            "kids",
-            "workshop"
+            "library-program"
           ],
           "size": "S",
           "costTier": "free",
-          "url": "https://boisemom.com/event/teens-new-years-vision-boards/",
+          "url": "https://boisemom.com/event/teens-new-years-vision-boards-2/",
           "description": "Create a vision board for the New Year! Location: Library Corner",
           "location": {
             "address": "100 N Stierman Way, Eagle, ID 83616"
@@ -16597,7 +16203,7 @@
           "sources": [
             {
               "name": "boise-mom",
-              "url": "https://boisemom.com/event/teens-new-years-vision-boards/",
+              "url": "https://boisemom.com/event/teens-new-years-vision-boards-2/",
               "fetchedAt": "2026-11-06T19:12:30Z"
             }
           ]
@@ -48998,287 +48604,41 @@
               "fetchedAt": "2026-12-24T07:00:21Z"
             }
           ]
-        }
-      ]
-    },
-    "boise-public-library": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
-      "events": [
-        {
-          "id": "7d06a9096e0f",
-          "title": "Fit and Fall Proof",
-          "start": "2026-11-24T09:15:00-07:00",
-          "end": "2026-11-24T10:00:00-07:00",
-          "allDay": false,
-          "venue": "Boise Public Library",
-          "venueKey": "boise-public-library",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://boisepubliclibrary.libcal.com/event/15301982",
-          "description": "Fit and Fall Proof™ is designed to help senior citizens prevent injuries and the subsequent loss of independence. Class participants learn simple exercises to increase strength, balance and endurance, which can help prevent the accidental falls and tripping sometimes associated with age. Registra...",
-          "sources": [
-            {
-              "name": "boise-public-library",
-              "url": "https://boisepubliclibrary.libcal.com/event/15301982",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
         },
         {
-          "id": "2aa2b96903a6",
-          "title": "RELOCATED - Bown Crossing Music and Movement in the Park - MEET AT THE LIBRARY!",
-          "start": "2026-11-24T10:30:00-07:00",
-          "end": "2026-11-24T11:00:00-07:00",
+          "id": "326ebda6d8ed",
+          "title": "After School Art – Ages 5-9 – Mon 4:30p",
+          "start": "2028-12-25T16:30:00-07:00",
+          "end": "2028-12-25T18:00:00-07:00",
           "allDay": false,
-          "venue": "Boise Public Library",
-          "venueKey": "boise-public-library",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://boisepubliclibrary.libcal.com/event/15775781",
-          "description": "We'll clap, stomp and dance to music together at the Library! at Bown Crossing. We will meet indoors until Spring of 2027, then head back to Ivywild Park with the warmer weather.",
-          "sources": [
-            {
-              "name": "boise-public-library",
-              "url": "https://boisepubliclibrary.libcal.com/event/15775781",
-              "fetchedAt": "2026-11-19T07:04:58Z"
-            }
-          ]
-        },
-        {
-          "id": "4d69df9402e5",
-          "title": "CANCELED - Music and Movement",
-          "start": "2026-11-24T10:30:00-07:00",
-          "end": "2026-11-24T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Boise Public Library",
-          "venueKey": "boise-public-library",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://boisepubliclibrary.libcal.com/event/16259127",
-          "description": "Every Tuesday in the Sagebrush Room join us for a fun time of moving and grooving! Music and Movement focuses on healthy and fun ways to move your body with activities like yoga and dance! This program is geared toward ages 2-5, but all ages are welcome!",
-          "sources": [
-            {
-              "name": "boise-public-library",
-              "url": "https://boisepubliclibrary.libcal.com/event/16259127",
-              "fetchedAt": "2026-11-24T07:04:19Z"
-            }
-          ]
-        },
-        {
-          "id": "ead4b2dbfb25",
-          "title": "Family Storytime",
-          "start": "2026-11-24T10:30:00-07:00",
-          "end": "2026-11-24T11:30:00-07:00",
-          "allDay": false,
-          "venue": "Boise Public Library",
-          "venueKey": "boise-public-library",
+          "venue": "Catalyst Arts Collaborative",
+          "venueKey": "catalyst-arts-collaborative",
           "city": "Boise",
           "category": "learning-business",
           "tags": [
             "kids",
-            "library-program"
+            "workshop"
           ],
           "size": "S",
-          "url": "https://boisepubliclibrary.libcal.com/event/13201035",
-          "description": "Join us in the Canyon Room located in Library! at Hillcrest. This family storytime is designed for children ages 5 and under and their caregivers to enjoy stories, music, movement, and play together.",
+          "costTier": "$$",
+          "url": "https://boisemom.com/event/after-school-art-ages-5-9-mon-430p/2028-12-25/",
+          "description": "Ongoing, individual sessions: Mondays, 4:30pm – 6:00pm Ages 5-9 Register for a single class or save with a multi-class multipass! See “Memberships and Passes” for more info. Bring your child to the Cat for enrichment in our after-school art program! Our experienced and professional art educators...",
+          "location": {
+            "address": "6427 W Ustick Rd, Boise, ID 83704"
+          },
           "sources": [
             {
-              "name": "boise-public-library",
-              "url": "https://boisepubliclibrary.libcal.com/event/13201035",
-              "fetchedAt": "2026-11-06T19:12:30Z"
+              "name": "boise-mom",
+              "url": "https://boisemom.com/event/after-school-art-ages-5-9-mon-430p/2028-12-25/",
+              "fetchedAt": "2026-12-25T07:00:17Z"
             }
           ]
-        },
-        {
-          "id": "7d06a9096e0f",
-          "title": "Fit and Fall Proof",
-          "start": "2026-11-24T12:00:00-07:00",
-          "end": "2026-11-24T13:00:00-07:00",
-          "allDay": false,
-          "venue": "Boise Public Library",
-          "venueKey": "boise-public-library",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://boisepubliclibrary.libcal.com/event/15445643",
-          "description": "™ is designed to help senior citizens prevent injuries and the subsequent loss of independence. Class participants learn simple exercises to increase strength, balance and endurance, which can help prevent the accidental falls and tripping sometimes associated with age. Registration is required....",
-          "sources": [
-            {
-              "name": "boise-public-library",
-              "url": "https://boisepubliclibrary.libcal.com/event/15445643",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "7d06a9096e0f",
-          "title": "Fit and Fall Proof",
-          "start": "2026-11-24T13:00:00-07:00",
-          "end": "2026-11-24T14:00:00-07:00",
-          "allDay": false,
-          "venue": "Boise Public Library",
-          "venueKey": "boise-public-library",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://boisepubliclibrary.libcal.com/event/16174281",
-          "description": "™ is designed to help senior citizens prevent injuries and the subsequent loss of independence. Class participants learn simple exercises to increase strength, balance and endurance, which can help prevent the accidental falls and tripping sometimes associated with age. Registration is required....",
-          "sources": [
-            {
-              "name": "boise-public-library",
-              "url": "https://boisepubliclibrary.libcal.com/event/16174281",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "8a3b761cac90",
-          "title": "Junk Journaling",
-          "start": "2026-11-24T16:00:00-07:00",
-          "end": "2026-11-24T17:00:00-07:00",
-          "allDay": false,
-          "venue": "Boise Public Library",
-          "venueKey": "boise-public-library",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://boisepubliclibrary.libcal.com/event/16356839",
-          "description": "Get creative and try something new at Junk Journaling, designed for adults and teens! A junk journal combines writing with images, drawings, daily scraps, mementos, and much more. Experiment with various mixed-media journaling techniques and create something uniquely you. The program repeats the...",
-          "sources": [
-            {
-              "name": "boise-public-library",
-              "url": "https://boisepubliclibrary.libcal.com/event/16356839",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "a5e9cc22e52e",
-          "title": "Teen Hangout",
-          "start": "2026-11-24T16:00:00-07:00",
-          "end": "2026-11-24T17:00:00-07:00",
-          "allDay": false,
-          "venue": "Boise Public Library",
-          "venueKey": "boise-public-library",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://boisepubliclibrary.libcal.com/event/17008219",
-          "description": "Join us after school for activities like gaming, art, and more! Ages 12-17. Snacks and drinks provided.",
-          "sources": [
-            {
-              "name": "boise-public-library",
-              "url": "https://boisepubliclibrary.libcal.com/event/17008219",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "aac035d329b8",
-          "title": "Crafternoons for Kids Pine Cone Turkeys",
-          "start": "2026-11-24T16:00:00-07:00",
-          "end": "2026-11-24T17:00:00-07:00",
-          "allDay": false,
-          "venue": "Boise Public Library",
-          "venueKey": "boise-public-library",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://boisepubliclibrary.libcal.com/event/15302248",
-          "description": "Join us at the Library! at Collister for a new arts and crafts project every week! Designed for kids ages 6-11. Younger children may need adult assistance.",
-          "sources": [
-            {
-              "name": "boise-public-library",
-              "url": "https://boisepubliclibrary.libcal.com/event/15302248",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "a5e9cc22e52e",
-          "title": "Teen Hangout",
-          "start": "2026-11-24T17:00:00-07:00",
-          "end": "2026-11-24T18:00:00-07:00",
-          "allDay": false,
-          "venue": "Boise Public Library",
-          "venueKey": "boise-public-library",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://boisepubliclibrary.libcal.com/event/17231046",
-          "description": "If you are age 12-17, join us for Teen Hangout every Tuesday at 5:00! We'll meet in the Collaboration Room on the 3rd Floor of the Downtown Library. Snacks provided!",
-          "sources": [
-            {
-              "name": "boise-public-library",
-              "url": "https://boisepubliclibrary.libcal.com/event/17231046",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "8669b72b1dbe",
-          "title": "CANCELED - Boise Public Library Pokémon League",
-          "start": "2026-11-24T18:00:00-07:00",
-          "end": "2026-11-24T19:30:00-07:00",
-          "allDay": false,
-          "venue": "Boise Public Library",
-          "venueKey": "boise-public-library",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://boisepubliclibrary.libcal.com/event/13546761",
-          "description": "Come and play the Pokémon Trading Card Game with other Pokémon enthusiasts! A Pokémon League provides a nearby place for you to get together with other fans of the Pokémon Trading Card Game, and have some fun. Using your own cards (we will have some decks to borrow), you can play, trade, and even...",
-          "sources": [
-            {
-              "name": "boise-public-library",
-              "url": "https://boisepubliclibrary.libcal.com/event/13546761",
-              "fetchedAt": "2026-11-17T07:05:02Z"
-            }
-          ]
-        },
-        {
-          "id": "64c4855486ac",
-          "title": "Speak German to Me",
-          "start": "2026-11-24T18:30:00-07:00",
-          "end": "2026-11-24T19:30:00-07:00",
-          "allDay": false,
-          "venue": "Boise Public Library",
-          "venueKey": "boise-public-library",
-          "city": "Boise",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://boisepubliclibrary.libcal.com/event/16237017",
-          "description": "Interested in German and want people to talk to? Used to know German and want to get back into it? Speak fluently and want to show us a thing or two? Join us as we explore the German language.",
-          "sources": [
-            {
-              "name": "boise-public-library",
-              "url": "https://boisepubliclibrary.libcal.com/event/16237017",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
+        }
+      ]
+    },
+    "boise-public-library": {
+      "fetchedAt": "2026-12-25T07:00:17Z",
+      "events": [
         {
           "id": "38cb32711149",
           "title": "Family Storytime",
@@ -60449,11 +59809,288 @@
               "fetchedAt": "2026-12-24T07:00:21Z"
             }
           ]
+        },
+        {
+          "id": "808eec19b74c",
+          "title": "CANCELED - Hays House Outreach",
+          "start": "2027-01-28T14:30:00-07:00",
+          "end": "2027-01-28T15:30:00-07:00",
+          "allDay": false,
+          "venue": "Boise Public Library",
+          "venueKey": "boise-public-library",
+          "city": "Boise",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://boisepubliclibrary.libcal.com/event/18018640",
+          "description": "The Hays House Outreach team will be available at Library! at Hillcrest every 2nd and 4th Thursday of the month. Snacks will be provided for teens.",
+          "sources": [
+            {
+              "name": "boise-public-library",
+              "url": "https://boisepubliclibrary.libcal.com/event/18018640",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "1868f00ed383",
+          "title": "Tiny Art Show: the Show",
+          "start": "2027-01-28T16:00:00-07:00",
+          "end": "2027-01-28T17:30:00-07:00",
+          "allDay": false,
+          "venue": "Boise Public Library",
+          "venueKey": "boise-public-library",
+          "city": "Boise",
+          "category": "arts-culture",
+          "tags": [
+            "gallery"
+          ],
+          "size": "S",
+          "url": "https://boisepubliclibrary.libcal.com/event/17903643",
+          "description": "Come tour a Tiny Art Show with the Library! at Bown Crossing. Come see 3x3 canvas artworks made by members of your community. Snacks will be provided.",
+          "sources": [
+            {
+              "name": "boise-public-library",
+              "url": "https://boisepubliclibrary.libcal.com/event/17903643",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "495793213aab",
+          "title": "Create and Connect",
+          "start": "2027-01-28T16:00:00-07:00",
+          "end": "2027-01-28T17:30:00-07:00",
+          "allDay": false,
+          "venue": "Boise Public Library",
+          "venueKey": "boise-public-library",
+          "city": "Boise",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://boisepubliclibrary.libcal.com/event/17700535",
+          "description": "Create Connect is a drop-in program for kids ages 5–13 and their families where you get to decide how you spend your time! Build something awesome with LEGO, create your own craft, draw or paint a picture, and then, if you would like, you can share what you’ve made or learned during the group cir...",
+          "sources": [
+            {
+              "name": "boise-public-library",
+              "url": "https://boisepubliclibrary.libcal.com/event/17700535",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "d2df32d2de24",
+          "title": "Teen Club: Dungeons and Dragons",
+          "start": "2027-01-28T16:00:00-07:00",
+          "end": "2027-01-28T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Boise Public Library",
+          "venueKey": "boise-public-library",
+          "city": "Boise",
+          "category": "nightlife-social",
+          "tags": [
+            "board-games",
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://boisepubliclibrary.libcal.com/event/17701778",
+          "description": "Join us after school as we learn to play Dungeons and Dragons and go on grand adventures! All skill levels are welcome. Ages 12-18.",
+          "sources": [
+            {
+              "name": "boise-public-library",
+              "url": "https://boisepubliclibrary.libcal.com/event/17701778",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "d89bfaf29b4b",
+          "title": "Hillcrest Writing Ring",
+          "start": "2027-01-28T18:00:00-07:00",
+          "end": "2027-01-28T19:30:00-07:00",
+          "allDay": false,
+          "venue": "Boise Public Library",
+          "venueKey": "boise-public-library",
+          "city": "Boise",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://boisepubliclibrary.libcal.com/event/17704343",
+          "description": "Critique and motivation group for aspiring writers of all genres! A topic on writing will be presented if there are no critiques that week. Register to receive notice of upcoming discussion topic and/or material for review. Due to the open and creative nature of literature, adult topics may be pr...",
+          "sources": [
+            {
+              "name": "boise-public-library",
+              "url": "https://boisepubliclibrary.libcal.com/event/17704343",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "ad5c176ced90",
+          "title": "English Practice Meet-Up",
+          "start": "2027-01-29T10:00:00-07:00",
+          "end": "2027-01-29T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Boise Public Library",
+          "venueKey": "boise-public-library",
+          "city": "Boise",
+          "category": "nightlife-social",
+          "tags": [
+            "meetup"
+          ],
+          "size": "S",
+          "url": "https://boisepubliclibrary.libcal.com/event/18298141",
+          "description": "Are you learning to speak English? If so, and you'd like to practice, come to our weekly meet-up! We have really interesting chats with people from all over the world. Sometimes we play games to learn more about vocabulary and grammar or just to hear how much we already know. All ages welcome!",
+          "sources": [
+            {
+              "name": "boise-public-library",
+              "url": "https://boisepubliclibrary.libcal.com/event/18298141",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "64b9ee878181",
+          "title": "Music and Movement",
+          "start": "2027-01-29T10:30:00-07:00",
+          "end": "2027-01-29T11:00:00-07:00",
+          "allDay": false,
+          "venue": "Boise Public Library",
+          "venueKey": "boise-public-library",
+          "city": "Boise",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://boisepubliclibrary.libcal.com/event/17937086",
+          "description": "Shake, shimmy, and dance! This program is primarily music based, and is designed for ages 0-6 and their caregivers.",
+          "sources": [
+            {
+              "name": "boise-public-library",
+              "url": "https://boisepubliclibrary.libcal.com/event/17937086",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "6b3aff852e92",
+          "title": "Family Stories and Play",
+          "start": "2027-01-29T10:30:00-07:00",
+          "end": "2027-01-29T11:30:00-07:00",
+          "allDay": false,
+          "venue": "Boise Public Library",
+          "venueKey": "boise-public-library",
+          "city": "Boise",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://boisepubliclibrary.libcal.com/event/17058718",
+          "description": "Join us for stories and songs, followed by open play time. While all ages are welcome to attend, this program is intended for children ages 0-5.",
+          "sources": [
+            {
+              "name": "boise-public-library",
+              "url": "https://boisepubliclibrary.libcal.com/event/17058718",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "8771a95435f3",
+          "title": "Baby Stories and Play",
+          "start": "2027-01-29T10:30:00-07:00",
+          "end": "2027-01-29T11:30:00-07:00",
+          "allDay": false,
+          "venue": "Boise Public Library",
+          "venueKey": "boise-public-library",
+          "city": "Boise",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://boisepubliclibrary.libcal.com/event/17252200",
+          "description": "Join us for rhymes, songs, stories, and open play time. This program is a great way to meet others in the community and set your baby up for early literacy success! This program is designed for babies (0-24 months) and their caregivers.",
+          "sources": [
+            {
+              "name": "boise-public-library",
+              "url": "https://boisepubliclibrary.libcal.com/event/17252200",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "f442e035cedf",
+          "title": "Fit and Fall Proof",
+          "start": "2027-01-29T13:00:00-07:00",
+          "end": "2027-01-29T14:00:00-07:00",
+          "allDay": false,
+          "venue": "Boise Public Library",
+          "venueKey": "boise-public-library",
+          "city": "Boise",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://boisepubliclibrary.libcal.com/event/15844081",
+          "description": "™ is designed to help senior citizens prevent injuries and the subsequent loss of independence. Class participants learn simple exercises to increase strength, balance and endurance, which can help prevent the accidental falls and tripping sometimes associated with age. Registration is required....",
+          "sources": [
+            {
+              "name": "boise-public-library",
+              "url": "https://boisepubliclibrary.libcal.com/event/15844081",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "6312d8bdfbfb",
+          "title": "Sewing Club for Kids",
+          "start": "2027-01-29T16:00:00-07:00",
+          "end": "2027-01-29T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Boise Public Library",
+          "venueKey": "boise-public-library",
+          "city": "Boise",
+          "category": "learning-business",
+          "tags": [
+            "kids"
+          ],
+          "size": "S",
+          "url": "https://boisepubliclibrary.libcal.com/event/17459817",
+          "description": "Come learn how to sew or expand your skills at our weekly Sewing Club for Kids! We'll have sewing machines, fabric, and all the notions you need to sew your own projects. A variety of beginner and intermediate patterns will be provided for both hand and machine stitching.",
+          "sources": [
+            {
+              "name": "boise-public-library",
+              "url": "https://boisepubliclibrary.libcal.com/event/17459817",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "6a880fdf267c",
+          "title": "Construction Club",
+          "start": "2027-01-29T16:00:00-07:00",
+          "end": "2027-01-29T17:00:00-07:00",
+          "allDay": false,
+          "venue": "Boise Public Library",
+          "venueKey": "boise-public-library",
+          "city": "Boise",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://boisepubliclibrary.libcal.com/event/18289626",
+          "description": "Come hang out and build with LEGO® Technic, Classic, and Duplo bricks! We will get creative and use our imaginations, with new themes every week!",
+          "sources": [
+            {
+              "name": "boise-public-library",
+              "url": "https://boisepubliclibrary.libcal.com/event/18289626",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
         }
       ]
     },
     "boise-state-arts": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "6a163d91cb10",
@@ -63581,32 +63218,8 @@
       ]
     },
     "boise-state-athletics": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "5f82d133e6de",
-          "title": "Boise State University Men's Basketball vs Idaho State",
-          "start": "2026-11-24T19:00:00-07:00",
-          "end": "2026-11-24T21:00:00-07:00",
-          "allDay": false,
-          "venue": "ExtraMile Arena",
-          "venueKey": "extramile-arena",
-          "city": "Boise",
-          "category": "sports",
-          "tags": [
-            "college-sports"
-          ],
-          "size": "XL",
-          "url": "https://admin.broncosports.com/calendar.aspx?game_id=23272&sport_id=4",
-          "description": "W 88-71 TV: Pac-12 YouTube Radio: KBOI 670 AM Streaming Audio: https://thevarsitynetwork.com/audioapplink/source/oas-1455/content/boisest:allaccess-Live-873 Tickets: https://am.ticketmaster.com/boisestateathl/buy/ism/MjZNQjExMjQ=",
-          "sources": [
-            {
-              "name": "boise-state-athletics",
-              "url": "https://admin.broncosports.com/calendar.aspx?game_id=23272&sport_id=4",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
         {
           "id": "f22e20aa5af9",
           "title": "Boise State University Football vs San Diego State",
@@ -65383,7 +64996,7 @@
       ]
     },
     "brundage-mountain": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "c6db053887f2",
@@ -66461,7 +66074,7 @@
       ]
     },
     "caldwell-fine-arts": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "77b01f8aa77a",
@@ -66609,7 +66222,7 @@
       ]
     },
     "caldwell-public-library": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "8bb11c17f0cc",
@@ -67010,29 +66623,8 @@
       ]
     },
     "calvary-chapel-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "da768825ed2e",
-          "title": "Christmas Eve Service",
-          "start": "2026-12-24T17:00:00-07:00",
-          "end": "2026-12-24T18:00:00-07:00",
-          "allDay": false,
-          "venue": "Calvary Chapel Boise",
-          "venueKey": "calvary-chapel-boise",
-          "city": "Boise",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.addevent.com/event/mylpxm01gy2k",
-          "sources": [
-            {
-              "name": "calvary-chapel-boise",
-              "url": "https://www.addevent.com/event/mylpxm01gy2k",
-              "fetchedAt": "2026-12-24T22:55:19Z"
-            }
-          ]
-        },
         {
           "id": "57ad7b41036d",
           "title": "Post-College Group",
@@ -67057,31 +66649,8 @@
       ]
     },
     "calvary-chapel-eagle": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "4d0e2a0070b5",
-          "title": "Christmas At CCE",
-          "start": "2026-12-24",
-          "allDay": true,
-          "venue": "Calvary Chapel Eagle",
-          "venueKey": "calvary-chapel-eagle",
-          "city": "Eagle",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://cceagle.com/event/christmas-at-cce-2026/2026-12-24/",
-          "description": "Christmas at Calvary Chapel Eagle will be an incredible time for everyone! Our “Christmas At CCE” Bible series kicks off on Sunday, Dec 13th. Dec 20th is Part 2 with a performance by our precious CKids ministry. And it all concludes with an unforgettable experience on Christmas Eve with candle-li...",
-          "sources": [
-            {
-              "name": "calvary-chapel-eagle",
-              "url": "https://cceagle.com/event/christmas-at-cce-2026/2026-12-24/",
-              "fetchedAt": "2026-12-08T07:04:04Z"
-            }
-          ]
-        },
         {
           "id": "5cef398f4833",
           "title": "2026 Year-End Giving",
@@ -67173,7 +66742,7 @@
       ]
     },
     "cascade-chamber": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "9c2aa9efe889",
@@ -67238,7 +66807,7 @@
       ]
     },
     "cascade-public-library": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "06494d0ca6a2",
@@ -67416,57 +66985,12 @@
       ]
     },
     "cimba": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "city-of-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "530992f82595",
-          "title": "$3 Thursdays at Zoo Boise",
-          "start": "2026-12-24T10:00:00-07:00",
-          "allDay": false,
-          "venue": "Zoo Boise",
-          "venueKey": "zoo-boise",
-          "city": "Boise",
-          "category": "outdoors-recreation",
-          "tags": [
-            "zoo"
-          ],
-          "size": "M",
-          "url": "https://www.cityofboise.org/events/parks/2026/december/3-thursdays-at-zoo-boise-1-1-1-1-1/",
-          "sources": [
-            {
-              "name": "city-of-boise",
-              "url": "https://www.cityofboise.org/events/parks/2026/december/3-thursdays-at-zoo-boise-1-1-1-1-1/",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "36ae65d3cb21",
-          "title": "Skate with Santa",
-          "start": "2026-12-24T13:00:00-07:00",
-          "end": "2026-12-24T15:00:00-07:00",
-          "allDay": false,
-          "venue": "Idaho IceWorld",
-          "venueKey": "idaho-iceworld",
-          "city": "Boise",
-          "category": "holiday-seasonal",
-          "tags": [
-            "santa"
-          ],
-          "size": "M",
-          "url": "https://www.cityofboise.org/events/parks/2026/december/skate-with-santa/",
-          "sources": [
-            {
-              "name": "city-of-boise",
-              "url": "https://www.cityofboise.org/events/parks/2026/december/skate-with-santa/",
-              "fetchedAt": "2026-12-23T07:04:13Z"
-            }
-          ]
-        },
         {
           "id": "2bf8a3f5048f",
           "title": "$3 December Days",
@@ -69008,7 +68532,7 @@
       ]
     },
     "city-of-caldwell": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "978045a2a069",
@@ -69033,7 +68557,7 @@
       ]
     },
     "city-of-kuna": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "e3d4e4feefbe",
@@ -69058,11 +68582,11 @@
       ]
     },
     "city-of-mccall": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "city-of-star": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "c41b2f208d5d",
@@ -69091,7 +68615,7 @@
       ]
     },
     "college-of-idaho": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "0dcd1ba6490b",
@@ -69119,7 +68643,7 @@
       ]
     },
     "college-of-idaho-athletics": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "a048c1c014c8",
@@ -71607,7 +71131,7 @@
       ]
     },
     "comedysportz-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "a7e5797dc25e",
@@ -71809,7 +71333,7 @@
       ]
     },
     "corbett-auctions": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "f01f1a6c81fd",
@@ -71836,11 +71360,11 @@
       ]
     },
     "crank-queens": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "curbside-books": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "785f55a13b92",
@@ -71917,7 +71441,7 @@
       ]
     },
     "cwi": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "9b5c289ea805",
@@ -72428,7 +71952,7 @@
       ]
     },
     "danny-peterson-theatre": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "76e461b584af",
@@ -72692,7 +72216,7 @@
       ]
     },
     "discovery-center-idaho": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "82bb4f9778cd",
@@ -72799,11 +72323,11 @@
       ]
     },
     "downs-auction": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "eagle-theatre-company": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "030a724369cb",
@@ -72892,7 +72416,7 @@
       ]
     },
     "egyptian-theatre": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "bc60bcd57d0d",
@@ -73137,7 +72661,7 @@
       ]
     },
     "estatesales-net": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "cf73184232a5",
@@ -73165,7 +72689,7 @@
       ]
     },
     "estatesales-org": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "eventbrite-emmett": {
@@ -73288,7 +72812,7 @@
       ]
     },
     "expo-idaho": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "151a196ab1ed",
@@ -75585,7 +75109,7 @@
       ]
     },
     "extramile-arena": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "8bd5d5327143",
@@ -76132,7 +75656,7 @@
       ]
     },
     "firebird-raceway": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "fb44c663c935",
@@ -76352,7 +75876,7 @@
       ]
     },
     "ford-idaho-center": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "9f0632bada7d",
@@ -76828,7 +76352,7 @@
       ]
     },
     "ford-idaho-center-amphitheater": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "73706c458d70",
@@ -76914,7 +76438,7 @@
       ]
     },
     "ford-idaho-center-arena": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "afe2ec84ad43",
@@ -77323,7 +76847,7 @@
       ]
     },
     "holy-apostles": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "e474d1b9c4f1",
@@ -77481,7 +77005,7 @@
       ]
     },
     "idaho-botanical-garden": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "07e82b208bb0",
@@ -77572,7 +77096,7 @@
       ]
     },
     "idaho-central-arena": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "19b0f71f2055",
@@ -77835,7 +77359,7 @@
       ]
     },
     "idaho-history": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "84753a223a1d",
@@ -77952,7 +77476,7 @@
       ]
     },
     "idaho-shakespeare-festival": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "04200defd8fc",
@@ -80760,7 +80284,7 @@
       ]
     },
     "idaho-trails-association": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "4dc8a551437c",
@@ -80787,7 +80311,7 @@
       ]
     },
     "idaho-wine-commission": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "2b50d47f075b",
@@ -80842,7 +80366,7 @@
       ]
     },
     "idvs-payette": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "bfe263490997",
@@ -80991,29 +80515,8 @@
       ]
     },
     "indian-creek-plaza": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "c19e51fa00cb",
-          "title": "Christmas Eve Skating on Indian Creek Plaza",
-          "start": "2026-12-24T12:00:00-07:00",
-          "end": "2026-12-24T18:00:00-07:00",
-          "allDay": false,
-          "venue": "Indian Creek Plaza",
-          "venueKey": "indian-creek-plaza",
-          "city": "Caldwell",
-          "category": "community-civic",
-          "tags": [],
-          "size": "M",
-          "url": "https://indiancreekplaza.com/calendar/2026/12/24/christmas-eve-skating-on-indian-creek-plaza",
-          "sources": [
-            {
-              "name": "indian-creek-plaza",
-              "url": "https://indiancreekplaza.com/calendar/2026/12/24/christmas-eve-skating-on-indian-creek-plaza",
-              "fetchedAt": "2026-12-23T07:04:13Z"
-            }
-          ]
-        },
         {
           "id": "c674feb376ea",
           "title": "Christmas Day Skating on Indian Creek Plaza",
@@ -81212,7 +80715,7 @@
       ]
     },
     "jump-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "045231d05925",
@@ -82298,7 +81801,7 @@
       ]
     },
     "knitting-factory-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "a2d3f7901f0e",
@@ -83365,34 +82868,8 @@
       ]
     },
     "ktsy-community-events": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "af5298de2c65",
-          "title": "Faith Journey Church Candlelight Christmas Eve Services",
-          "start": "2026-12-24T15:00:00-07:00",
-          "end": "2026-12-24T19:30:00-07:00",
-          "allDay": false,
-          "venue": "Faith Journey Church",
-          "venueKey": "faith-journey-church",
-          "city": "Caldwell",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "costTier": "free",
-          "url": "https://ktsy.org/single-event/faith-journey-church-candlelight-christmas-eve-services/",
-          "description": "Someone you know is looking for hope this Christmas. Your invitation to attend a Christmas Eve service could make all the difference. This Christmas Eve, invite a neighbor, friend, or family member to experience the warmth of community and the hope of Christ at one of our Candlelight Services. We...",
-          "location": {
-            "address": "23057 Old Hwy. 30, Caldwell, ID 83607"
-          },
-          "sources": [
-            {
-              "name": "ktsy-community-events",
-              "url": "https://ktsy.org/single-event/faith-journey-church-candlelight-christmas-eve-services/",
-              "fetchedAt": "2026-12-16T07:04:55Z"
-            }
-          ]
-        },
         {
           "id": "cf503b0d04ae",
           "title": "Treasure Valley Mobile Food Pantry",
@@ -83576,75 +83053,8 @@
       ]
     },
     "kuna-library": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "2c424ad3fd67",
-          "title": "Giving Tree",
-          "start": "2026-11-24",
-          "allDay": true,
-          "venue": "Kuna Library",
-          "venueKey": "kuna-library",
-          "city": "Kuna",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://kunalibrary.libcal.com/event/18052144",
-          "description": "This holiday season, we are pleased to partner with local organizations to help make the holidays a little brighter for families in our community. Our Giving Tree will include the opportunity to give gift items* and food items. To participate: Select a pair of mittens from the tree located just i...",
-          "sources": [
-            {
-              "name": "kuna-library",
-              "url": "https://kunalibrary.libcal.com/event/18052144",
-              "fetchedAt": "2026-11-19T07:04:58Z"
-            }
-          ]
-        },
-        {
-          "id": "71ebb37b0699",
-          "title": "Idaho Department of Labor",
-          "start": "2026-11-24T09:30:00-07:00",
-          "end": "2026-11-24T12:30:00-07:00",
-          "allDay": false,
-          "venue": "Kuna Library",
-          "venueKey": "kuna-library",
-          "city": "Kuna",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://kunalibrary.libcal.com/event/16734981",
-          "description": "Tuesdays from 9:30 am – 12:30 pm, a representative from the Idaho Department of Labor is available at Kuna Library to assist job seekers. No appointment is required. If you’re looking for assistance with services other than Job Seeking, please schedule an appointment by calling (208) 364-7781, ex...",
-          "sources": [
-            {
-              "name": "kuna-library",
-              "url": "https://kunalibrary.libcal.com/event/16734981",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "b85f5f0f2deb",
-          "title": "Family Fun Day",
-          "start": "2026-11-24T10:00:00-07:00",
-          "end": "2026-11-24T12:00:00-07:00",
-          "allDay": false,
-          "venue": "Kuna Library",
-          "venueKey": "kuna-library",
-          "city": "Kuna",
-          "category": "learning-business",
-          "tags": [
-            "family-friendly"
-          ],
-          "size": "S",
-          "url": "https://kunalibrary.libcal.com/event/18051251",
-          "description": "Bring the family to the library today for lots of fun family activities including: A turkey scavenger hunt Making kindness notes to place on snacks for the Ronald McDonald House A craft Games STEM activities",
-          "sources": [
-            {
-              "name": "kuna-library",
-              "url": "https://kunalibrary.libcal.com/event/18051251",
-              "fetchedAt": "2026-11-19T07:04:58Z"
-            }
-          ]
-        },
         {
           "id": "e127408911b2",
           "title": "Giving Tree",
@@ -94880,11 +94290,35 @@
               "fetchedAt": "2026-12-24T07:00:21Z"
             }
           ]
+        },
+        {
+          "id": "c0353c317128",
+          "title": "Red Cross Blood Drive",
+          "start": "2027-12-22T13:00:00-07:00",
+          "end": "2027-12-22T18:00:00-07:00",
+          "allDay": false,
+          "venue": "Kuna Library",
+          "venueKey": "kuna-library",
+          "city": "Kuna",
+          "category": "community-civic",
+          "tags": [
+            "blood-drive"
+          ],
+          "size": "S",
+          "url": "https://kunalibrary.libcal.com/event/18027937",
+          "description": "The American Red Cross is holding a community blood drive today at Kuna Library. Donation hours are 1:00 pm - 6:00 pm. Blood and power red appointments are available. Schedule at Redcrossblood.org Sponsor: Kuna",
+          "sources": [
+            {
+              "name": "kuna-library",
+              "url": "https://kunalibrary.libcal.com/event/18027937",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
         }
       ]
     },
     "led-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "9c274dd29e2b",
@@ -94954,7 +94388,7 @@
       ]
     },
     "little-gym-boise-west": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "02fb53a8d130",
@@ -95022,31 +94456,8 @@
       ]
     },
     "mccall-public-library": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "c3326b268a44",
-          "title": "Santa Storytime",
-          "start": "2026-12-24T10:30:00-07:00",
-          "allDay": false,
-          "venue": "McCall Public Library",
-          "venueKey": "mccall-public-library",
-          "city": "Valley County",
-          "category": "holiday-seasonal",
-          "tags": [
-            "library-program",
-            "santa"
-          ],
-          "size": "S",
-          "url": "https://mccall.id.us/Calendar.aspx?EID=2391",
-          "sources": [
-            {
-              "name": "mccall-public-library",
-              "url": "https://mccall.id.us/Calendar.aspx?EID=2391",
-              "fetchedAt": "2026-12-01T07:12:26Z"
-            }
-          ]
-        },
         {
           "id": "3deaac8e96e5",
           "title": "Story Stop",
@@ -95115,196 +94526,12 @@
       ]
     },
     "mccall-winter-carnival": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-abu-games-events": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "950bf2184423",
-          "title": "Open-Play Casual Pokémon League",
-          "start": "2026-12-24T16:00:00-07:00",
-          "end": "2026-12-24T19:00:00-07:00",
-          "allDay": false,
-          "venue": "ABU Games",
-          "venueKey": "abu-games",
-          "city": "Boise",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/abu-games-events/events/317708061/",
-          "description": "Welcome to the Free Open-play Casual Pokémon league!! This open-play event has something for everyone! Intended for: - New players to learn to play - Seasoned players to practice. - Card Trading - Deck tech. This is the perfect time to trade and play casually. This weekly event takes place the 3...",
-          "location": {
-            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
-          },
-          "sources": [
-            {
-              "name": "meetup-abu-games-events",
-              "url": "https://www.meetup.com/abu-games-events/events/317708061/",
-              "fetchedAt": "2026-12-18T07:04:56Z"
-            }
-          ]
-        },
-        {
-          "id": "2b2b69fa1d93",
-          "title": "Magic the Gathering: Competitive Commander",
-          "start": "2026-12-24T18:00:00-07:00",
-          "end": "2026-12-24T22:00:00-07:00",
-          "allDay": false,
-          "venue": "ABU Games",
-          "venueKey": "abu-games",
-          "city": "Boise",
-          "category": "nightlife-social",
-          "tags": [
-            "board-games"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/abu-games-events/events/317709619/",
-          "description": "Welcome to Competitive Commander (MTG) at ABU Games! Event Details: 65 Min. Rounds As with all of our weekly MTG events players may take their winnings as a Store-wide Credit or as Standard Draft Packs, whichever is preferred. See you there! Join our Discord: https://discord.gg/qD9P8838ek See less",
-          "location": {
-            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
-          },
-          "sources": [
-            {
-              "name": "meetup-abu-games-events",
-              "url": "https://www.meetup.com/abu-games-events/events/317709619/",
-              "fetchedAt": "2026-12-18T07:04:56Z"
-            }
-          ]
-        },
-        {
-          "id": "5b7f70df2fe2",
-          "title": "Tabletop Miniatures Game Night",
-          "start": "2026-12-24T18:00:00-07:00",
-          "end": "2026-12-24T22:30:00-07:00",
-          "allDay": false,
-          "venue": "ABU Games",
-          "venueKey": "abu-games",
-          "city": "Boise",
-          "category": "nightlife-social",
-          "tags": [
-            "board-games"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/abu-games-events/events/317709643/",
-          "description": "Come play each week and you will see that our Tabletop Miniatures Game night is a slugfest, but what is wrong with that? Every Thursday players of popular miniatures games gather to play their favorite miniatures games with others. The games most represented are: - Warhammer: 40k and Age of Sigma...",
-          "location": {
-            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
-          },
-          "sources": [
-            {
-              "name": "meetup-abu-games-events",
-              "url": "https://www.meetup.com/abu-games-events/events/317709643/",
-              "fetchedAt": "2026-12-18T07:04:56Z"
-            }
-          ]
-        },
-        {
-          "id": "691a064833a3",
-          "title": "Marvel Crisis Protocol | Open Play",
-          "start": "2026-12-24T18:00:00-07:00",
-          "end": "2026-12-24T21:00:00-07:00",
-          "allDay": false,
-          "venue": "ABU Games",
-          "venueKey": "abu-games",
-          "city": "Boise",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/abu-games-events/events/317709642/",
-          "description": "Join the Fight, Every Thursday night at 6pm. Face off against other MCP players at this casual open-play game night, totally Free! Come play each week and you will learn that it's a slugfest, but what is wrong with that? * There is no organizer but don't let that stop you, ABU has one of the most...",
-          "location": {
-            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
-          },
-          "sources": [
-            {
-              "name": "meetup-abu-games-events",
-              "url": "https://www.meetup.com/abu-games-events/events/317709642/",
-              "fetchedAt": "2026-12-18T07:04:56Z"
-            }
-          ]
-        },
-        {
-          "id": "94c614cf3519",
-          "title": "Warhammer 40k League",
-          "start": "2026-12-24T18:00:00-07:00",
-          "end": "2026-12-24T22:30:00-07:00",
-          "allDay": false,
-          "venue": "ABU Games",
-          "venueKey": "abu-games",
-          "city": "Boise",
-          "category": "nightlife-social",
-          "tags": [
-            "board-games"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/abu-games-events/events/317709644/",
-          "description": "This is a casual and welcoming Warhammer 40K League. All are welcome to join. Use the following link to Reserve a spot: [https://www.signupgenius.com/.../10C0949AEAF2AA4FFC61...](https://www.signupgenius.com/go/10C0949AEAF2AA4FFC61-abucasual2?fbclid=IwAR0v5oGRNyrzHG1-MHT48po9W8bVdm03Udk9uj-R5vRPf...",
-          "location": {
-            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
-          },
-          "sources": [
-            {
-              "name": "meetup-abu-games-events",
-              "url": "https://www.meetup.com/abu-games-events/events/317709644/",
-              "fetchedAt": "2026-12-18T07:04:56Z"
-            }
-          ]
-        },
-        {
-          "id": "b7dc6f4a76be",
-          "title": "Magic the Gathering: Booster Draft",
-          "start": "2026-12-24T18:00:00-07:00",
-          "end": "2026-12-24T22:00:00-07:00",
-          "allDay": false,
-          "venue": "ABU Games",
-          "venueKey": "abu-games",
-          "city": "Boise",
-          "category": "nightlife-social",
-          "tags": [
-            "board-games"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/abu-games-events/events/317709620/",
-          "description": "Join us for an MTG: Booster Draft! - Join our Discord https://discord.gg/qD9P8838ek",
-          "location": {
-            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
-          },
-          "sources": [
-            {
-              "name": "meetup-abu-games-events",
-              "url": "https://www.meetup.com/abu-games-events/events/317709620/",
-              "fetchedAt": "2026-12-18T07:04:56Z"
-            }
-          ]
-        },
-        {
-          "id": "484a6db5521b",
-          "title": "Pokémon Standard League at ABU Games",
-          "start": "2026-12-24T19:00:00-07:00",
-          "end": "2026-12-24T22:00:00-07:00",
-          "allDay": false,
-          "venue": "ABU Games",
-          "venueKey": "abu-games",
-          "city": "Boise",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://www.meetup.com/abu-games-events/events/317710266/",
-          "description": "Welcome to Pokemon at ABU Games! ______________PRIZING______________ 3 Rounds - Pack-Per-Win! - Participation Pack only for players who do not win a game. 4 Rounds - 4-0: 5 Standard packs - 3-1: 3 Standard packs - 2-2 and Lower: 1 Standard pack All Participants will receive packs based on their r...",
-          "location": {
-            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
-          },
-          "sources": [
-            {
-              "name": "meetup-abu-games-events",
-              "url": "https://www.meetup.com/abu-games-events/events/317710266/",
-              "fetchedAt": "2026-12-18T07:04:56Z"
-            }
-          ]
-        },
         {
           "id": "9c1bf822ca5d",
           "title": "Magic the Gathering: Commander League | Fridays At ABU Games",
@@ -95385,15 +94612,200 @@
               "fetchedAt": "2026-12-24T07:00:21Z"
             }
           ]
+        },
+        {
+          "id": "206d104eebaf",
+          "title": "Open-Play Casual Pokémon League",
+          "start": "2026-12-31T16:00:00-07:00",
+          "end": "2026-12-31T19:00:00-07:00",
+          "allDay": false,
+          "venue": "ABU Games",
+          "venueKey": "abu-games",
+          "city": "Boise",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/abu-games-events/events/317794348/",
+          "description": "Welcome to the Free Open-play Casual Pokémon league!! This open-play event has something for everyone! Intended for: - New players to learn to play - Seasoned players to practice. - Card Trading - Deck tech. This is the perfect time to trade and play casually. This weekly event takes place the 3...",
+          "location": {
+            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
+          },
+          "sources": [
+            {
+              "name": "meetup-abu-games-events",
+              "url": "https://www.meetup.com/abu-games-events/events/317794348/",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "93a599469a33",
+          "title": "Warhammer 40k League",
+          "start": "2026-12-31T18:00:00-07:00",
+          "end": "2026-12-31T22:30:00-07:00",
+          "allDay": false,
+          "venue": "ABU Games",
+          "venueKey": "abu-games",
+          "city": "Boise",
+          "category": "nightlife-social",
+          "tags": [
+            "board-games"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/abu-games-events/events/317795922/",
+          "description": "This is a casual and welcoming Warhammer 40K League. All are welcome to join. Use the following link to Reserve a spot: [https://www.signupgenius.com/.../10C0949AEAF2AA4FFC61...](https://www.signupgenius.com/go/10C0949AEAF2AA4FFC61-abucasual2?fbclid=IwAR0v5oGRNyrzHG1-MHT48po9W8bVdm03Udk9uj-R5vRPf...",
+          "location": {
+            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
+          },
+          "sources": [
+            {
+              "name": "meetup-abu-games-events",
+              "url": "https://www.meetup.com/abu-games-events/events/317795922/",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "c1b9921d931d",
+          "title": "Marvel Crisis Protocol | Open Play",
+          "start": "2026-12-31T18:00:00-07:00",
+          "end": "2026-12-31T21:00:00-07:00",
+          "allDay": false,
+          "venue": "ABU Games",
+          "venueKey": "abu-games",
+          "city": "Boise",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/abu-games-events/events/317795920/",
+          "description": "Join the Fight, Every Thursday night at 6pm. Face off against other MCP players at this casual open-play game night, totally Free! Come play each week and you will learn that it's a slugfest, but what is wrong with that? * There is no organizer but don't let that stop you, ABU has one of the most...",
+          "location": {
+            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
+          },
+          "sources": [
+            {
+              "name": "meetup-abu-games-events",
+              "url": "https://www.meetup.com/abu-games-events/events/317795920/",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "c93df20b646c",
+          "title": "Tabletop Miniatures Game Night",
+          "start": "2026-12-31T18:00:00-07:00",
+          "end": "2026-12-31T22:30:00-07:00",
+          "allDay": false,
+          "venue": "ABU Games",
+          "venueKey": "abu-games",
+          "city": "Boise",
+          "category": "nightlife-social",
+          "tags": [
+            "board-games"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/abu-games-events/events/317795921/",
+          "description": "Come play each week and you will see that our Tabletop Miniatures Game night is a slugfest, but what is wrong with that? Every Thursday players of popular miniatures games gather to play their favorite miniatures games with others. The games most represented are: - Warhammer: 40k and Age of Sigma...",
+          "location": {
+            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
+          },
+          "sources": [
+            {
+              "name": "meetup-abu-games-events",
+              "url": "https://www.meetup.com/abu-games-events/events/317795921/",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "ceddb9087f16",
+          "title": "Magic the Gathering: Booster Draft",
+          "start": "2026-12-31T18:00:00-07:00",
+          "end": "2026-12-31T22:00:00-07:00",
+          "allDay": false,
+          "venue": "ABU Games",
+          "venueKey": "abu-games",
+          "city": "Boise",
+          "category": "nightlife-social",
+          "tags": [
+            "board-games"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/abu-games-events/events/317795903/",
+          "description": "Join us for an MTG: Booster Draft! - Join our Discord https://discord.gg/qD9P8838ek",
+          "location": {
+            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
+          },
+          "sources": [
+            {
+              "name": "meetup-abu-games-events",
+              "url": "https://www.meetup.com/abu-games-events/events/317795903/",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "d78123708a55",
+          "title": "Magic the Gathering: Competitive Commander",
+          "start": "2026-12-31T18:00:00-07:00",
+          "end": "2026-12-31T22:00:00-07:00",
+          "allDay": false,
+          "venue": "ABU Games",
+          "venueKey": "abu-games",
+          "city": "Boise",
+          "category": "nightlife-social",
+          "tags": [
+            "board-games"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/abu-games-events/events/317795902/",
+          "description": "Welcome to Competitive Commander (MTG) at ABU Games! Event Details: 65 Min. Rounds As with all of our weekly MTG events players may take their winnings as a Store-wide Credit or as Standard Draft Packs, whichever is preferred. See you there! Join our Discord: https://discord.gg/qD9P8838ek See less",
+          "location": {
+            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
+          },
+          "sources": [
+            {
+              "name": "meetup-abu-games-events",
+              "url": "https://www.meetup.com/abu-games-events/events/317795902/",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "9a5f61cae725",
+          "title": "Magic the Gathering: Chaos Draft at ABU Games",
+          "start": "2026-12-31T19:00:00-07:00",
+          "end": "2026-12-31T22:00:00-07:00",
+          "allDay": false,
+          "venue": "ABU Games",
+          "venueKey": "abu-games",
+          "city": "Boise",
+          "category": "nightlife-social",
+          "tags": [
+            "board-games"
+          ],
+          "size": "S",
+          "url": "https://www.meetup.com/abu-games-events/events/317796520/",
+          "description": "It's the Last Thursday of the month, and it is time for our MTG Chaos Draft! (You will need to have purchased these 3 packs prior to the start of the event) - 3 Rounds of Swiss pairings. - Prizing: Prize support will be paid out in current standard packs, or you may take the packs or store credit...",
+          "location": {
+            "address": "7211 W Colonial St, Boise, ID, Boise, ID"
+          },
+          "sources": [
+            {
+              "name": "meetup-abu-games-events",
+              "url": "https://www.meetup.com/abu-games-events/events/317796520/",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
         }
       ]
     },
     "meetup-actions-for-a-healthy-planet-in-idaho": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-ada-community-library": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "b1357728ae90",
@@ -95564,7 +94976,7 @@
           "category": "nightlife-social",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/ada-community-library/events/mvqzztykccbrb/",
+          "url": "https://www.meetup.com/ada-community-library/events/317951586/",
           "description": "Looking for a welcoming, fun place to practice speaking English? Join us for English Conversation Club!",
           "location": {
             "address": "10489 W Lake Hazel Rd, Boise, ID, Boise, ID"
@@ -95572,7 +94984,7 @@
           "sources": [
             {
               "name": "meetup-ada-community-library",
-              "url": "https://www.meetup.com/ada-community-library/events/mvqzztykccbrb/",
+              "url": "https://www.meetup.com/ada-community-library/events/317951586/",
               "fetchedAt": "2026-12-16T07:04:55Z"
             }
           ]
@@ -95657,7 +95069,7 @@
       ]
     },
     "meetup-adult-board-game-night": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "8b71acb5a9a3",
@@ -95932,19 +95344,19 @@
       ]
     },
     "meetup-ai-safety-awareness-group-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-all-means-all-alliance-for-womens-rights": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-ambivert-girlies": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-amor-immortalem": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "70b194808699",
@@ -96190,43 +95602,43 @@
       ]
     },
     "meetup-atlassian-community-events-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-autism-in-leadership-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-aws-boise-user-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-backlogs-brews-an-agile-user-group-for-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-backup-freinds-meetup": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-balanced-brains-and-bodies": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-bap-club": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-beat-loneliness-together": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-beer-laughs-help-us-test-our-game": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-beings-of-light-and-coffee": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "2a954e6eedb5",
@@ -96315,7 +95727,7 @@
           "category": "nightlife-social",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/beings-of-light-and-coffee/events/rfzkwtykccbrb/",
+          "url": "https://www.meetup.com/beings-of-light-and-coffee/events/317952159/",
           "description": "The name says it all! Always in a good mood to talk about our journeys of spirit.",
           "location": {
             "address": "Orchard and Franklin, Boise, ID, Boise, ID"
@@ -96323,7 +95735,7 @@
           "sources": [
             {
               "name": "meetup-beings-of-light-and-coffee",
-              "url": "https://www.meetup.com/beings-of-light-and-coffee/events/rfzkwtykccbrb/",
+              "url": "https://www.meetup.com/beings-of-light-and-coffee/events/317952159/",
               "fetchedAt": "2026-11-26T07:04:51Z"
             }
           ]
@@ -96481,35 +95893,35 @@
       ]
     },
     "meetup-blueskyhomesinvesting": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-active-seniors-meetup-group-for-fun-activities": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-aeros-house-of-pain-indoor-cycling": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-agtech-network": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-ai-and-data-engineering-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-area-fly-fishing-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-argentine-tango": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-arts-community": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "9ab15377d768",
@@ -96700,23 +96112,23 @@
       ]
     },
     "meetup-boise-arts-entertainment-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-bitcoiners": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-bravo-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-capability-management-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-center-for-spiritual-living": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "9f41fe151332",
@@ -96965,63 +96377,12 @@
       ]
     },
     "meetup-boise-contra-dance-society": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-country-dancers": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "42f2fc2d95b4",
-          "title": "Free Line Dancing at Maddie's!",
-          "start": "2026-12-24T19:00:00-07:00",
-          "end": "2026-12-24T21:00:00-07:00",
-          "allDay": false,
-          "venue": "Maddie’s Wine, Whiskey and Tapas Bar",
-          "venueKey": "maddies-wine-whiskey-and-tapas-bar",
-          "city": "Meridian",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/boise-country-dancers/events/317175613/",
-          "description": "Have you heard the news?! 📣 Line em up and stomp it out EVERY Thursday!! FREE line dance lessons, good drinks, and an amazing vibe! Lessons start at 7pm! See you on the dance floor!",
-          "location": {
-            "address": "835 E Fairview Ave,, Meridian, ID, Meridian, ID"
-          },
-          "sources": [
-            {
-              "name": "meetup-boise-country-dancers",
-              "url": "https://www.meetup.com/boise-country-dancers/events/317175613/",
-              "fetchedAt": "2026-12-19T07:04:07Z"
-            }
-          ]
-        },
-        {
-          "id": "4f5fe2770974",
-          "title": "WCS Takeover at The Farm",
-          "start": "2026-12-24T19:00:00-07:00",
-          "end": "2026-12-24T23:00:00-07:00",
-          "allDay": false,
-          "venue": "The Farm",
-          "venueKey": "the-farm",
-          "city": "Garden City",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "costTier": "$",
-          "url": "https://www.meetup.com/boise-country-dancers/events/317710240/",
-          "description": "Join 208 Swing for West Coast Swing every Thursday night at The Farm Doors Open at 7pm Lesson starts at 7:30pm Social dancing from 9pm to 11pm. No experience necessary.square.site/) The Farm is an Alcohol Free all age Dance Hub and Event Center with a 2,600 sq ft dance floor. Check out more at [w...",
-          "location": {
-            "address": "5137 N Glenwood St, Garden City, ID, Garden City, ID"
-          },
-          "sources": [
-            {
-              "name": "meetup-boise-country-dancers",
-              "url": "https://www.meetup.com/boise-country-dancers/events/317710240/",
-              "fetchedAt": "2026-12-20T07:03:32Z"
-            }
-          ]
-        },
         {
           "id": "1f0730161d6e",
           "title": "Country Swing Dancing At the Farm",
@@ -97229,19 +96590,70 @@
               "fetchedAt": "2026-12-24T07:00:21Z"
             }
           ]
+        },
+        {
+          "id": "1859d6b14bbb",
+          "title": "We-Dance-Day: Swing Dancing at The Farm",
+          "start": "2026-12-30T19:00:00-07:00",
+          "end": "2026-12-30T22:00:00-07:00",
+          "allDay": false,
+          "venue": "The Farm",
+          "venueKey": "the-farm",
+          "city": "Garden City",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "costTier": "$",
+          "url": "https://www.meetup.com/boise-country-dancers/events/317784453/",
+          "description": "You asked for another night of country swing dancing and we agree!! Join us at The Farm every Wednesday for Swing Dance lesson and social dancing! Doors Open at 7pm Lesson starts at 7:30pm with Dirt Road Dancing Social dancing from 9pm to 11pm. No experience necessary. The Farm is an Alcohol Free...",
+          "location": {
+            "address": "5137 N Glenwood St, Garden City, ID, Garden City, ID"
+          },
+          "sources": [
+            {
+              "name": "meetup-boise-country-dancers",
+              "url": "https://www.meetup.com/boise-country-dancers/events/317784453/",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "50fb819d6227",
+          "title": "Free Line Dancing at Maddie's!",
+          "start": "2026-12-31T19:00:00-07:00",
+          "end": "2026-12-31T21:00:00-07:00",
+          "allDay": false,
+          "venue": "Maddie’s Wine, Whiskey and Tapas Bar",
+          "venueKey": "maddies-wine-whiskey-and-tapas-bar",
+          "city": "Meridian",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/boise-country-dancers/events/317175616/",
+          "description": "Have you heard the news?! 📣 Line em up and stomp it out EVERY Thursday!! FREE line dance lessons, good drinks, and an amazing vibe! Lessons start at 7pm! See you on the dance floor!",
+          "location": {
+            "address": "835 E Fairview Ave,, Meridian, ID, Meridian, ID"
+          },
+          "sources": [
+            {
+              "name": "meetup-boise-country-dancers",
+              "url": "https://www.meetup.com/boise-country-dancers/events/317175616/",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
         }
       ]
     },
     "meetup-boise-crafts-cardmaking-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-dbt-meetup": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-digital-marketing-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "276ae8876986",
@@ -97273,19 +96685,19 @@
       ]
     },
     "meetup-boise-evening-and-weekends-active-outdoors-community": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-games-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-girls-and-guys-having-fun-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-introverts-who-want-to-mingle": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "b484d79a17f2",
@@ -97368,27 +96780,27 @@
       ]
     },
     "meetup-boise-kafka": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-law-of-attraction": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-mid-century-homes": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-multifamily-investing": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-outdoor-gym-calisthenics-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-remote-workers-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "29d3728eac4a",
@@ -97446,27 +96858,27 @@
       ]
     },
     "meetup-boise-rhug": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-spiritual-matters-with-healer-intuitive-mark-earlix": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-stack-signal-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-stepmom-support-group-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-sufi-poetry-rumi-night-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-sukyo-mahikari": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "6cff06db8474",
@@ -97709,44 +97121,20 @@
       ]
     },
     "meetup-boise-table-top-game-design-and-development": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-walk-shoot": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-wealth-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boise-womens-singing-meetup": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "e2b2c854ef7e",
-          "title": "Boise Women's Singing Meetup",
-          "start": "2026-12-24T19:00:00-07:00",
-          "end": "2026-12-24T21:30:00-07:00",
-          "allDay": false,
-          "venue": "Boise Women's Singing Meetup",
-          "venueKey": "boise-womens-singing-meetup",
-          "city": "Boise",
-          "category": "nightlife-social",
-          "tags": [
-            "meetup"
-          ],
-          "size": "S",
-          "url": "https://www.meetup.com/boise-womens-singing-meetup/events/317710200/",
-          "description": "Just bring yourself and your voice. Try to get there a few minutes before 7 PM so we can get you set up with a guest book and a riser buddy, and so you can be placed. You will be welcomed !! Message Carol for more information.",
-          "sources": [
-            {
-              "name": "meetup-boise-womens-singing-meetup",
-              "url": "https://www.meetup.com/boise-womens-singing-meetup/events/317710200/",
-              "fetchedAt": "2026-11-07T03:22:23Z"
-            }
-          ]
-        },
         {
           "id": "cd46a121cfa4",
           "title": "Boise Women's Singing Meetup",
@@ -97918,7 +97306,7 @@
       ]
     },
     "meetup-boiseareaboardgameenthusiasts": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "783d712c894c",
@@ -98069,7 +97457,7 @@
             "board-games"
           ],
           "size": "S",
-          "url": "https://www.meetup.com/boiseareaboardgameenthusiasts/events/rnjjrsykccbrb/",
+          "url": "https://www.meetup.com/boiseareaboardgameenthusiasts/events/317952191/",
           "description": "Each Wednesday is open play Board Game night! Try out new games or bring your favorites to play in a casual, open play space.",
           "location": {
             "address": "44 E Fairview Ave, Meridian, ID, Meridian, ID"
@@ -98077,7 +97465,7 @@
           "sources": [
             {
               "name": "meetup-boiseareaboardgameenthusiasts",
-              "url": "https://www.meetup.com/boiseareaboardgameenthusiasts/events/rnjjrsykccbrb/",
+              "url": "https://www.meetup.com/boiseareaboardgameenthusiasts/events/317952191/",
               "fetchedAt": "2026-12-10T07:06:46Z"
             }
           ]
@@ -98193,7 +97581,7 @@
       ]
     },
     "meetup-boisegdg": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "bd98e7bf3c99",
@@ -98220,7 +97608,7 @@
       ]
     },
     "meetup-boiseinvestorgroup": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "e51d825280b0",
@@ -98250,7 +97638,7 @@
       ]
     },
     "meetup-boiselanguage": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "ad9972043a31",
@@ -98305,15 +97693,15 @@
       ]
     },
     "meetup-boistartupweek": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-bold-boise-travel-women": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-boranloungecoffee-meridian": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "7b87e2351bca",
@@ -98443,7 +97831,7 @@
       ]
     },
     "meetup-bsdg-meetup": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "7e0780efbc24",
@@ -98498,7 +97886,7 @@
       ]
     },
     "meetup-buddhist-philosophy-discussion-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "6043e4e685a1",
@@ -98528,15 +97916,15 @@
       ]
     },
     "meetup-cacao-kava-trauma-healing-addiction-recovery": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-caldwell-bahai-spirituality-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-caldwell-open-source-zk-proofs-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-capital-book-club": {
@@ -98544,11 +97932,11 @@
       "events": []
     },
     "meetup-capitol-mall-toastmasters": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-chakradancetreasurevalley": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "2c349b00bd51",
@@ -98796,15 +98184,15 @@
       ]
     },
     "meetup-city-of-trees-orienteering-club": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-collister-boise-pickle-ball-tennis-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-connection-collective-treasure-valley": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "5c27a358aca9",
@@ -98834,7 +98222,7 @@
       ]
     },
     "meetup-conservative-genx-connect": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "531ed889d42e",
@@ -98916,31 +98304,31 @@
       ]
     },
     "meetup-d15toastmasters-meet-up-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-dead-authors-book-club-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-diamond-house-gardening-club": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-eagle-womens-circle": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-eastwind-dads-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-encore-creators-and-music-lovers": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-explorer-chicks-of-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "bac94459e94e",
@@ -99099,35 +98487,35 @@
       ]
     },
     "meetup-floating-idaho-waterways": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-friends-of-deer-flat-national-wildlife-refuge": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-frontend-devs": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-greater-idaho-sharepoint-user-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-hard-hats-handshakes": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-harris-ranch-hiking-walking": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-idaho-artistically-creative-souls-meetup": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-idaho-hikers-backpackers": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "6ad8fd2240c1",
@@ -99223,61 +98611,36 @@
       ]
     },
     "meetup-idaho-investor-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-idaho-mt-biking-and-outdoor-adventurers": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-idaho-running-company-meetup": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-idaho-sierra-club": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-idahorealestate": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-isgci-gem-court-events": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-kartoflanie-folk-dance-ensemble": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-kuna-kung-fu": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "0b36ea85d45e",
-          "title": "Kung Fu Training",
-          "start": "2026-12-24T18:30:00-07:00",
-          "end": "2026-12-24T20:00:00-07:00",
-          "allDay": false,
-          "venue": "Kuna Kung Fu",
-          "venueKey": "kuna-kung-fu",
-          "city": "Kuna",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/kuna-kung-fu/events/317709935/",
-          "description": "While no two classes are alike, every class will have a portion devoted to foundation training, drills and exercises designed to sharpen the mind, strengthen the body, and better equip the students to maximize their body's capabilities. Beyond that a class may focus on Drills and exercises to bui...",
-          "location": {
-            "address": "173 W 4th St, suite B, Kuna, id, Kuna, id"
-          },
-          "sources": [
-            {
-              "name": "meetup-kuna-kung-fu",
-              "url": "https://www.meetup.com/kuna-kung-fu/events/317709935/",
-              "fetchedAt": "2026-12-02T07:11:45Z"
-            }
-          ]
-        },
         {
           "id": "791da7dc2c52",
           "title": "Kung Fu Training",
@@ -99502,11 +98865,36 @@
               "fetchedAt": "2026-12-23T07:04:13Z"
             }
           ]
+        },
+        {
+          "id": "0f5ae520b2ea",
+          "title": "Kung Fu Training",
+          "start": "2027-01-18T18:30:00-07:00",
+          "end": "2027-01-18T20:00:00-07:00",
+          "allDay": false,
+          "venue": "Kuna Kung Fu",
+          "venueKey": "kuna-kung-fu",
+          "city": "Kuna",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/kuna-kung-fu/events/nszdxrykccbxb/",
+          "description": "While no two classes are alike, every class will have a portion devoted to foundation training, drills and exercises designed to sharpen the mind, strengthen the body, and better equip the students to maximize their body's capabilities. Beyond that a class may focus on Drills and exercises to bui...",
+          "location": {
+            "address": "173 W 4th St, suite B, Kuna, id, Kuna, id"
+          },
+          "sources": [
+            {
+              "name": "meetup-kuna-kung-fu",
+              "url": "https://www.meetup.com/kuna-kung-fu/events/nszdxrykccbxb/",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
         }
       ]
     },
     "meetup-kuna-tai-chi-in-the-park": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "128355cf495e",
@@ -99755,23 +99143,23 @@
       ]
     },
     "meetup-let-s-dance-treasure-valley": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-lifewithoutlimitsworkshop": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-meetup-group-bdewhjkn": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-meetup-group-djtnhrmk": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-meetup-group-euuctjxg": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "eab488fac6ca",
@@ -99826,11 +99214,11 @@
       ]
     },
     "meetup-meetup-group-gojlqrtq": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-meetup-group-nnrwazoo": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "b7c9c5dba9d1",
@@ -99880,7 +99268,7 @@
       ]
     },
     "meetup-meetup-group-nsdbawui": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "afb373b031b0",
@@ -100141,19 +99529,19 @@
       ]
     },
     "meetup-meetup-group-wqalhnyu": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-meetup-group-zqmonsnf": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-meridian-critique-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-meridian-gems-enjoying-adventures-after-50": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "917bcd988070",
@@ -100236,15 +99624,15 @@
       ]
     },
     "meetup-meridian-gravity-falls-larp-meetup": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-meridian-library-district": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-meridian-sociale-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "21ca46c2f919",
@@ -100349,15 +99737,15 @@
       ]
     },
     "meetup-moms-who-run-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-monday-happy-hour": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-nampa-board-games-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "57502ae6e933",
@@ -100632,11 +100020,11 @@
       ]
     },
     "meetup-nampa-caldwell-board-game-meetup": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-nampa-climate-change-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "98df1f31a0f5",
@@ -100663,15 +100051,15 @@
       ]
     },
     "meetup-nampa-creating-community-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-nampa-peace-love-harmony": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-nampa-spiritual-guidance-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "9665415bbbb9",
@@ -100701,11 +100089,11 @@
       ]
     },
     "meetup-nampa-valley-plant-powered-support-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-nature-act-nature-journaling-workshops": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "7399c6111d8e",
@@ -100757,11 +100145,11 @@
       ]
     },
     "meetup-network-after-work-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-neurodivergence-book-club": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "d339efcc75ff",
@@ -100788,11 +100176,11 @@
       ]
     },
     "meetup-owasp-boise-chapter": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-pawnsandpintsboise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "fe2c72a3f152",
@@ -100931,7 +100319,7 @@
           "category": "nightlife-social",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/pawnsandpintsboise/events/wsjzwtykccbrb/",
+          "url": "https://www.meetup.com/pawnsandpintsboise/events/317951625/",
           "description": "We're heading to our new location at The Reef. Come join us for an awesome downtown atmosphere and a cool new venue. Boards and clocks are provided. All skill levels welcome and encouraged!",
           "location": {
             "address": "105 S 6th, Boise, ID, Boise, ID"
@@ -100939,7 +100327,7 @@
           "sources": [
             {
               "name": "meetup-pawnsandpintsboise",
-              "url": "https://www.meetup.com/pawnsandpintsboise/events/wsjzwtykccbrb/",
+              "url": "https://www.meetup.com/pawnsandpintsboise/events/317951625/",
               "fetchedAt": "2026-12-10T07:06:46Z"
             }
           ]
@@ -101047,30 +100435,8 @@
       ]
     },
     "meetup-playyourcourt-boise-tennis": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "b3b6c6b1fedc",
-          "title": "Fun & easy way to play more tennis (please read event description for details)",
-          "start": "2026-12-24T19:00:00-07:00",
-          "end": "2026-12-24T21:00:00-07:00",
-          "allDay": false,
-          "venue": "PlayYourCourt Boise Tennis",
-          "venueKey": "playyourcourt-boise-tennis",
-          "city": "Boise",
-          "category": "nightlife-social",
-          "tags": [],
-          "size": "S",
-          "url": "https://www.meetup.com/playyourcourt-boise-tennis/events/317710156/",
-          "description": "We’re still working to get more people into these Meetups, but our goal is to give PlayYourCourt members a few social tennis outings each week in addition to your practice sessions and Challenge League matches. These Meetups are co-ed, super laid back, and all skill levels are welcome. Post your...",
-          "sources": [
-            {
-              "name": "meetup-playyourcourt-boise-tennis",
-              "url": "https://www.meetup.com/playyourcourt-boise-tennis/events/317710156/",
-              "fetchedAt": "2026-12-02T07:11:45Z"
-            }
-          ]
-        },
         {
           "id": "dae3d56cb64f",
           "title": "Fun & easy way to play more tennis (please read event description for details)",
@@ -101268,11 +100634,33 @@
               "fetchedAt": "2026-12-23T07:04:13Z"
             }
           ]
+        },
+        {
+          "id": "321a8535e1c2",
+          "title": "Fun & easy way to play more tennis (please read event description for details)",
+          "start": "2027-01-16T19:00:00-07:00",
+          "end": "2027-01-16T21:00:00-07:00",
+          "allDay": false,
+          "venue": "PlayYourCourt Boise Tennis",
+          "venueKey": "playyourcourt-boise-tennis",
+          "city": "Boise",
+          "category": "nightlife-social",
+          "tags": [],
+          "size": "S",
+          "url": "https://www.meetup.com/playyourcourt-boise-tennis/events/kvmxrqykccbvb/",
+          "description": "We’re still working to get more people into these Meetups, but our goal is to give PlayYourCourt members a few social tennis outings each week in addition to your practice sessions and Challenge League matches. These Meetups are co-ed, super laid back, and all skill levels are welcome. Post your...",
+          "sources": [
+            {
+              "name": "meetup-playyourcourt-boise-tennis",
+              "url": "https://www.meetup.com/playyourcourt-boise-tennis/events/kvmxrqykccbvb/",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
         }
       ]
     },
     "meetup-plug-in-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "571c0170807b",
@@ -101377,11 +100765,11 @@
       ]
     },
     "meetup-positive-mind-healthy-body": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-practical-magic-society-a-creative-social-club-for-women": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "6d3f8201e6b5",
@@ -101436,11 +100824,11 @@
       ]
     },
     "meetup-propertydealnetwork": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-recoverydharmaboise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "4c0e75a5b073",
@@ -101695,47 +101083,47 @@
       ]
     },
     "meetup-romantasy-fantasy-book-club": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-rotator-cuff-surgery-support-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-sheworks-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-shutupandwriteboiseid": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-singles-mixers-by-matchmaking-mavens": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-spiral-dynamics-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-start-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-strive-networking": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-sweetgrass-society": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-tell-me-your-dreams-meetup-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-the-dandelion-journals-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "a31c103d8b6d",
@@ -101762,7 +101150,7 @@
       ]
     },
     "meetup-the-fun-seekers-connection": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "35a21299e70b",
@@ -101872,79 +101260,79 @@
       ]
     },
     "meetup-the-liberation-project": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-the-liberation-project-ex-mormon-community": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-thechildrenofgaia-dionysus": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-treasure-valley-couples-dining-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-treasure-valley-gamers-guild": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-treasure-valley-makers": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-treasure-valley-music-meditation": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-treasure-valley-musicians-aspiring-artist": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-treasure-valley-needle-arts-meetup": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-treasure-valley-polyamory": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-treasure-valley-tech-community": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-treasurevalleywp": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-tv-chapter-nonfiction-authors-association": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-tvpnetwork": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-uxdx-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-virtual-worldwide-and-treasure-valley-fiber-arts-meetup": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-volunteers-beers-and-cheers": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-walk-for-the-world-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-waypoint-a-meditative-service-for-pilgrims": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "cc77e9c9c84e",
@@ -102008,12 +101396,15 @@
           "category": "nightlife-social",
           "tags": [],
           "size": "S",
-          "url": "https://www.meetup.com/waypoint-a-meditative-service-for-pilgrims/events/pxvqztykccbrb/",
+          "url": "https://www.meetup.com/waypoint-a-meditative-service-for-pilgrims/events/317951811/",
           "description": "Join us at Waypoint, a meditative service for seekers of all traditions. Waypoint is a meditative service of music, prayer and silence. We gather in a candlelit chapel and begin with a sung call to prayer. A passage from a spiritual text is read and a few very brief remarks about the passage are...",
+          "location": {
+            "address": "717 North 11th Street, Boise, ID, Boise, ID"
+          },
           "sources": [
             {
               "name": "meetup-waypoint-a-meditative-service-for-pilgrims",
-              "url": "https://www.meetup.com/waypoint-a-meditative-service-for-pilgrims/events/pxvqztykccbrb/",
+              "url": "https://www.meetup.com/waypoint-a-meditative-service-for-pilgrims/events/317951811/",
               "fetchedAt": "2026-11-07T03:22:23Z"
             }
           ]
@@ -102165,11 +101556,11 @@
       ]
     },
     "meetup-west-boise-intro-to-the-christian-faith-discussion-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-west-idaho-collective": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "d3eaa6e807e5",
@@ -102199,7 +101590,7 @@
       ]
     },
     "meetup-whole-food-plant-based-for-life-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "ee793c62ebf7",
@@ -102252,11 +101643,11 @@
       ]
     },
     "meetup-writers-bloc-meridian": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "meetup-y12sr-45-min-12-step-meeting-with-45-min-yoga-practices": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "ed71c530ee70",
@@ -102311,7 +101702,7 @@
       ]
     },
     "meridian-speedway": {
-      "fetchedAt": "2026-12-24T07:00:21Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "a4d58528afc8",
@@ -102356,11 +101747,11 @@
       ]
     },
     "middleton-chamber": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "middleton-public-library": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "f161060d0687",
@@ -103488,92 +102879,8 @@
       ]
     },
     "mike-brown-group": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "72fca4fd3285",
-          "title": "It’s A Wonderful Life 80th Anniversary",
-          "start": "2026-12-23T18:00:00-07:00",
-          "end": "2026-12-23T21:00:00-07:00",
-          "allDay": false,
-          "venue": "The Egyptian Theatre",
-          "venueKey": "the-egyptian-theatre",
-          "city": "Boise",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "costTier": "$",
-          "url": "https://www.mikebrowngroup.com/event/its-a-wonderful-life-80th-anniversary-3/",
-          "description": "The Egyptian Theatre in Boise celebrates the 80th anniversary of It’s A Wonderful Life with a screening on Wednesday, December 23, 2026, at 6 PM. Frank Capra’s 1946 classic is one of three anniversary screenings at the theatre this week.",
-          "location": {
-            "address": "700 W. Main St., Boise, ID 83702"
-          },
-          "sources": [
-            {
-              "name": "mike-brown-group",
-              "url": "https://www.mikebrowngroup.com/event/its-a-wonderful-life-80th-anniversary-3/",
-              "fetchedAt": "2026-11-17T07:05:02Z"
-            }
-          ]
-        },
-        {
-          "id": "6f062f3d7c1a",
-          "title": "Die Hard (1988)",
-          "start": "2026-12-23T21:00:00-07:00",
-          "end": "2026-12-23T23:00:00-07:00",
-          "allDay": false,
-          "venue": "The Egyptian Theatre",
-          "venueKey": "the-egyptian-theatre",
-          "city": "Boise",
-          "category": "music",
-          "tags": [
-            "concert"
-          ],
-          "size": "M",
-          "costTier": "$",
-          "url": "https://www.mikebrowngroup.com/event/die-hard-1988/",
-          "description": "The Egyptian Theatre in Boise screens Die Hard (1988) on Wednesday, December 23, 2026, at 9 PM. The action classic is set during a Christmas Eve office party.",
-          "location": {
-            "address": "700 W. Main St., Boise, ID 83702"
-          },
-          "sources": [
-            {
-              "name": "mike-brown-group",
-              "url": "https://www.mikebrowngroup.com/event/die-hard-1988/",
-              "fetchedAt": "2026-11-17T07:05:02Z"
-            }
-          ]
-        },
-        {
-          "id": "55f10f230112",
-          "title": "The Nativity Story (2006)",
-          "start": "2026-12-24T14:30:00-07:00",
-          "end": "2026-12-24T16:30:00-07:00",
-          "allDay": false,
-          "venue": "The Egyptian Theatre",
-          "venueKey": "the-egyptian-theatre",
-          "city": "Boise",
-          "category": "community-civic",
-          "tags": [
-            "family-friendly"
-          ],
-          "size": "M",
-          "costTier": "$",
-          "url": "https://www.mikebrowngroup.com/event/the-nativity-story-2006/",
-          "description": "The Egyptian Theatre in Boise screens The Nativity Story (2006) on Christmas Eve, Thursday, December 24, 2026, at 2:30 PM. The film follows Mary and Joseph’s journey to Bethlehem.",
-          "location": {
-            "address": "700 W. Main St., Boise, ID 83702"
-          },
-          "sources": [
-            {
-              "name": "mike-brown-group",
-              "url": "https://www.mikebrowngroup.com/event/the-nativity-story-2006/",
-              "fetchedAt": "2026-11-17T07:05:02Z"
-            }
-          ]
-        },
         {
           "id": "8bbf6d168bfd",
           "title": "Afrosonics: New Year Blastoff! with Mungo",
@@ -106624,7 +105931,7 @@
       ]
     },
     "morrison-center": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "fd405cb4d8ce",
@@ -108811,7 +108118,7 @@
       ]
     },
     "mountain-home-chamber": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "d2193b3f888f",
@@ -108838,80 +108145,8 @@
       ]
     },
     "mountain-home-library": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "fe7dfe237afc",
-          "title": "Bilingual Storytime",
-          "start": "2026-11-24T10:30:00-07:00",
-          "end": "2026-11-24T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Mountain Home Public Library",
-          "venueKey": "mountain-home-public-library",
-          "city": "Mountain Home",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://mhlibrary.libcal.com/event/17221037",
-          "description": "Join us every Tuesday at 10:30 am for Bilingual Storytime in the youth services area of the library! Come and enjoy stories, rhymes, and songs in English and Spanish. This program is designed for toddlers and preschool children accompanied by a parent/caregiver.",
-          "sources": [
-            {
-              "name": "mountain-home-library",
-              "url": "https://mhlibrary.libcal.com/event/17221037",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "2d2f84d65a1b",
-          "title": "Storytime Club",
-          "start": "2026-11-24T11:00:00-07:00",
-          "end": "2026-11-24T12:00:00-07:00",
-          "allDay": false,
-          "venue": "Mountain Home Public Library",
-          "venueKey": "mountain-home-public-library",
-          "city": "Mountain Home",
-          "category": "learning-business",
-          "tags": [
-            "kids",
-            "library-program"
-          ],
-          "size": "S",
-          "url": "https://mhlibrary.libcal.com/event/17221059",
-          "description": "Join us every Tuesday at 11:00 am for Storytime Club in the youth services area of the library! Storytime Club is great stories, fun activities, and an added STEAM component that will explore, science, technology, engineering, art, and math concepts. This program is designed for toddlers and pres...",
-          "sources": [
-            {
-              "name": "mountain-home-library",
-              "url": "https://mhlibrary.libcal.com/event/17221059",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "37965c8efaed",
-          "title": "Memory Cafe",
-          "start": "2026-11-24T13:00:00-07:00",
-          "end": "2026-11-24T14:30:00-07:00",
-          "allDay": false,
-          "venue": "Mountain Home Public Library",
-          "venueKey": "mountain-home-public-library",
-          "city": "Mountain Home",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://mhlibrary.libcal.com/event/15877906",
-          "description": "Have You Heard About Memory Café? A place where family caregivers and their loved one with memory loss can get together in a safe, supportive, and engaging environment. OFFERED AT NO COST! The Memory Café Encourages Friendship and Acceptance! The Memory Café is a time to enjoy activities with you...",
-          "sources": [
-            {
-              "name": "mountain-home-library",
-              "url": "https://mhlibrary.libcal.com/event/15877906",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
         {
           "id": "1d2f7307ea7e",
           "title": "Chess Club",
@@ -115864,29 +115099,8 @@
       ]
     },
     "nampa-first-church": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "5ec2d4fc2fac",
-          "title": "Christmas Eve Service",
-          "start": "2026-12-24T18:00:00-07:00",
-          "end": "2026-12-24T19:00:00-07:00",
-          "allDay": false,
-          "venue": "Nampa First Church of the Nazarene",
-          "venueKey": "nampa-first-church-of-the-nazarene",
-          "city": "Nampa",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://nampafirst.org/event/christmas-eve-service/",
-          "sources": [
-            {
-              "name": "nampa-first-church",
-              "url": "https://nampafirst.org/event/christmas-eve-service/",
-              "fetchedAt": "2026-12-08T07:04:04Z"
-            }
-          ]
-        },
         {
           "id": "2cb50abd8dc6",
           "title": "Wednesday Night Community Dinner",
@@ -116526,74 +115740,8 @@
       ]
     },
     "nampa-public-library": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "38a4fb2fed59",
-          "title": "Fit and Fall Proof",
-          "start": "2026-11-24T10:15:00-07:00",
-          "end": "2026-11-24T11:00:00-07:00",
-          "allDay": false,
-          "venue": "Nampa Public Library",
-          "venueKey": "nampa-public-library",
-          "city": "Nampa",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://nampalibrary.libcal.com/event/13558539",
-          "description": "™ is designed to help senior citizens prevent injuries and the subsequent loss of independence. Class participants learn simple exercises to increase strength, balance, and endurance, which can help prevent the accidental falls and tripping sometimes associated with age.",
-          "sources": [
-            {
-              "name": "nampa-public-library",
-              "url": "https://nampalibrary.libcal.com/event/13558539",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "5acd7628fbc4",
-          "title": "Crochet & Knit with Us!",
-          "start": "2026-11-24T13:00:00-07:00",
-          "end": "2026-11-24T15:30:00-07:00",
-          "allDay": false,
-          "venue": "Nampa Public Library",
-          "venueKey": "nampa-public-library",
-          "city": "Nampa",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://nampalibrary.libcal.com/event/16175784",
-          "description": "Crochet & knit with us every 2nd & 4th Tuesday of the month! This class is open to ages 12 and up. Participants should bring #4 worsted yarn, knitting needles (size 8 or 9 and/or crochet hooks size G or H). Beginners thru advanced welcome. Instruction provided!",
-          "sources": [
-            {
-              "name": "nampa-public-library",
-              "url": "https://nampalibrary.libcal.com/event/16175784",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
-        {
-          "id": "fe65b98ab371",
-          "title": "Origami Hangout",
-          "start": "2026-11-24T16:00:00-07:00",
-          "end": "2026-11-24T17:00:00-07:00",
-          "allDay": false,
-          "venue": "Nampa Public Library",
-          "venueKey": "nampa-public-library",
-          "city": "Nampa",
-          "category": "learning-business",
-          "tags": [],
-          "size": "S",
-          "url": "https://nampalibrary.libcal.com/event/17260992",
-          "description": "Come join us in the Japanese art of Origami! At the start of the program there will be a beginner introduction to Origami basics. Origami paper and diagrams will be available to fold whatever you like! Ages 10 and up",
-          "sources": [
-            {
-              "name": "nampa-public-library",
-              "url": "https://nampalibrary.libcal.com/event/17260992",
-              "fetchedAt": "2026-11-06T19:12:30Z"
-            }
-          ]
-        },
         {
           "id": "8bb64e0db7fc",
           "title": "Family Baby & Toddler Play",
@@ -128137,11 +127285,80 @@
               "fetchedAt": "2026-12-24T07:00:21Z"
             }
           ]
+        },
+        {
+          "id": "f590bc2d260a",
+          "title": "Preschool Storytime",
+          "start": "2027-07-12T10:15:00-06:00",
+          "end": "2027-07-12T10:45:00-06:00",
+          "allDay": false,
+          "venue": "Nampa Public Library",
+          "venueKey": "nampa-public-library",
+          "city": "Nampa",
+          "category": "learning-business",
+          "tags": [
+            "kids",
+            "library-program"
+          ],
+          "size": "S",
+          "url": "https://nampalibrary.libcal.com/event/18323997",
+          "description": "Join us in the children's area for Preschool Storytime to explore Kindergarten readiness skills! Geared for children ages 3-5 and their caregivers; featuring stories, songs, fingerplays, and rhymes.",
+          "sources": [
+            {
+              "name": "nampa-public-library",
+              "url": "https://nampalibrary.libcal.com/event/18323997",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "fa6c7ea5912c",
+          "title": "Memory Cafe : Social Gathering for Caregivers and Their Loved Ones",
+          "start": "2027-07-12T13:00:00-06:00",
+          "end": "2027-07-12T14:30:00-06:00",
+          "allDay": false,
+          "venue": "Nampa Public Library",
+          "venueKey": "nampa-public-library",
+          "city": "Nampa",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nampalibrary.libcal.com/event/18279836",
+          "description": "Memory Café is a place where family caregivers and their loved one with memory loss can get together in a safe and engaging environment. Come socialize, enjoy activities, share stories, learn from monthly topics, and build resources for changing needs. Join us the 2nd Monday of each month. Know t...",
+          "sources": [
+            {
+              "name": "nampa-public-library",
+              "url": "https://nampalibrary.libcal.com/event/18279836",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
+        },
+        {
+          "id": "0d8c8bca2a3d",
+          "title": "Fit and Fall Proof",
+          "start": "2027-07-13T10:15:00-06:00",
+          "end": "2027-07-13T11:00:00-06:00",
+          "allDay": false,
+          "venue": "Nampa Public Library",
+          "venueKey": "nampa-public-library",
+          "city": "Nampa",
+          "category": "learning-business",
+          "tags": [],
+          "size": "S",
+          "url": "https://nampalibrary.libcal.com/event/13558607",
+          "description": "™ is designed to help senior citizens prevent injuries and the subsequent loss of independence. Class participants learn simple exercises to increase strength, balance, and endurance, which can help prevent the accidental falls and tripping sometimes associated with age.",
+          "sources": [
+            {
+              "name": "nampa-public-library",
+              "url": "https://nampalibrary.libcal.com/event/13558607",
+              "fetchedAt": "2026-12-25T07:00:17Z"
+            }
+          ]
         }
       ]
     },
     "neurolux": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "1f40297f76ff",
@@ -128652,7 +127869,7 @@
       ]
     },
     "ninth-st-parallel": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "c8bff73d978d",
@@ -128947,7 +128164,7 @@
       ]
     },
     "nnu-athletics": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "77be45186f77",
@@ -130847,7 +130064,7 @@
       ]
     },
     "nnu-events": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "3c68db83e2b7",
@@ -130923,7 +130140,7 @@
       ]
     },
     "on-the-water-estate-sales": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "18138354c77c",
@@ -130971,15 +130188,15 @@
       ]
     },
     "owyhee-county": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "payette-chamber": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "payette-public-library": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "edbce04d1ca1",
@@ -132032,7 +131249,7 @@
       ]
     },
     "race-to-robie-creek": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "41bf5ba6dc5d",
@@ -132058,7 +131275,7 @@
       ]
     },
     "recycled-minds": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "7a0cd02368d8",
@@ -132195,7 +131412,7 @@
       ]
     },
     "reuseum": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "d43cc808aa10",
@@ -132373,11 +131590,11 @@
       ]
     },
     "revolution-concert-house": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "riverside-hotel": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "88eb58995ba6",
@@ -134422,11 +133639,11 @@
       ]
     },
     "salmon-river-chamber": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "shrine-social-club": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "091db233db0f",
@@ -136343,7 +135560,7 @@
       ]
     },
     "signal-american": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "2352778a92a8",
@@ -136430,76 +135647,8 @@
       ]
     },
     "star-chamber": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "ae9ba3ad9023",
-          "title": "Adults NoGi",
-          "start": "2026-12-23T18:30:00-07:00",
-          "end": "2026-12-24T20:00:00-07:00",
-          "allDay": false,
-          "venue": "West Idaho Brazilian Jiu-Jitsu",
-          "venueKey": "west-idaho-brazilian-jiu-jitsu",
-          "city": "Star",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://staridahochamber.com/events/details/adults-nogi-west-idaho-brazilian-jiu-jitsu-12-23-2026-4623",
-          "description": "Adults NoGi taught by Coach Nik. Every Wednesday 6:30pm. Stop in for a free trial class! Class schedule available on our website westidahobjj.com",
-          "sources": [
-            {
-              "name": "star-chamber",
-              "url": "https://staridahochamber.com/events/details/adults-nogi-west-idaho-brazilian-jiu-jitsu-12-23-2026-4623",
-              "fetchedAt": "2026-11-10T04:59:00Z"
-            }
-          ]
-        },
-        {
-          "id": "ec70a5d9b41d",
-          "title": "Homeschool PE",
-          "start": "2026-12-24T09:00:00-07:00",
-          "end": "2026-12-24T10:00:00-07:00",
-          "allDay": false,
-          "venue": "Star Chamber of Commerce",
-          "venueKey": "star-chamber",
-          "city": "Star",
-          "category": "community-civic",
-          "tags": [
-            "kids"
-          ],
-          "size": "S",
-          "url": "https://staridahochamber.com/events/details/homeschool-pe-12-24-2026-3988",
-          "description": "A homeschool PE class with a heavy focus on teamwork and active play. Students will be introduced to youth sports as well as the basics of general health and fitness. To Register go to: https://www.hisawyer.com/star-idaho/schedules/widget_calendar Hello Participants! As a reminder, you will NO LO...",
-          "sources": [
-            {
-              "name": "star-chamber",
-              "url": "https://staridahochamber.com/events/details/homeschool-pe-12-24-2026-3988",
-              "fetchedAt": "2026-11-08T23:01:49Z"
-            }
-          ]
-        },
-        {
-          "id": "af67ce2b8484",
-          "title": "The Dirt on Gardening",
-          "start": "2026-12-24T18:30:00-07:00",
-          "end": "2026-12-24T20:00:00-07:00",
-          "allDay": false,
-          "venue": "Star Library",
-          "venueKey": "star-library",
-          "city": "Star",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://staridahochamber.com/events/details/the-dirt-on-gardening-star-library-12-24-2026-1378",
-          "description": "Topics range from Veggie Gardens, Composting, Canning and much more! Check out the Star Library Calendar for more information https://adalib.org/whats-happening-at-the-library/",
-          "sources": [
-            {
-              "name": "star-chamber",
-              "url": "https://staridahochamber.com/events/details/the-dirt-on-gardening-star-library-12-24-2026-1378",
-              "fetchedAt": "2026-11-08T23:01:49Z"
-            }
-          ]
-        },
         {
           "id": "375a7de89889",
           "title": "Karoake Friday",
@@ -144867,11 +144016,11 @@
       ]
     },
     "ste-chapelle-winery": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "surels-place": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "2d10c50b3888",
@@ -144904,11 +144053,11 @@
       ]
     },
     "swimba": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     },
     "tamarack-resort": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "f9970d14a181",
@@ -145533,30 +144682,8 @@
       ]
     },
     "telaya-wine": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "ad8ad2fa723d",
-          "title": "Christmas Eve Special Tasting Room Hours",
-          "start": "2026-12-24T11:00:00-07:00",
-          "end": "2026-12-24T15:00:00-07:00",
-          "allDay": false,
-          "venue": "Telaya Wine Co.",
-          "venueKey": "telaya-wine-co",
-          "city": "Garden City",
-          "category": "food-drink",
-          "tags": [],
-          "size": "S",
-          "url": "https://telayawine.com/event/christmas-eve-special-tasting-room-hours/",
-          "description": "Telaya will be open on Christmas Eve from 11am-3pm. Happy Holidays!",
-          "sources": [
-            {
-              "name": "telaya-wine",
-              "url": "https://telayawine.com/event/christmas-eve-special-tasting-room-hours/",
-              "fetchedAt": "2026-11-28T07:04:17Z"
-            }
-          ]
-        },
         {
           "id": "36d669d6e282",
           "title": "Telaya Tasting Room Closed for Christmas",
@@ -145858,7 +144985,7 @@
       ]
     },
     "ten-mile-christian-church": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "41e08429d063",
@@ -145905,7 +145032,7 @@
       ]
     },
     "the-cabin": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "9bca0d9fda2d",
@@ -146465,7 +145592,7 @@
       ]
     },
     "ticketmaster-metro": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "1f40297f76ff",
@@ -149920,7 +149047,7 @@
       ]
     },
     "trica-maypole-market": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "1a267a530d56",
@@ -149945,7 +149072,7 @@
       ]
     },
     "trica-north-end-bingo": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "76b4128366cf",
@@ -149973,7 +149100,7 @@
       ]
     },
     "village-at-meridian": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "570c26850647",
@@ -150116,7 +149243,7 @@
       ]
     },
     "visit-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "4e0bfb19d83d",
@@ -150391,74 +149518,8 @@
       ]
     },
     "visit-mccall": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
-        {
-          "id": "c3326b268a44",
-          "title": "Santa Storytime",
-          "start": "2026-12-24T10:30:00-07:00",
-          "allDay": false,
-          "venue": "McCall Public Library",
-          "venueKey": "mccall-public-library",
-          "city": "Valley County",
-          "category": "holiday-seasonal",
-          "tags": [
-            "library-program",
-            "santa"
-          ],
-          "size": "S",
-          "url": "https://visitmccall.org/event/santa-storytime/",
-          "description": "Santa Claus will be joining us for a special Christmas Eve story time! Bring your cameras for photos with the big man after the holiday songs and stories.",
-          "sources": [
-            {
-              "name": "visit-mccall",
-              "url": "https://visitmccall.org/event/santa-storytime/",
-              "fetchedAt": "2026-12-24T22:55:19Z"
-            }
-          ]
-        },
-        {
-          "id": "1c8585d09698",
-          "title": "Christmas Eve Service at McCall Community Church",
-          "start": "2026-12-24T17:00:00-07:00",
-          "allDay": false,
-          "venue": "McCall area",
-          "venueKey": "mccall-area",
-          "city": "Valley County",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://visitmccall.org/event/christmas-eve-service-at-mccall-community-church/",
-          "description": "There will be two services with music, a message from Pastor Bryan, and a children’s story with a candelit portion toward the end.",
-          "sources": [
-            {
-              "name": "visit-mccall",
-              "url": "https://visitmccall.org/event/christmas-eve-service-at-mccall-community-church/",
-              "fetchedAt": "2026-12-05T07:04:10Z"
-            }
-          ]
-        },
-        {
-          "id": "7d096f442c6c",
-          "title": "Christmas Eve Service at McCall Communtiy Church",
-          "start": "2026-12-24T19:00:00-07:00",
-          "allDay": false,
-          "venue": "McCall area",
-          "venueKey": "mccall-area",
-          "city": "Valley County",
-          "category": "community-civic",
-          "tags": [],
-          "size": "S",
-          "url": "https://visitmccall.org/event/christmas-eve-service-at-mccall-communtiy-church/",
-          "description": "There will be two services with music, a message from Pastor Bryan, and a children’s story with a candelit portion toward the end.",
-          "sources": [
-            {
-              "name": "visit-mccall",
-              "url": "https://visitmccall.org/event/christmas-eve-service-at-mccall-communtiy-church/",
-              "fetchedAt": "2026-12-05T07:04:10Z"
-            }
-          ]
-        },
         {
           "id": "eb9543630678",
           "title": "Art Sale @ Gallery 55",
@@ -150862,7 +149923,7 @@
       ]
     },
     "vividseats-boise": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "86c6ff9d2d84",
@@ -157844,7 +156905,7 @@
       ]
     },
     "voodoo-cellar": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "c36f5bba0adb",
@@ -157977,7 +157038,7 @@
       ]
     },
     "warhawk-air-museum": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "7fbdbb4151d6",
@@ -158543,7 +157604,7 @@
       ]
     },
     "weiser-river-trail": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": [
         {
           "id": "f18c1016874a",
@@ -158628,7 +157689,7 @@
       ]
     },
     "western-idaho-fair": {
-      "fetchedAt": "2026-12-24T22:55:19Z",
+      "fetchedAt": "2026-12-25T07:00:17Z",
       "events": []
     }
   }
