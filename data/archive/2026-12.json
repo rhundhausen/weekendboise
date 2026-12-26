@@ -50049,6 +50049,29 @@
     ]
   },
   {
+    "id": "1a87d3928cd9",
+    "title": "Breakfast With Santa",
+    "start": "2026-12-23T08:00:00-07:00",
+    "end": "2026-12-25T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Tamarack Resort",
+    "venueKey": "tamarack-resort",
+    "city": "Valley County",
+    "category": "holiday-seasonal",
+    "tags": [
+      "santa"
+    ],
+    "size": "M",
+    "url": "https://tamarackidaho.com/events/breakfast-with-santa-2",
+    "sources": [
+      {
+        "name": "tamarack-resort",
+        "url": "https://tamarackidaho.com/events/breakfast-with-santa-2",
+        "fetchedAt": "2026-11-08T23:01:49Z"
+      }
+    ]
+  },
+  {
     "id": "ac7b261a7567",
     "title": "Kids’ Winter Art Camp: ALL AGLOW Pick Your Fav",
     "start": "2026-12-23T09:00:00-07:00",
@@ -52109,6 +52132,27 @@
     ]
   },
   {
+    "id": "1a65013e686a",
+    "title": "Christmas Dinner at The Reserve",
+    "start": "2026-12-24T14:00:00-07:00",
+    "end": "2026-12-25T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Tamarack Resort",
+    "venueKey": "tamarack-resort",
+    "city": "Valley County",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://tamarackidaho.com/events/christmas-dinner-at-the-reserve-2",
+    "sources": [
+      {
+        "name": "tamarack-resort",
+        "url": "https://tamarackidaho.com/events/christmas-dinner-at-the-reserve-2",
+        "fetchedAt": "2026-11-14T07:04:21Z"
+      }
+    ]
+  },
+  {
     "id": "55f10f230112",
     "title": "The Nativity Story (2006)",
     "start": "2026-12-24T14:30:00-07:00",
@@ -52757,6 +52801,564 @@
         "name": "meetup-boise-womens-singing-meetup",
         "url": "https://www.meetup.com/boise-womens-singing-meetup/events/317710200/",
         "fetchedAt": "2026-11-07T03:22:23Z"
+      }
+    ]
+  },
+  {
+    "id": "091db233db0f",
+    "title": "Closed for the Holiday",
+    "start": "2026-12-25",
+    "allDay": true,
+    "venue": "Shrine Social Club",
+    "venueKey": "shrine-social-club",
+    "city": "Boise",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://shrinesocialclub.com/shows/",
+    "sources": [
+      {
+        "name": "shrine-social-club",
+        "url": "https://shrinesocialclub.com/shows/",
+        "fetchedAt": "2026-12-23T07:04:13Z"
+      }
+    ]
+  },
+  {
+    "id": "36d669d6e282",
+    "title": "Telaya Tasting Room Closed for Christmas",
+    "start": "2026-12-25",
+    "allDay": true,
+    "venue": "Telaya Wine Co.",
+    "venueKey": "telaya-wine-co",
+    "city": "Garden City",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://telayawine.com/event/telaya-tasting-room-closed-for-christmas/",
+    "description": "Telaya’s Tasting Room will be closed for Christmas! Happy Holidays!",
+    "sources": [
+      {
+        "name": "telaya-wine",
+        "url": "https://telayawine.com/event/telaya-tasting-room-closed-for-christmas/",
+        "fetchedAt": "2026-11-28T07:04:17Z"
+      }
+    ]
+  },
+  {
+    "id": "9c2aa9efe889",
+    "title": "Light Up Cascade",
+    "start": "2026-12-25",
+    "allDay": true,
+    "venue": "Cascade",
+    "venueKey": "cascade",
+    "city": "Valley County",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://cascadechamber.com/events/",
+    "sources": [
+      {
+        "name": "cascade-chamber",
+        "url": "https://cascadechamber.com/events/",
+        "fetchedAt": "2026-12-02T07:11:45Z"
+      }
+    ]
+  },
+  {
+    "id": "b9f2da0da61b",
+    "title": "Library Closed",
+    "start": "2026-12-25",
+    "allDay": true,
+    "venue": "Kuna Library",
+    "venueKey": "kuna-library",
+    "city": "Kuna",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://kunalibrary.libcal.com/event/18087204",
+    "description": "The library is closed December 24 & 25, 2026 for the Christmas Holiday. Regular hours resume on Saturday, December 26, 2026. Library hours Monday and Friday, 9:30 am - 6:00 pm Tuesday, Wednesday and Thursday, 9:30 am - 8:00 pm Saturday, 10:30 am - 3:00 pm Sunday, closed",
+    "sources": [
+      {
+        "name": "kuna-library",
+        "url": "https://kunalibrary.libcal.com/event/18087204",
+        "fetchedAt": "2026-11-24T07:04:19Z"
+      }
+    ]
+  },
+  {
+    "id": "c0814605f425",
+    "title": "Holiday Closure: Christmas Day",
+    "start": "2026-12-25",
+    "allDay": true,
+    "venue": "Boise Public Library",
+    "venueKey": "boise-public-library",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://boisepubliclibrary.libcal.com/event/16172870",
+    "description": "All Boise Public Library locations will be closed for the Christmas Day holiday.",
+    "sources": [
+      {
+        "name": "boise-public-library",
+        "url": "https://boisepubliclibrary.libcal.com/event/16172870",
+        "fetchedAt": "2026-11-24T07:04:19Z"
+      }
+    ]
+  },
+  {
+    "id": "e41391499720",
+    "title": "CLOSED - Christmas Day",
+    "start": "2026-12-25",
+    "allDay": true,
+    "venue": "Nampa Public Library",
+    "venueKey": "nampa-public-library",
+    "city": "Nampa",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://nampalibrary.libcal.com/event/9978956",
+    "sources": [
+      {
+        "name": "nampa-public-library",
+        "url": "https://nampalibrary.libcal.com/event/9978956",
+        "fetchedAt": "2026-11-04T06:01:16Z"
+      }
+    ]
+  },
+  {
+    "id": "870cf62527e2",
+    "title": "Santa Skis For Free",
+    "start": "2026-12-25T09:00:00-07:00",
+    "end": "2026-12-25T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Tamarack Resort",
+    "venueKey": "tamarack-resort",
+    "city": "Valley County",
+    "category": "holiday-seasonal",
+    "tags": [
+      "santa"
+    ],
+    "size": "M",
+    "url": "https://tamarackidaho.com/events/santa-skis-for-free-2",
+    "sources": [
+      {
+        "name": "tamarack-resort",
+        "url": "https://tamarackidaho.com/events/santa-skis-for-free-2",
+        "fetchedAt": "2026-11-08T23:01:49Z"
+      }
+    ]
+  },
+  {
+    "id": "a4533ad4b352",
+    "title": "Zoo Boise $3 Admission Winter Break",
+    "start": "2026-12-25T10:00:00-07:00",
+    "end": "2026-12-25T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Zoo Boise",
+    "venueKey": "zoo-boise",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [
+      "zoo"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "http://zooboise.org/holiday",
+    "description": "An inexpensive way to have a wild adventure in Boise! (Open 10AM – 5PM, last admission at 4PM. Closed on Christmas Day.)",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "http://zooboise.org/holiday",
+        "fetchedAt": "2026-12-26T07:00:19Z"
+      }
+    ]
+  },
+  {
+    "id": "c59ddc79160d",
+    "title": "Distillery Tour",
+    "start": "2026-12-25T11:00:00-07:00",
+    "end": "2026-12-25T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Bardenay Distilling Co.",
+    "venueKey": "bardenay-distilling-co",
+    "city": "Boise",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.bardenaydistilling.com/",
+    "description": "Bardenay Distilling Co. — Idaho’s Original Craft Spirit Experience Established in Boise as the nation’s first restaurant-distillery post-Prohibition, Bardenay has been an Idaho icon for decades. Now, Bardenay Distilling Co. carries that pioneering spirit forward, offering complimentary tours that...",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://www.bardenaydistilling.com/",
+        "fetchedAt": "2026-12-26T07:00:19Z"
+      }
+    ]
+  },
+  {
+    "id": "c6db053887f2",
+    "title": "Santa Shreds Brundage!",
+    "start": "2026-12-25T11:00:00-07:00",
+    "end": "2026-12-25T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Brundage Mountain",
+    "venueKey": "brundage-mountain",
+    "city": "Valley County",
+    "category": "holiday-seasonal",
+    "tags": [
+      "santa"
+    ],
+    "size": "M",
+    "url": "https://brundage.com/event/santa-shreds-brundage-2/",
+    "description": "Santa will be celebrating Christmas at Brundage! How does Santa unwind after a long night of delivering gifts to the entire planet. The Jolly dude heads to Brundage, of course! Watch out for Santa and his posse shredding the gnar from 11am-2pm on Christmas Day.",
+    "sources": [
+      {
+        "name": "brundage-mountain",
+        "url": "https://brundage.com/event/santa-shreds-brundage-2/",
+        "fetchedAt": "2026-11-08T23:01:49Z"
+      }
+    ]
+  },
+  {
+    "id": "eb9543630678",
+    "title": "Art Sale @ Gallery 55",
+    "start": "2026-12-25T11:00:00-07:00",
+    "end": "2026-12-25T17:00:00-07:00",
+    "allDay": false,
+    "venue": "McCall area",
+    "venueKey": "mccall-area",
+    "city": "Valley County",
+    "category": "arts-culture",
+    "tags": [
+      "gallery"
+    ],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://visitmccall.org/event/art-sale-gallery-55/",
+    "sources": [
+      {
+        "name": "visit-mccall",
+        "url": "https://visitmccall.org/event/art-sale-gallery-55/",
+        "fetchedAt": "2026-12-24T22:55:19Z"
+      }
+    ]
+  },
+  {
+    "id": "adf42b27d564",
+    "title": "Nature Journaling",
+    "start": "2026-12-25T13:30:00-07:00",
+    "end": "2026-12-25T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "city": "Garden City",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://boisemom.com/event/nature-journaling-2/2026-12-25/",
+    "description": "Nature Journaling 101 Fridays, October 9th – 30th, 1:30-3:00pm Join nature journaling educator Mary Ann Reuter for a four-week introductory workshop exploring birds, insects, trees, and the changing fall landscape. Each 1.5-hour session combines indoor instruction with outdoor sketching, writing,...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/nature-journaling-2/2026-12-25/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "6eaceea64745",
+    "title": "Pilates Santa Sculpt",
+    "start": "2026-12-25T13:45:00-07:00",
+    "end": "2026-12-25T14:45:00-07:00",
+    "allDay": false,
+    "venue": "Tamarack Resort",
+    "venueKey": "tamarack-resort",
+    "city": "Valley County",
+    "category": "holiday-seasonal",
+    "tags": [
+      "santa"
+    ],
+    "size": "M",
+    "url": "https://tamarackidaho.com/events/pilates-santa-sculpt",
+    "sources": [
+      {
+        "name": "tamarack-resort",
+        "url": "https://tamarackidaho.com/events/pilates-santa-sculpt",
+        "fetchedAt": "2026-11-08T23:01:49Z"
+      }
+    ]
+  },
+  {
+    "id": "b84abb55df14",
+    "title": "Happy Hour at La Cumbre Taqueria",
+    "start": "2026-12-25T14:00:00-07:00",
+    "end": "2026-12-25T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Bogus Basin",
+    "venueKey": "bogus-basin",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://bogusbasin.org/event/la-cumbre-happy-hour-friday/2026-12-25/",
+    "description": "Happy Hour at La Cumbre Taqueria Head up to La Cumbre Taqueria, located on the 3rd floor of the Pioneer Lodge, for Happy Hour! @ About Bogus Basin Bogus Basin Mountain Recreation Area is a 501(C)(3) organization dedicated to engaging the community to provide accessible, affordable, and fun year-r...",
+    "sources": [
+      {
+        "name": "bogus-basin",
+        "url": "https://bogusbasin.org/event/la-cumbre-happy-hour-friday/2026-12-25/",
+        "fetchedAt": "2026-12-24T07:00:21Z"
+      }
+    ]
+  },
+  {
+    "id": "4d6168c531de",
+    "title": "Happy Hour at Bittercreek Alehouse",
+    "start": "2026-12-25T15:00:00-07:00",
+    "end": "2026-12-25T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Bittercreek Alehouse",
+    "venueKey": "bittercreek-alehouse",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://happyhourhawk.com/id/boise/venues/bittercreek-alehouse",
+    "description": "Bittercreek Alehouse on North 8th Street in downtown Boise runs its Low Power Happy Hour Monday through Friday from 3 to 6pm. See current hours and specials for Bittercreek Alehouse on HappyHourHawk, along with more Boise happy hours.",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://happyhourhawk.com/id/boise/venues/bittercreek-alehouse",
+        "fetchedAt": "2026-12-26T07:00:19Z"
+      }
+    ]
+  },
+  {
+    "id": "c674feb376ea",
+    "title": "Christmas Day Skating on Indian Creek Plaza",
+    "start": "2026-12-25T16:00:00-07:00",
+    "end": "2026-12-25T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Indian Creek Plaza",
+    "venueKey": "indian-creek-plaza",
+    "city": "Caldwell",
+    "category": "community-civic",
+    "tags": [],
+    "size": "M",
+    "url": "https://indiancreekplaza.com/calendar/2026/12/25/christmas-day-skating-on-indian-creek-plaza",
+    "sources": [
+      {
+        "name": "indian-creek-plaza",
+        "url": "https://indiancreekplaza.com/calendar/2026/12/25/christmas-day-skating-on-indian-creek-plaza",
+        "fetchedAt": "2026-12-23T07:04:13Z"
+      }
+    ]
+  },
+  {
+    "id": "e21a08a871b9",
+    "title": "Après at The Outpost",
+    "start": "2026-12-25T16:00:00-07:00",
+    "end": "2026-12-25T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Bogus Basin",
+    "venueKey": "bogus-basin",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://bogusbasin.org/event/apres-at-the-outpost/2026-12-25/",
+    "description": "Après at the outpost @ Come après in The Outpost at the Pioneer Lodge! Opened in 1942, Bogus Basin offers 2,600 acres of daytime skiable terrain and 200 acres for night skiing, seven chairlifts and three conveyor lifts, and an 800-foot tubing hil l. The Nordic Center offers 37 kilometers of groom...",
+    "sources": [
+      {
+        "name": "bogus-basin",
+        "url": "https://bogusbasin.org/event/apres-at-the-outpost/2026-12-25/",
+        "fetchedAt": "2026-12-24T07:00:21Z"
+      }
+    ]
+  },
+  {
+    "id": "9c1bf822ca5d",
+    "title": "Magic the Gathering: Commander League | Fridays At ABU Games",
+    "start": "2026-12-25T17:00:00-07:00",
+    "end": "2026-12-25T21:00:00-07:00",
+    "allDay": false,
+    "venue": "ABU Games",
+    "venueKey": "abu-games",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/abu-games-events/events/317718612/",
+    "description": "Welcome to Friday Night Commander League at ABU Games! A Magic the Gathering event devoted entirely to Commander Format! Prize support uses a raffle system where you earn up to three tickets in the evening. One ticket is automatically earned for registering. Additional tickets are earned through...",
+    "sources": [
+      {
+        "name": "meetup-abu-games-events",
+        "url": "https://www.meetup.com/abu-games-events/events/317718612/",
+        "fetchedAt": "2026-12-19T07:04:07Z"
+      }
+    ]
+  },
+  {
+    "id": "ca018fef038c",
+    "title": "Christmas in Color",
+    "start": "2026-12-25T17:00:00-07:00",
+    "end": "2026-12-25T22:00:00-07:00",
+    "allDay": false,
+    "venue": "Roaring Springs",
+    "venueKey": "roaring-springs",
+    "city": "Meridian",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/christmas-in-color-2/2026-12-25/",
+    "description": "Christmas in Color is a popular, family-friendly drive-thru holiday light show located in the Boise area (at Roaring Springs Water Park in nearby Meridian, after previously running at Expo Idaho). Synchronized Lights & Music: Millions of colorful lights, giant candy canes, snowmen, and glowing ar...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/christmas-in-color-2/2026-12-25/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "visit-boise",
+        "url": "https://christmasincolor.net/",
+        "fetchedAt": "2026-12-26T07:00:19Z"
+      }
+    ],
+    "costTier": "$$"
+  },
+  {
+    "id": "b484d79a17f2",
+    "title": "Christmas Movie - Jumanji: Open World (VIP)🐍🐘🦒",
+    "start": "2026-12-25T17:30:00-07:00",
+    "end": "2026-12-25T20:30:00-07:00",
+    "allDay": false,
+    "venue": "CinemaWest Village & VIP + Dine-In",
+    "venueKey": "cinemawest-village-and-vip-dine-in",
+    "city": "Meridian",
+    "category": "arts-culture",
+    "tags": [
+      "film"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boise-introverts-who-want-to-mingle/events/317756552/",
+    "description": "I really love the Jumanji films and am I both excited and nervous about this final chapter! The holidays are all about hope and optimism, so I am feeling pretty good about Open World. About: Serving as the finale to the video game Jumanji trilogy, the story flips the script from the last two movi...",
+    "sources": [
+      {
+        "name": "meetup-boise-introverts-who-want-to-mingle",
+        "url": "https://www.meetup.com/boise-introverts-who-want-to-mingle/events/317756552/",
+        "fetchedAt": "2026-12-09T07:06:27Z"
+      }
+    ]
+  },
+  {
+    "id": "cb0cdf2b14af",
+    "title": "Candy Cane Lane",
+    "start": "2026-12-25T17:30:00-07:00",
+    "end": "2026-12-25T23:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "free-admission",
+      "fundraiser",
+      "holiday-event"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://boisemom.com/event/candy-cane-lane/2026-12-25/",
+    "description": "The Story Behind Candy Cane Lane Eagle What started as a little friendly competition between neighbors has grown into a Christmas tradition that our family looks forward to every year! When we lived in our first neighborhood, we started decorating as a friendly competition with another family. Wh...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/candy-cane-lane/2026-12-25/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ],
+    "city": "Eagle"
+  },
+  {
+    "id": "1f0730161d6e",
+    "title": "Country Swing Dancing At the Farm",
+    "start": "2026-12-25T19:00:00-07:00",
+    "end": "2026-12-25T23:59:00-07:00",
+    "allDay": false,
+    "venue": "The Farm",
+    "venueKey": "the-farm",
+    "city": "Garden City",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boise-country-dancers/events/317719893/",
+    "description": "Join us for Country Swing Dancing every Friday at Boise Largest ALL AGE Dance Hub!! Doors Open at 7pm Lesson starts at 7:30pm with Dirt Road Dancing Social dancing from 9pm to Midnight. No experience/partner necessary. Learn a few basics for beginners then how to up your dance game with a cool mo...",
+    "sources": [
+      {
+        "name": "meetup-boise-country-dancers",
+        "url": "https://www.meetup.com/boise-country-dancers/events/317719893/",
+        "fetchedAt": "2026-12-20T07:03:32Z"
+      }
+    ]
+  },
+  {
+    "id": "3387f89adeef",
+    "title": "Paint Nite",
+    "start": "2026-12-25T19:00:00-07:00",
+    "end": "2026-12-25T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Amsterdam Lounge",
+    "venueKey": "amsterdam-lounge",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://tinyurl.com/y8v52twy",
+    "description": "Paint Nite at Amsterdam Lounge: Sip, Paint & Unwind! Looking for a fun night out in Boise? Join Paint Nite Boise at Amsterdam Lounge for a creative evening filled with painting, laughter, and good company! Follow along with a guided painting experience and create your own artwork to take home, al...",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://tinyurl.com/y8v52twy",
+        "fetchedAt": "2026-12-26T07:00:19Z"
+      }
+    ]
+  },
+  {
+    "id": "375a7de89889",
+    "title": "Karoake Friday",
+    "start": "2026-12-25T20:00:00-07:00",
+    "end": "2026-12-25T23:30:00-07:00",
+    "allDay": false,
+    "venue": "Helina Marie's",
+    "venueKey": "helina-maries",
+    "city": "Star",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://staridahochamber.com/events/details/karoake-friday-helina-marie-s-12-25-2026-4824",
+    "description": "Ready to have some end of the week fun??? Bring friends to attend Karaoke Night at Helina Marie’s. Enjoy all kinds of beverages, drink specials, fine wines, beers and cocktails. Groups, duos, solos welcome to sing or just sit back, relax and enjoy the entertainment. Call to reserve table for grou...",
+    "sources": [
+      {
+        "name": "star-chamber",
+        "url": "https://staridahochamber.com/events/details/karoake-friday-helina-marie-s-12-25-2026-4824",
+        "fetchedAt": "2026-11-10T04:59:00Z"
       }
     ]
   }
