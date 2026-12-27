@@ -48970,6 +48970,30 @@
     ]
   },
   {
+    "id": "fc6cdb533fc0",
+    "title": "Golden Hour(s) at Split Rail Winery!",
+    "start": "2026-12-22T13:00:00-07:00",
+    "end": "2026-12-26T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Split Rail Winery",
+    "venueKey": "split-rail-winery",
+    "city": "Boise",
+    "category": "food-drink",
+    "tags": [
+      "winery"
+    ],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.splitrailwines.com/",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://www.splitrailwines.com/",
+        "fetchedAt": "2026-12-23T07:04:13Z"
+      }
+    ]
+  },
+  {
     "id": "34f07d74654a",
     "title": "Reuseum Winter Workshop - Breadboard Piano!",
     "start": "2026-12-22T13:30:00-07:00",
@@ -53359,6 +53383,1050 @@
         "name": "star-chamber",
         "url": "https://staridahochamber.com/events/details/karoake-friday-helina-marie-s-12-25-2026-4824",
         "fetchedAt": "2026-11-10T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "86c6ff9d2d84",
+    "title": "Christmas in Color",
+    "start": "2026-12-26",
+    "allDay": true,
+    "venue": "Roaring Springs Water Park",
+    "venueKey": "roaring-springs-water-park",
+    "city": "Meridian",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/christmas-in-color-tickets-meridian-roaring-springs-water-park-12-26-2026--theater-other-theater/production/7906669",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/christmas-in-color-tickets-meridian-roaring-springs-water-park-12-26-2026--theater-other-theater/production/7906669",
+        "fetchedAt": "2026-12-24T22:55:19Z"
+      }
+    ]
+  },
+  {
+    "id": "128355cf495e",
+    "title": "Saturday morning Tai Chi",
+    "start": "2026-12-26T09:00:00-07:00",
+    "end": "2026-12-26T10:00:00-07:00",
+    "allDay": false,
+    "venue": "173 W 4th St",
+    "venueKey": "173-w-4th-st",
+    "city": "Kuna",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/kuna-tai-chi-in-the-park/events/317725038/",
+    "description": "We will practice standing postures, Qigong, and go through the Tai Chi form as far as the group knows it; we will learn a little more of the form each week, and practice those new steps more.",
+    "sources": [
+      {
+        "name": "meetup-kuna-tai-chi-in-the-park",
+        "url": "https://www.meetup.com/kuna-tai-chi-in-the-park/events/317725038/",
+        "fetchedAt": "2026-11-07T03:22:23Z"
+      }
+    ]
+  },
+  {
+    "id": "22d37e72af22",
+    "title": "Old Boise Model Railroad",
+    "start": "2026-12-26T09:00:00-07:00",
+    "end": "2026-12-26T14:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "community-civic",
+    "tags": [
+      "family-friendly",
+      "free-admission"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://boisemom.com/event/old-boise-model-railroad-2/2026-12-26/",
+    "description": "WE ARE OPEN TUESDAYS AND SATURDAYS! At the corner of 6th & Main below Jimmy Johns in downtown Boise Regular Hours: Tuesday 5 pm-8 pm & Saturdays 9 am-2 pm THE OLD BOISE MODEL RAILROAD CLUB Welcome to the Old Boise Model Railroad! The railroad depicts scenes from across the Western U.S. and variou...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/old-boise-model-railroad-2/2026-12-26/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ],
+    "city": "Boise"
+  },
+  {
+    "id": "2bf8a3f5048f",
+    "title": "$3 December Days",
+    "start": "2026-12-26T10:00:00-07:00",
+    "allDay": false,
+    "venue": "Zoo Boise",
+    "venueKey": "zoo-boise",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.cityofboise.org/events/parks/2026/december/3-december-days-1-1-1-1-1/",
+    "sources": [
+      {
+        "name": "city-of-boise",
+        "url": "https://www.cityofboise.org/events/parks/2026/december/3-december-days-1-1-1-1-1/",
+        "fetchedAt": "2026-11-06T19:12:30Z"
+      }
+    ]
+  },
+  {
+    "id": "3c5ae926efb2",
+    "title": "Zoo Boise $3 Admission Winter Break",
+    "start": "2026-12-26T10:00:00-07:00",
+    "end": "2026-12-26T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Zoo Boise",
+    "venueKey": "zoo-boise",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [
+      "family-friendly",
+      "zoo"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "http://zooboise.org/holiday",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/3-admission-day-at-zoo-boise/2026-12-26/",
+        "fetchedAt": "2026-11-03T17:00:01Z"
+      },
+      {
+        "name": "visit-boise",
+        "url": "http://zooboise.org/holiday",
+        "fetchedAt": "2026-12-27T07:00:20Z"
+      }
+    ],
+    "description": "An inexpensive way to have a fun day or wild family adventure in Boise! (Open 10AM – 5PM, last admission at 4PM, Zoo Boise is closed on Thanksgiving, Christmas Day, and New Year’s Day.)"
+  },
+  {
+    "id": "41b8751f058c",
+    "title": "Guided Winter Snowshoe Tours",
+    "start": "2026-12-26T10:00:00-07:00",
+    "end": "2026-12-26T11:30:00-07:00",
+    "allDay": false,
+    "venue": "Bogus Basin",
+    "venueKey": "bogus-basin",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://bogusbasin.org/event/snowshoe-tours-bogusbasin-26-27/2026-12-26/",
+    "description": "Guided Snowshoe Tours @ What Hit the trails with local experts! These 1 ½ hour tours are perfect for those new to the area or anyone interested in learning a little more about Bogus Basin’s mountain ecosystem. Program outings will cover no more than 1.5 miles (usually less than 1 mile) out on the...",
+    "sources": [
+      {
+        "name": "bogus-basin",
+        "url": "https://bogusbasin.org/event/snowshoe-tours-bogusbasin-26-27/2026-12-26/",
+        "fetchedAt": "2026-12-11T07:06:34Z"
+      }
+    ]
+  },
+  {
+    "id": "7d6229065f71",
+    "title": "Guided Walk-In Capitol Tours",
+    "start": "2026-12-26T10:30:00-07:00",
+    "end": "2026-12-26T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Idaho State Capital",
+    "venueKey": "idaho-state-capital",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [
+      "free-admission",
+      "tour"
+    ],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://boisemom.com/event/guided-walk-in-capitol-tours/2026-12-26/",
+    "description": "Guided Walk-in Tours Guided tours, on a walk-in basis are available every Friday and Saturday at 10:30 am year-round, except major holidays (New Years Day, Christmas Day, 4th of July). Summer Tours: From June 1st to October 31st we will have extra guided tours, on a walk-in basis available every...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/guided-walk-in-capitol-tours/2026-12-26/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "aed98893d676",
+    "title": "The Dirt on Gardening",
+    "start": "2026-12-26T10:30:00-07:00",
+    "end": "2026-12-26T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Star Library",
+    "venueKey": "star-library",
+    "city": "Star",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://staridahochamber.com/events/details/the-dirt-on-gardening-star-library-12-26-2026-1779",
+    "description": "Topics range from Veggie Gardens, Composting, Canning and much more! Check out the Star Library Calendar for more information https://adalib.org/whats-happening-at-the-library/",
+    "sources": [
+      {
+        "name": "star-chamber",
+        "url": "https://staridahochamber.com/events/details/the-dirt-on-gardening-star-library-12-26-2026-1779",
+        "fetchedAt": "2026-11-08T23:01:49Z"
+      }
+    ]
+  },
+  {
+    "id": "459d5be10705",
+    "title": "Distillery Tour",
+    "start": "2026-12-26T11:00:00-07:00",
+    "end": "2026-12-26T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Bardenay Distilling Co.",
+    "venueKey": "bardenay-distilling-co",
+    "city": "Boise",
+    "category": "food-drink",
+    "tags": [
+      "brewery"
+    ],
+    "size": "S",
+    "url": "https://www.bardenaydistilling.com/",
+    "description": "Bardenay Distilling Co. — Idaho’s Original Craft Spirit Experience Established in Boise as the nation’s first restaurant-distillery post-Prohibition, Bardenay has been an Idaho icon for decades. Now, Bardenay Distilling Co. carries that pioneering spirit forward, offering complimentary tours that...",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://www.bardenaydistilling.com/",
+        "fetchedAt": "2026-12-27T07:00:20Z"
+      }
+    ]
+  },
+  {
+    "id": "50b711b0f92b",
+    "title": "Storytime",
+    "start": "2026-12-26T11:00:00-07:00",
+    "allDay": false,
+    "venue": "Barnes & Noble Boise",
+    "venueKey": "barnes-noble-boise",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://stores.barnesandnoble.com/store/2740?view=calendar",
+    "sources": [
+      {
+        "name": "barnes-noble-boise",
+        "url": "https://stores.barnesandnoble.com/store/2740?view=calendar",
+        "fetchedAt": "2026-12-01T07:12:26Z"
+      }
+    ]
+  },
+  {
+    "id": "8f67c4dd10a8",
+    "title": "Art Sale @ Gallery 55",
+    "start": "2026-12-26T11:00:00-07:00",
+    "end": "2026-12-26T17:00:00-07:00",
+    "allDay": false,
+    "venue": "McCall area",
+    "venueKey": "mccall-area",
+    "city": "Valley County",
+    "category": "arts-culture",
+    "tags": [
+      "gallery"
+    ],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://visitmccall.org/event/art-sale-gallery-55/",
+    "sources": [
+      {
+        "name": "visit-mccall",
+        "url": "https://visitmccall.org/event/art-sale-gallery-55/",
+        "fetchedAt": "2026-12-26T07:00:19Z"
+      }
+    ]
+  },
+  {
+    "id": "0452480e4f4c",
+    "title": "Family Art Saturday",
+    "start": "2026-12-26T12:00:00-07:00",
+    "allDay": false,
+    "venue": "Boise Art Museum",
+    "venueKey": "boise-art-museum",
+    "city": "Boise",
+    "category": "arts-culture",
+    "tags": [
+      "family-friendly",
+      "kids",
+      "workshop"
+    ],
+    "size": "S",
+    "url": "https://boiseartmuseum.org/bam_class/family-art-saturday/",
+    "sources": [
+      {
+        "name": "boise-art-museum",
+        "url": "https://boiseartmuseum.org/bam_class/family-art-saturday/",
+        "fetchedAt": "2026-12-24T07:00:21Z"
+      },
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/family-art-saturday-4/2026-12-26/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ],
+    "description": "Last Saturday of each month | Noon – 3 p.m. Come make art together! Drop-in, designed for all ages. All children must be accompanied by an adult. Free with admission. BAM Members FREE. August 29, 2026 Paint an abstract landscape artwork. Inspired by James Lavadour: Land of Origin September 26, 20...",
+    "end": "2026-12-26T15:00:00-07:00"
+  },
+  {
+    "id": "6d7f21e8e919",
+    "title": "Indian Creek Plaza Ice Skating",
+    "start": "2026-12-26T12:00:00-07:00",
+    "end": "2026-12-26T22:30:00-07:00",
+    "allDay": false,
+    "venue": "Indian Creek Plaza",
+    "venueKey": "indian-creek-plaza",
+    "city": "Caldwell",
+    "category": "sports",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event",
+      "ice-skating",
+      "kids"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://boisemom.com/event/indian-creek-plaza-ice-skating-2/2026-12-26/",
+    "description": "Experience the magic of winter at Indian Creek Plaza’s one-of-a-kind Ice Ribbon! For questions regarding ice skating, please call: Lactalis Skate Shoppe (208) 800-9032 THE 2026-2027 SKATE SEASON OPENS NOVEMBER 20, 2026! Reserve your skate sessions for the 2026–27 season now! Tickets fill up quick...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/indian-creek-plaza-ice-skating-2/2026-12-26/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "a7fef656bd26",
+    "title": "Winter Skate at The Village",
+    "start": "2026-12-26T12:00:00-07:00",
+    "end": "2026-12-26T21:00:00-07:00",
+    "allDay": false,
+    "venue": "The Village",
+    "venueKey": "the-village",
+    "city": "Meridian",
+    "category": "sports",
+    "tags": [
+      "family-friendly",
+      "holiday-event",
+      "ice-skating"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/winter-skate-at-the-village-2/2026-12-26/",
+    "description": "Ice Skating at The Village Rink! November 14th-January 19th (weather permitting) HOURS: Mon-Fri 3-9pm Saturday 12-9pm Sunday 12-6pm HOLIDAY HOURS: November 19th – Closed for Tree Lighting Thanksgiving – 12-6pm Christmas Eve – 12-6pm Christmas CLOSED Extended Hours during Thanksgiving & Christmas...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/winter-skate-at-the-village-2/2026-12-26/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "14fa29c76172",
+    "title": "Chess Club",
+    "start": "2026-12-26T13:00:00-07:00",
+    "end": "2026-12-26T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Mountain Home Public Library",
+    "venueKey": "mountain-home-public-library",
+    "city": "Mountain Home",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://mhlibrary.libcal.com/event/15876740",
+    "description": "Meet, play, improve, and have fun with other Mountain Home chess players. Meetings are held every Saturday at 1:00 pm. The club is open to all ages and skill levels. You can bring your own chess board and timer or use one of ours. See Mark at the coffee bar to become a member. You do not need to...",
+    "sources": [
+      {
+        "name": "mountain-home-library",
+        "url": "https://mhlibrary.libcal.com/event/15876740",
+        "fetchedAt": "2026-11-06T07:04:43Z"
+      }
+    ]
+  },
+  {
+    "id": "8960da201ec2",
+    "title": "Winter Squishy Animals | Pick your Fav | All Ages!",
+    "start": "2026-12-26T13:00:00-07:00",
+    "end": "2026-12-26T14:30:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "holiday-seasonal",
+    "tags": [
+      "family-friendly",
+      "holiday-event",
+      "kids"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/winter-squishy-animals-pick-your-fav-all-ages/",
+    "description": "9931 West Cable Car, Suite 160 Boise, ID 83709 Looking for a fun, screen-free way to spend quality time together? Join us for our Family Day Paint Class, a guided experience designed for families with kids ages 7 and up. No art experience needed. Our instructor will walk everyone step by step so...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/winter-squishy-animals-pick-your-fav-all-ages/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      }
+    ],
+    "city": "Boise"
+  },
+  {
+    "id": "ffdc1b5185f6",
+    "title": "Public Skate at Idaho IceWorld",
+    "start": "2026-12-26T13:30:00-07:00",
+    "end": "2026-12-26T15:30:00-07:00",
+    "allDay": false,
+    "venue": "Idaho Ice World",
+    "venueKey": "idaho-ice-world",
+    "city": "Boise",
+    "category": "sports",
+    "tags": [
+      "family-friendly",
+      "holiday-event",
+      "ice-skating"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://boisemom.com/event/public-skate-at-idaho-iceworld-2/2026-12-26/",
+    "description": "Public Skate at Idaho IceWorld is your time to enjoy skating with your friends and family. Skate times vary. Please check our Activity Calendar for all Public Skate times. Times are subject to change and/or cancellations. Please check our website calendar or call us ahead of time for possible las...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/public-skate-at-idaho-iceworld-2/2026-12-26/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "49f4ddc619ee",
+    "title": "Dog Tales",
+    "start": "2026-12-26T14:00:00-07:00",
+    "end": "2026-12-26T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Star Library",
+    "venueKey": "star-library",
+    "city": "Star",
+    "category": "community-civic",
+    "tags": [
+      "kids"
+    ],
+    "size": "S",
+    "url": "https://staridahochamber.com/events/details/dog-tales-star-library-12-26-2026-3601",
+    "description": "Come read a book to one of our furry library friends! Kids can improve their reading skills and confidence while reading to a registered therapy dog. Earn a dog related incentive each visit. No sign up required. All ages.",
+    "sources": [
+      {
+        "name": "star-chamber",
+        "url": "https://staridahochamber.com/events/details/dog-tales-star-library-12-26-2026-3601",
+        "fetchedAt": "2026-11-08T23:01:49Z"
+      }
+    ]
+  },
+  {
+    "id": "73af6b53ea8d",
+    "title": "Holiday Festival on Ice",
+    "start": "2026-12-26T14:00:00-07:00",
+    "end": "2026-12-26T18:30:00-07:00",
+    "allDay": false,
+    "venue": "McCall area",
+    "venueKey": "mccall-area",
+    "city": "Valley County",
+    "category": "festivals",
+    "tags": [
+      "festival"
+    ],
+    "size": "L",
+    "url": "https://visitmccall.org/event/holiday-festival-on-ice/",
+    "description": "Celebrate the magic of the holiday season at Manchester Ice & Event Centre’s 2026 Holiday Festival on Ice! Join us for a festive skating spectacular featuring U.S. Figure Skating Gold Medalists and talented local skaters as they bring the spirit of the holidays to life on ice. Enjoy an entertaini...",
+    "sources": [
+      {
+        "name": "visit-mccall",
+        "url": "https://visitmccall.org/event/holiday-festival-on-ice/",
+        "fetchedAt": "2026-12-24T22:55:19Z"
+      }
+    ]
+  },
+  {
+    "id": "8502167b3e94",
+    "title": "Happy Hour at La Cumbre Taqueria",
+    "start": "2026-12-26T14:00:00-07:00",
+    "end": "2026-12-26T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Bogus Basin",
+    "venueKey": "bogus-basin",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://bogusbasin.org/event/la-cumbre-happy-hour-saturday/2026-12-26/",
+    "description": "Happy Hour at La Cumbre Taqueria Head up to La Cumbre Taqueria, located on the 3rd floor of the Pioneer Lodge, for Happy Hour! @ About Bogus Basin Bogus Basin Mountain Recreation Area is a 501(C)(3) organization dedicated to engaging the community to provide accessible, affordable, and fun year-r...",
+    "sources": [
+      {
+        "name": "bogus-basin",
+        "url": "https://bogusbasin.org/event/la-cumbre-happy-hour-saturday/2026-12-26/",
+        "fetchedAt": "2026-12-24T22:55:19Z"
+      }
+    ]
+  },
+  {
+    "id": "c03d21895e29",
+    "title": "Holiday Music with Douglas Cameron",
+    "start": "2026-12-26T14:00:00-07:00",
+    "end": "2026-12-26T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Telaya Wine Co.",
+    "venueKey": "telaya-wine-co",
+    "city": "Garden City",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://telayawine.com/event/holiday-music-with-douglas-cameron/",
+    "description": "Stay in the Christmas Spirit with live music from Douglas Cameron .",
+    "sources": [
+      {
+        "name": "telaya-wine",
+        "url": "https://telayawine.com/event/holiday-music-with-douglas-cameron/",
+        "fetchedAt": "2026-11-10T02:56:22Z"
+      }
+    ]
+  },
+  {
+    "id": "fc0ca4111db6",
+    "title": "Paint Nite @ Cafe Ole",
+    "start": "2026-12-26T14:00:00-07:00",
+    "end": "2026-12-26T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Café Olé Restaurant & Cantina | Boise Towne Square",
+    "venueKey": "cafe-ole-restaurant-and-cantina-boise-towne-square",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "$$",
+    "url": "https://paintnite.com/us/id/boise/",
+    "description": "Paint Nite at Café Olé: Sip, Paint & Have Fun! Looking for a creative way to spend an afternoon with friends? Join Paint Nite Boise at Café Olé Restaurant & Cantina in Boise Towne Square for a fun, instructor-led painting experience! Enjoy a relaxed atmosphere, great food and drinks, and the chan...",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "https://paintnite.com/us/id/boise/",
+        "fetchedAt": "2026-12-27T07:00:20Z"
+      }
+    ]
+  },
+  {
+    "id": "cf503b0d04ae",
+    "title": "Treasure Valley Mobile Food Pantry",
+    "start": "2026-12-26T14:30:00-07:00",
+    "end": "2026-12-26T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Hawthorne Elementary School",
+    "venueKey": "hawthorne-elementary-school",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "costTier": "free",
+    "url": "https://ktsy.org/single-event/treasure-valley-mobile-food-pantry-3/",
+    "description": "Free food for those in need",
+    "sources": [
+      {
+        "name": "ktsy-community-events",
+        "url": "https://ktsy.org/single-event/treasure-valley-mobile-food-pantry-3/",
+        "fetchedAt": "2026-12-08T07:04:04Z"
+      }
+    ]
+  },
+  {
+    "id": "0b74be2b408d",
+    "title": "Après MuSic Series – Featuring Jeff Crosby",
+    "start": "2026-12-26T15:00:00-07:00",
+    "end": "2026-12-26T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Brundage Mountain",
+    "venueKey": "brundage-mountain",
+    "city": "Valley County",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://brundage.com/event/apres-music-series-featuring-jeff-crosby/",
+    "description": "Not quite ready to call it a ski day? Head up to the Upper Lot for live music from 3pm – 5pm , grab a cold drink, and hang out with friends. Ski boots and all, come as you are and keep the good times going a little longer! Let’s have some fun with Jeff! @ Add to calendar Google Calendar iCalendar...",
+    "sources": [
+      {
+        "name": "brundage-mountain",
+        "url": "https://brundage.com/event/apres-music-series-featuring-jeff-crosby/",
+        "fetchedAt": "2026-12-16T07:04:55Z"
+      }
+    ]
+  },
+  {
+    "id": "7856ce22bd80",
+    "title": "The Hobbit - Desolation of Smaug",
+    "start": "2026-12-26T15:45:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/the-hobbit-tickets-boise-egyptian-theatre---id-12-26-2026/production/8086974",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/the-hobbit-tickets-boise-egyptian-theatre---id-12-26-2026/production/8086974",
+        "fetchedAt": "2026-12-24T07:00:21Z"
+      }
+    ]
+  },
+  {
+    "id": "c69190b2e945",
+    "title": "Après at The Outpost",
+    "start": "2026-12-26T16:00:00-07:00",
+    "end": "2026-12-26T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Bogus Basin",
+    "venueKey": "bogus-basin",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://bogusbasin.org/event/apres-at-the-outpost/2026-12-26/",
+    "description": "Après at the outpost @ Come après in The Outpost at the Pioneer Lodge! Opened in 1942, Bogus Basin offers 2,600 acres of daytime skiable terrain and 200 acres for night skiing, seven chairlifts and three conveyor lifts, and an 800-foot tubing hil l. The Nordic Center offers 37 kilometers of groom...",
+    "sources": [
+      {
+        "name": "bogus-basin",
+        "url": "https://bogusbasin.org/event/apres-at-the-outpost/2026-12-26/",
+        "fetchedAt": "2026-12-24T07:00:21Z"
+      }
+    ]
+  },
+  {
+    "id": "fe2c72a3f152",
+    "title": "Pub Chess at the Handlebar!",
+    "start": "2026-12-26T16:00:00-07:00",
+    "end": "2026-12-26T18:00:00-07:00",
+    "allDay": false,
+    "venue": "Handlebar",
+    "venueKey": "handlebar",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/pawnsandpintsboise/events/317729453/",
+    "description": "What you can expect from our weekly Saturday meetups: - An awesome venue at the Handlebar -A healthy level of competition regardless of your skill level. -A group of supportive and fun people We welcome everyone, whether you're new to chess, a regular or an international grandmaster. Cheers!",
+    "sources": [
+      {
+        "name": "meetup-pawnsandpintsboise",
+        "url": "https://www.meetup.com/pawnsandpintsboise/events/317729453/",
+        "fetchedAt": "2026-11-22T07:04:28Z"
+      }
+    ]
+  },
+  {
+    "id": "4c0e75a5b073",
+    "title": "Saturday Recovery Dharma Meeting",
+    "start": "2026-12-26T16:30:00-07:00",
+    "end": "2026-12-26T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Boise Institute for Buddhist Studies",
+    "venueKey": "boise-institute-for-buddhist-studies",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/recoverydharmaboise/events/317601337/",
+    "description": "Recovery Dharma is a peer-led, weekly group meeting gathered in the spirit of investigation of a Buddhist approach to recovery from addiction of all kinds. All are welcome. We invite you to join us to find out for yourself if a Buddhist perspective is valuable to your process of recovery. No expe...",
+    "sources": [
+      {
+        "name": "meetup-recoverydharmaboise",
+        "url": "https://www.meetup.com/recoverydharmaboise/events/317601337/",
+        "fetchedAt": "2026-12-08T07:04:04Z"
+      }
+    ]
+  },
+  {
+    "id": "c07f85ac7cf8",
+    "title": "December Full Moon Yoga",
+    "start": "2026-12-26T16:30:00-07:00",
+    "end": "2026-12-26T17:30:00-07:00",
+    "allDay": false,
+    "venue": "Tamarack Resort",
+    "venueKey": "tamarack-resort",
+    "city": "Valley County",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://tamarackidaho.com/events/december-full-moon-yoga",
+    "sources": [
+      {
+        "name": "tamarack-resort",
+        "url": "https://tamarackidaho.com/events/december-full-moon-yoga",
+        "fetchedAt": "2026-11-08T23:01:49Z"
+      }
+    ]
+  },
+  {
+    "id": "23234bd3fe33",
+    "title": "Lost in Christmas A Walk-Through Light Maze",
+    "start": "2026-12-26T17:00:00-07:00",
+    "end": "2026-12-26T22:00:00-07:00",
+    "allDay": false,
+    "venue": "Shindig Farms",
+    "venueKey": "shindig-farms",
+    "city": "Nampa",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event",
+      "kids",
+      "santa"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://boisemom.com/event/lost-in-christmas-a-walk-through-light-maze/2026-12-26/",
+    "description": "Over 3 million Christmas lights at the Treasure Valley only walk-through holiday maze. A magical winter experience for families across the Treasure Valley. General admission PRICING (DEPENDS ON DAY) (PLUS TAX) Includes: Illuminated Straw Maze [Over 1 million lights] Santa Meet & Greet Grinch Time...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/lost-in-christmas-a-walk-through-light-maze/2026-12-26/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "abdff7fa5ef7",
+    "title": "Christmas in Color",
+    "start": "2026-12-26T17:00:00-07:00",
+    "end": "2026-12-26T22:00:00-07:00",
+    "allDay": false,
+    "venue": "Roaring Springs",
+    "venueKey": "roaring-springs",
+    "city": "Meridian",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/christmas-in-color-2/2026-12-26/",
+    "description": "Christmas in Color is a popular, family-friendly drive-thru holiday light show located in the Boise area (at Roaring Springs Water Park in nearby Meridian, after previously running at Expo Idaho). Synchronized Lights & Music: Millions of colorful lights, giant candy canes, snowmen, and glowing ar...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/christmas-in-color-2/2026-12-26/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "visit-boise",
+        "url": "https://christmasincolor.net/",
+        "fetchedAt": "2026-12-27T07:00:20Z"
+      }
+    ],
+    "costTier": "$$"
+  },
+  {
+    "id": "50982fc84d9a",
+    "title": "Candy Cane Lane",
+    "start": "2026-12-26T17:30:00-07:00",
+    "end": "2026-12-26T23:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "free-admission",
+      "fundraiser",
+      "holiday-event"
+    ],
+    "size": "M",
+    "costTier": "free",
+    "url": "https://boisemom.com/event/candy-cane-lane/2026-12-26/",
+    "description": "The Story Behind Candy Cane Lane Eagle What started as a little friendly competition between neighbors has grown into a Christmas tradition that our family looks forward to every year! When we lived in our first neighborhood, we started decorating as a friendly competition with another family. Wh...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/candy-cane-lane/2026-12-26/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ],
+    "city": "Eagle"
+  },
+  {
+    "id": "598782c26639",
+    "title": "Holidays in The Back Door Lounge",
+    "start": "2026-12-26T18:00:00-07:00",
+    "allDay": false,
+    "venue": "The Balcony Club",
+    "venueKey": "the-balcony-club",
+    "city": "Boise",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "http://www.thebalconyclub.com/",
+    "description": "The Backdoor Lounge at The Balcony Club is open for the holidays. Leave the cold at the door and slip into something a little more magical. Inside, you'll find specialty cocktails shaken with seasonal flair, private booths made for lingering, and a warm glow in every corner. The newest addition t...",
+    "sources": [
+      {
+        "name": "visit-boise",
+        "url": "http://www.thebalconyclub.com/",
+        "fetchedAt": "2026-12-27T07:00:20Z"
+      }
+    ]
+  },
+  {
+    "id": "bc25c147edb9",
+    "title": "Winter Garden aGlow",
+    "start": "2026-12-26T18:00:00-07:00",
+    "end": "2026-12-26T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Idaho Botanical Garden",
+    "venueKey": "idaho-botanical-garden",
+    "city": "Boise",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "holiday-event"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/winter-garden-aglow-4/2026-12-26/",
+    "description": "Come Together.Glow Together. Bundle up and wander a Garden glowing with 900,000 holiday lights, from lit-up trees and pathways to the all-new Lake of Lights on Outlaw Field. The lights are just the beginning Not a drive-through. You walk it, together: lights wrap the trees, follow winding paths a...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/winter-garden-aglow-4/2026-12-26/",
+        "fetchedAt": "2026-11-03T17:00:01Z"
+      }
+    ]
+  },
+  {
+    "id": "4323a336f701",
+    "title": "December Full Moon Snowshoe Experience",
+    "start": "2026-12-26T18:30:00-07:00",
+    "end": "2026-12-26T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Tamarack Resort",
+    "venueKey": "tamarack-resort",
+    "city": "Valley County",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://tamarackidaho.com/events/december-full-moon-snowshoe-experience",
+    "sources": [
+      {
+        "name": "tamarack-resort",
+        "url": "https://tamarackidaho.com/events/december-full-moon-snowshoe-experience",
+        "fetchedAt": "2026-11-08T23:01:49Z"
+      }
+    ]
+  },
+  {
+    "id": "7ca0070f0f4d",
+    "title": "*",
+    "start": "2026-12-26T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Riverside Hotel",
+    "venueKey": "the-riverside-hotel",
+    "city": "Garden City",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://sapphiresocietyboise.com/events/secretparty",
+    "sources": [
+      {
+        "name": "riverside-hotel",
+        "url": "https://sapphiresocietyboise.com/events/secretparty",
+        "fetchedAt": "2026-12-27T07:00:20Z"
+      }
+    ]
+  },
+  {
+    "id": "88eb58995ba6",
+    "title": "The Blues Addicts with The Brass Tacks Horns",
+    "start": "2026-12-26T19:00:00-07:00",
+    "end": "2026-12-26T21:15:00-07:00",
+    "allDay": false,
+    "venue": "The Riverside Hotel",
+    "venueKey": "the-riverside-hotel",
+    "city": "Garden City",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://sapphiresocietyboise.com/events/bluesaddicts27-4649c",
+    "sources": [
+      {
+        "name": "riverside-hotel",
+        "url": "https://sapphiresocietyboise.com/events/bluesaddicts27-4649c",
+        "fetchedAt": "2026-11-07T03:22:23Z"
+      }
+    ]
+  },
+  {
+    "id": "92c74523a5fd",
+    "title": "Magic Sword",
+    "start": "2026-12-26T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Shrine Social Club",
+    "venueKey": "shrine-social-club",
+    "city": "Boise",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://link.dice.fm/M1c23163be07",
+    "sources": [
+      {
+        "name": "shrine-social-club",
+        "url": "https://link.dice.fm/M1c23163be07",
+        "fetchedAt": "2026-11-28T07:04:17Z"
+      }
+    ]
+  },
+  {
+    "id": "99d4d5148f8e",
+    "title": "Line Dancing At the Farm",
+    "start": "2026-12-26T19:00:00-07:00",
+    "end": "2026-12-26T23:59:00-07:00",
+    "allDay": false,
+    "venue": "The Farm",
+    "venueKey": "the-farm",
+    "city": "Garden City",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boise-country-dancers/events/317730952/",
+    "description": "Join us for Line Dancing every Friday at Boise Largest ALL AGE Dance Hub!! Doors Open at 7pm Lesson starts at 7:30pm with Dirt Road Dancing Social dancing from 9pm to Midnight. No experience necessary. Check out more at www.thefarmboise.com Under 18 allow as long as accompanied by an adult.",
+    "sources": [
+      {
+        "name": "meetup-boise-country-dancers",
+        "url": "https://www.meetup.com/boise-country-dancers/events/317730952/",
+        "fetchedAt": "2026-12-20T07:03:32Z"
+      }
+    ]
+  },
+  {
+    "id": "dae3d56cb64f",
+    "title": "Fun & easy way to play more tennis (please read event description for details)",
+    "start": "2026-12-26T19:00:00-07:00",
+    "end": "2026-12-26T21:00:00-07:00",
+    "allDay": false,
+    "venue": "PlayYourCourt Boise Tennis",
+    "venueKey": "playyourcourt-boise-tennis",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/playyourcourt-boise-tennis/events/317730876/",
+    "description": "We’re still working to get more people into these Meetups, but our goal is to give PlayYourCourt members a few social tennis outings each week in addition to your practice sessions and Challenge League matches. These Meetups are co-ed, super laid back, and all skill levels are welcome. Post your...",
+    "sources": [
+      {
+        "name": "meetup-playyourcourt-boise-tennis",
+        "url": "https://www.meetup.com/playyourcourt-boise-tennis/events/317730876/",
+        "fetchedAt": "2026-12-04T07:04:20Z"
+      }
+    ]
+  },
+  {
+    "id": "fd8417481f1b",
+    "title": "Advanced Country Swing Lesson",
+    "start": "2026-12-26T19:00:00-07:00",
+    "end": "2026-12-26T23:59:00-07:00",
+    "allDay": false,
+    "venue": "The Farm",
+    "venueKey": "the-farm",
+    "city": "Garden City",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boise-country-dancers/events/317730953/",
+    "description": "NEW CLASS COMING! Advanced Country Swing with Dirt Road Dancing every Saturday 7:30-9pm in studio three! ! Doors open 7pm! Class begins 7:30pm! Social dancing on main floor 9-Midnight!com](http://thefarmboise.com/?fbclid=IwZXh0bgNhZW0CMTAAAR3-lFF3UMQMJolojSzkhornphHZ1r4heEYS95w-ISwO2ek9D3zyZMketu...",
+    "sources": [
+      {
+        "name": "meetup-boise-country-dancers",
+        "url": "https://www.meetup.com/boise-country-dancers/events/317730953/",
+        "fetchedAt": "2026-12-22T07:04:35Z"
+      }
+    ]
+  },
+  {
+    "id": "7b87e2351bca",
+    "title": "Saturday Social: Live with Justin Ellis",
+    "start": "2026-12-26T19:30:00-07:00",
+    "end": "2026-12-26T23:00:00-07:00",
+    "allDay": false,
+    "venue": "Boran Lounge",
+    "venueKey": "boran-lounge",
+    "city": "Meridian",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/boranloungecoffee-meridian/events/317731163/",
+    "description": "Come and join us Saturday with Justin Ellis or Guest DJ as they brings energy and singing to the Boran Lounge Downtown Meridian. Karoake or anyone who loves to perform and entertain the crowds. Also, we are looking forward to seeing you at Boran Lounge and Events. Check us out this week!",
+    "sources": [
+      {
+        "name": "meetup-boranloungecoffee-meridian",
+        "url": "https://www.meetup.com/boranloungecoffee-meridian/events/317731163/",
+        "fetchedAt": "2026-12-01T07:12:26Z"
+      }
+    ]
+  },
+  {
+    "id": "8bbf6d168bfd",
+    "title": "Afrosonics: New Year Blastoff! with Mungo",
+    "start": "2026-12-26T20:00:00-07:00",
+    "end": "2026-12-26T23:00:00-07:00",
+    "allDay": false,
+    "venue": "Treefort Music Hall",
+    "venueKey": "treefort-music-hall",
+    "city": "Boise",
+    "category": "music",
+    "tags": [
+      "concert"
+    ],
+    "size": "M",
+    "url": "https://www.mikebrowngroup.com/event/afrosonics-new-year-blastoff-with-mungo/",
+    "description": "Afrosonics hosts its New Year Blastoff with Mungo at Treefort Music Hall in Boise on Saturday, December 26, 2026. The collective brings together musicians from the Middle East, Europe, Africa, South America and the U.S. Doors open at 7 PM and the show starts at 8 PM. This show is all ages.",
+    "sources": [
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/afrosonics-new-year-blastoff-with-mungo/",
+        "fetchedAt": "2026-11-17T07:05:02Z"
+      }
+    ]
+  },
+  {
+    "id": "cbb608574750",
+    "title": "Goth Night",
+    "start": "2026-12-26T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Shrine Social Club",
+    "venueKey": "shrine-social-club",
+    "city": "Boise",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://link.dice.fm/nf06b4633a61",
+    "sources": [
+      {
+        "name": "shrine-social-club",
+        "url": "https://link.dice.fm/nf06b4633a61",
+        "fetchedAt": "2026-12-01T07:12:26Z"
       }
     ]
   }
