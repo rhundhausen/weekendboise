@@ -46,6 +46,10 @@
     "from": "placeholder",
     "checked": "2026-11-24"
   },
+  "3923-marcliffe-pl": {
+    "from": "placeholder",
+    "checked": "2026-12-30"
+  },
   "400-highway": {
     "from": "placeholder",
     "checked": "2026-11-24"
@@ -899,15 +903,12 @@
     "checked": "2026-12-02"
   },
   "estatesales-net": {
-    "lat": 43.589257073518,
-    "lon": -116.202206806582,
-    "address": "1647 S Federal Way, Boise, ID 83705",
-    "from": "page",
-    "checked": "2026-11-27"
+    "from": "placeholder",
+    "checked": "2026-12-30"
   },
   "estatesales-org": {
-    "from": "none",
-    "checked": "2026-12-27"
+    "from": "placeholder",
+    "checked": "2026-12-30"
   },
   "evergreen-hotel": {
     "lat": 44.900734803289,
@@ -962,6 +963,13 @@
   "first-presbyterian-church-950-w-state-street-boise-id-83702": {
     "from": "none",
     "checked": "2026-12-13"
+  },
+  "first-presbyterian-church-of-boise": {
+    "lat": 43.6196829,
+    "lon": -116.2019677,
+    "address": "950 W State St, Boise, ID 83702",
+    "from": "feed",
+    "checked": "2026-12-30"
   },
   "fleet-feet-boise": {
     "lat": 43.626376388749,
@@ -2311,11 +2319,8 @@
     "checked": "2026-12-20"
   },
   "the-riverside-hotel": {
-    "lat": 43.619825804171,
-    "lon": -116.235190022323,
-    "address": "2900 W Chinden Blvd Boise United States",
-    "from": "page",
-    "checked": "2026-11-27"
+    "from": "placeholder",
+    "checked": "2026-12-30"
   },
   "the-sandbox-place": {
     "lat": 43.5797642,
