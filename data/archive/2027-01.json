@@ -1,5 +1,68 @@
 [
   {
+    "id": "193077b82b0d",
+    "title": "Library Closed",
+    "start": "2027-01-01",
+    "allDay": true,
+    "venue": "Kuna Library",
+    "venueKey": "kuna-library",
+    "city": "Kuna",
+    "category": "learning-business",
+    "tags": [
+      "library-program"
+    ],
+    "size": "S",
+    "url": "https://kunalibrary.libcal.com/event/18209919",
+    "description": "The library is closed today in recognition of New Year's Day. Regular hours resume on Saturday, January 2, 2027. Library hours Monday and Friday, 9:30 am - 6:00 pm Tuesday, Wednesday and Thursday, 9:30 am - 8:00 pm Saturday, 10:30 am - 3:00 pm Sunday, closed",
+    "sources": [
+      {
+        "name": "kuna-library",
+        "url": "https://kunalibrary.libcal.com/event/18209919",
+        "fetchedAt": "2026-12-10T07:06:46Z"
+      }
+    ]
+  },
+  {
+    "id": "3383bc4aa6d6",
+    "title": "Closed for the Holiday",
+    "start": "2027-01-01",
+    "allDay": true,
+    "venue": "Shrine Social Club",
+    "venueKey": "shrine-social-club",
+    "city": "Boise",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://shrinesocialclub.com/shows/",
+    "sources": [
+      {
+        "name": "shrine-social-club",
+        "url": "https://shrinesocialclub.com/shows/",
+        "fetchedAt": "2026-12-22T01:38:31Z"
+      }
+    ]
+  },
+  {
+    "id": "44cced1e6bf1",
+    "title": "New Year's Day: Closed",
+    "start": "2027-01-01",
+    "allDay": true,
+    "venue": "Ada Community Library, Star Branch",
+    "venueKey": "ada-community-library-star-branch",
+    "city": "Star",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.google.com/calendar/event?eid=NWcwOGlscnNqODAxc2RldWdxNnYzbnNqYmwgYWRhbGliLm9yZ19xbDFxdDR2ZmgycG52amZmaHQ5OGJma21zb0Bn&ctz=America/Boise",
+    "sources": [
+      {
+        "name": "ada-library-star",
+        "url": "https://www.google.com/calendar/event?eid=NWcwOGlscnNqODAxc2RldWdxNnYzbnNqYmwgYWRhbGliLm9yZ19xbDFxdDR2ZmgycG52amZmaHQ5OGJma21zb0Bn&ctz=America/Boise",
+        "fetchedAt": "2026-12-29T07:00:14Z"
+      }
+    ]
+  },
+  {
     "id": "84888dc4a620",
     "title": "New Years Day holiday",
     "start": "2027-01-01T00:00:00-07:00",
@@ -18,6 +81,796 @@
         "name": "cwi",
         "url": "https://cwi.edu/campus-life/events?trumbaEmbed=view%3Devent%26eventid%3D1437288450",
         "fetchedAt": "2026-11-29T07:04:26Z"
+      }
+    ]
+  },
+  {
+    "id": "aafce8c4628c",
+    "title": "Telaya’s Tasting Room Closed for New Year’s Day",
+    "start": "2027-01-01",
+    "allDay": true,
+    "venue": "Telaya Wine Co.",
+    "venueKey": "telaya-wine-co",
+    "city": "Garden City",
+    "category": "food-drink",
+    "tags": [],
+    "size": "S",
+    "url": "https://telayawine.com/event/telayas-tasting-room-closed-for-new-years-day/",
+    "description": "Telaya’s Tasting Room will be closed for New Year’s Day! Happy Holidays!",
+    "sources": [
+      {
+        "name": "telaya-wine",
+        "url": "https://telayawine.com/event/telayas-tasting-room-closed-for-new-years-day/",
+        "fetchedAt": "2026-11-28T07:04:17Z"
+      }
+    ]
+  },
+  {
+    "id": "d7cd3bd49765",
+    "title": "CLOSED - New Years Day",
+    "start": "2027-01-01",
+    "allDay": true,
+    "venue": "Nampa Public Library",
+    "venueKey": "nampa-public-library",
+    "city": "Nampa",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://nampalibrary.libcal.com/event/9399104",
+    "sources": [
+      {
+        "name": "nampa-public-library",
+        "url": "https://nampalibrary.libcal.com/event/9399104",
+        "fetchedAt": "2026-11-04T06:01:16Z"
+      }
+    ]
+  },
+  {
+    "id": "e7fab7c485a2",
+    "title": "Holiday Closure: New Year's Day",
+    "start": "2027-01-01",
+    "allDay": true,
+    "venue": "Boise Public Library",
+    "venueKey": "boise-public-library",
+    "city": "Boise",
+    "category": "learning-business",
+    "tags": [],
+    "size": "S",
+    "url": "https://boisepubliclibrary.libcal.com/event/16172735",
+    "description": "All Boise Public Library locations will be closed for the New Year's Day holiday.",
+    "sources": [
+      {
+        "name": "boise-public-library",
+        "url": "https://boisepubliclibrary.libcal.com/event/16172735",
+        "fetchedAt": "2026-11-28T07:04:17Z"
+      }
+    ]
+  },
+  {
+    "id": "f3d37e75871d",
+    "title": "Idaho Potato Drop — New Year’s Eve in Caldwell",
+    "start": "2027-01-01",
+    "allDay": true,
+    "venue": "City of Caldwell",
+    "venueKey": "city-of-caldwell",
+    "city": "Caldwell",
+    "category": "holiday-seasonal",
+    "tags": [
+      "new-years"
+    ],
+    "size": "L",
+    "url": "https://www.cityofcaldwell.org/City-Calendar/Idaho-Potato-Drop-New-Year%E2%80%99s-Eve-in-Caldwell",
+    "sources": [
+      {
+        "name": "city-of-caldwell",
+        "url": "https://www.cityofcaldwell.org/City-Calendar/Idaho-Potato-Drop-New-Year%E2%80%99s-Eve-in-Caldwell",
+        "fetchedAt": "2027-01-01T07:00:15Z"
+      }
+    ]
+  },
+  {
+    "id": "f43dd865c6a3",
+    "title": "Christmas in Color",
+    "start": "2027-01-01",
+    "allDay": true,
+    "venue": "Roaring Springs Water Park",
+    "venueKey": "roaring-springs-water-park",
+    "city": "Meridian",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/christmas-in-color-tickets-meridian-roaring-springs-water-park-1-1-2027--theater-other-theater/production/7906681",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/christmas-in-color-tickets-meridian-roaring-springs-water-park-1-1-2027--theater-other-theater/production/7906681",
+        "fetchedAt": "2027-01-01T07:00:15Z"
+      }
+    ]
+  },
+  {
+    "id": "35e1f0f7d261",
+    "title": "2027 New Year's Day Virtual 5K",
+    "start": "2027-01-01T06:00:00-07:00",
+    "end": "2027-01-01T20:59:59-07:00",
+    "allDay": false,
+    "venue": "Nampa",
+    "venueKey": "nampa",
+    "city": "Nampa",
+    "category": "sports",
+    "tags": [
+      "race"
+    ],
+    "size": "L",
+    "url": "https://runsignup.com/Race/ID/Nampa/NewYearSDayVirtual5KNampa",
+    "description": "📍 VIRTUAL EVENT ONLY(There is no in-person race or official starting location) 🏁 COMPETE LOCALLY — RANK NATIONALLY! Start 2027 with the New Year’s Day Virtual 5K on Friday, January 1. Run your own route, see how you placed locally, and compare your time with runners across the country once resu...",
+    "sources": [
+      {
+        "name": "runsignup-treasure-valley",
+        "url": "https://runsignup.com/Race/ID/Nampa/NewYearSDayVirtual5KNampa",
+        "fetchedAt": "2026-12-24T23:21:51Z"
+      }
+    ]
+  },
+  {
+    "id": "cde8249309a7",
+    "title": "2027 New Year's Day Virtual 5K",
+    "start": "2027-01-01T06:00:00-07:00",
+    "end": "2027-01-01T20:59:59-07:00",
+    "allDay": false,
+    "venue": "Meridian",
+    "venueKey": "meridian",
+    "city": "Meridian",
+    "category": "sports",
+    "tags": [
+      "race"
+    ],
+    "size": "L",
+    "url": "https://runsignup.com/Race/ID/Meridian/NewYearSDayVirtual5KMeridian",
+    "description": "📍 VIRTUAL EVENT ONLY(There is no in-person race or official starting location) 🏁 COMPETE LOCALLY — RANK NATIONALLY! Start 2027 with the New Year’s Day Virtual 5K on Friday, January 1. Run your own route, see how you placed locally, and compare your time with runners across the country once resu...",
+    "sources": [
+      {
+        "name": "runsignup-treasure-valley",
+        "url": "https://runsignup.com/Race/ID/Meridian/NewYearSDayVirtual5KMeridian",
+        "fetchedAt": "2026-12-24T23:21:51Z"
+      }
+    ]
+  },
+  {
+    "id": "e39adbd02a45",
+    "title": "2027 New Year's Day Virtual 5K",
+    "start": "2027-01-01T06:00:00-07:00",
+    "end": "2027-01-01T20:59:59-07:00",
+    "allDay": false,
+    "venue": "Boise",
+    "venueKey": "boise",
+    "city": "Boise",
+    "category": "sports",
+    "tags": [
+      "race"
+    ],
+    "size": "L",
+    "url": "https://runsignup.com/Race/ID/Boise/NewYearSDayVirtual5KBoise",
+    "description": "📍 VIRTUAL EVENT ONLY(There is no in-person race or official starting location) 🏁 COMPETE LOCALLY — RANK NATIONALLY! Start 2027 with the New Year’s Day Virtual 5K on Friday, January 1. Run your own route, see how you placed locally, and compare your time with runners across the country once resu...",
+    "sources": [
+      {
+        "name": "runsignup-treasure-valley",
+        "url": "https://runsignup.com/Race/ID/Boise/NewYearSDayVirtual5KBoise",
+        "fetchedAt": "2026-12-24T23:21:51Z"
+      }
+    ]
+  },
+  {
+    "id": "fbe3b6b068dd",
+    "title": "Public Bus Transportation",
+    "start": "2027-01-01T06:30:00-07:00",
+    "end": "2027-01-01T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Bogus Basin",
+    "venueKey": "bogus-basin",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://bogusbasin.org/event/daily-public-bus-transportation/2027-01-01/",
+    "description": "public bus transportation @ Need a lift to the mountain? We got you! Public bus transportation to Bogus Basin, provided by Durham School Services, is available daily until Monday, January 4th. Following January 4th, the bus will be available Saturdays, Sundays, and Holidays until Sunday, March 28...",
+    "sources": [
+      {
+        "name": "bogus-basin",
+        "url": "https://bogusbasin.org/event/daily-public-bus-transportation/2027-01-01/",
+        "fetchedAt": "2026-12-31T07:00:24Z"
+      }
+    ]
+  },
+  {
+    "id": "c6b52d3afb3a",
+    "title": "New Year’s Day 2027 Fireworks & Torchlight Parade",
+    "start": "2027-01-01T09:00:00-07:00",
+    "end": "2027-01-01T21:00:00-07:00",
+    "allDay": false,
+    "venue": "Bogus Basin",
+    "venueKey": "bogus-basin",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [
+      "fireworks",
+      "parade"
+    ],
+    "size": "M",
+    "url": "https://bogusbasin.org/event/new-years-day-2027-fireworks-torchlight-parade/",
+    "description": "New Year’s Day 2027 Celebration @ Ring in the New Year on the slopes at Bogus Basin ! Join us for a day of play followed by an epic nighttime torchlight parade, fireworks show, live music & goodies! View the parade and the fireworks show from the ICCU Base Area , located outside of the Bogus Cree...",
+    "sources": [
+      {
+        "name": "bogus-basin",
+        "url": "https://bogusbasin.org/event/new-years-day-2027-fireworks-torchlight-parade/",
+        "fetchedAt": "2026-12-15T07:06:57Z"
+      }
+    ]
+  },
+  {
+    "id": "f19d46cf582d",
+    "title": "Zoo Boise $3 Admission Winter Break",
+    "start": "2027-01-01T10:00:00-07:00",
+    "end": "2027-01-01T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Zoo Boise",
+    "venueKey": "zoo-boise",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [
+      "zoo"
+    ],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://boisemom.com/event/zoo-boise-3-admission-winter-break-3/2027-01-01/",
+    "description": "An inexpensive way to have a wild adventure in Boise! (Open 10AM – 5PM, last admission at 4PM. Closed on Christmas Day.)",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/zoo-boise-3-admission-winter-break-3/2027-01-01/",
+        "fetchedAt": "2026-12-31T07:00:24Z"
+      }
+    ]
+  },
+  {
+    "id": "7067cc095994",
+    "title": "New Year's Nordic 5K",
+    "start": "2027-01-01T10:30:00-07:00",
+    "end": "2027-01-01T13:00:00-07:00",
+    "allDay": false,
+    "venue": "Tamarack Resort",
+    "venueKey": "tamarack-resort",
+    "city": "Valley County",
+    "category": "sports",
+    "tags": [
+      "race"
+    ],
+    "size": "L",
+    "url": "https://tamarackidaho.com/events/new-years-5k",
+    "sources": [
+      {
+        "name": "tamarack-resort",
+        "url": "https://tamarackidaho.com/events/new-years-5k",
+        "fetchedAt": "2026-11-20T07:04:43Z"
+      }
+    ]
+  },
+  {
+    "id": "0d7ce7217d50",
+    "title": "Art Sale @ Gallery 55",
+    "start": "2027-01-01T11:00:00-07:00",
+    "end": "2027-01-01T17:00:00-07:00",
+    "allDay": false,
+    "venue": "McCall area",
+    "venueKey": "mccall-area",
+    "city": "Valley County",
+    "category": "arts-culture",
+    "tags": [
+      "gallery"
+    ],
+    "size": "S",
+    "costTier": "$$$",
+    "url": "https://visitmccall.org/event/art-sale-gallery-55/",
+    "sources": [
+      {
+        "name": "visit-mccall",
+        "url": "https://visitmccall.org/event/art-sale-gallery-55/",
+        "fetchedAt": "2026-12-31T07:00:24Z"
+      }
+    ]
+  },
+  {
+    "id": "408f01727423",
+    "title": "Christmas Tree Recycling",
+    "start": "2027-01-01T11:00:00-07:00",
+    "end": "2027-01-01T17:00:00-07:00",
+    "allDay": false,
+    "venue": "McCall Parks Shop",
+    "venueKey": "mccall-parks-shop",
+    "city": "Valley County",
+    "category": "holiday-seasonal",
+    "tags": [
+      "tree-lighting"
+    ],
+    "size": "L",
+    "url": "https://mccall.id.us/Calendar.aspx?EID=2571",
+    "sources": [
+      {
+        "name": "city-of-mccall",
+        "url": "https://mccall.id.us/Calendar.aspx?EID=2571",
+        "fetchedAt": "2026-12-29T07:00:14Z"
+      }
+    ]
+  },
+  {
+    "id": "2f47a14bf126",
+    "title": "New Year's Day Skating on Indian Creek Plaza",
+    "start": "2027-01-01T12:00:00-07:00",
+    "end": "2027-01-01T22:30:00-07:00",
+    "allDay": false,
+    "venue": "Indian Creek Plaza",
+    "venueKey": "indian-creek-plaza",
+    "city": "Caldwell",
+    "category": "community-civic",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event",
+      "ice-skating",
+      "kids"
+    ],
+    "size": "M",
+    "url": "https://indiancreekplaza.com/calendar/2027/1/1/new-years-day-skating-on-indian-creek-plaza",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/indian-creek-plaza-ice-skating-2/2027-01-01/",
+        "fetchedAt": "2026-11-06T19:12:30Z"
+      },
+      {
+        "name": "indian-creek-plaza",
+        "url": "https://indiancreekplaza.com/calendar/2027/1/1/new-years-day-skating-on-indian-creek-plaza",
+        "fetchedAt": "2026-12-23T07:04:13Z"
+      }
+    ],
+    "description": "Experience the magic of winter at Indian Creek Plaza’s one-of-a-kind Ice Ribbon! For questions regarding ice skating, please call: Lactalis Skate Shoppe (208) 800-9032 THE 2026-2027 SKATE SEASON OPENS NOVEMBER 20, 2026! Reserve your skate sessions for the 2026–27 season now! Tickets fill up quick...",
+    "costTier": "$"
+  },
+  {
+    "id": "2f6f3cb36a29",
+    "title": "Winter Skate at The Village",
+    "start": "2027-01-01T12:00:00-07:00",
+    "end": "2027-01-01T21:00:00-07:00",
+    "allDay": false,
+    "venue": "The Village",
+    "venueKey": "the-village",
+    "city": "Meridian",
+    "category": "sports",
+    "tags": [
+      "family-friendly",
+      "holiday-event",
+      "ice-skating"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/winter-skate-at-the-village-2/2027-01-01/",
+    "description": "Ice Skating at The Village Rink! November 14th-January 19th (weather permitting) HOURS: Mon-Fri 3-9pm Saturday 12-9pm Sunday 12-6pm HOLIDAY HOURS: November 19th – Closed for Tree Lighting Thanksgiving – 12-6pm Christmas Eve – 12-6pm Christmas CLOSED Extended Hours during Thanksgiving & Christmas...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/winter-skate-at-the-village-2/2027-01-01/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "952073d76b0c",
+    "title": "Nature Journaling",
+    "start": "2027-01-01T13:30:00-07:00",
+    "end": "2027-01-01T15:00:00-07:00",
+    "allDay": false,
+    "venue": "Various Treasure Valley locations",
+    "venueKey": "various-treasure-valley",
+    "city": "Garden City",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://boisemom.com/event/nature-journaling-2/2027-01-01/",
+    "description": "Nature Journaling 101 Fridays, October 9th – 30th, 1:30-3:00pm Join nature journaling educator Mary Ann Reuter for a four-week introductory workshop exploring birds, insects, trees, and the changing fall landscape. Each 1.5-hour session combines indoor instruction with outdoor sketching, writing,...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/nature-journaling-2/2027-01-01/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "0b4724bb9a4e",
+    "title": "Happy Hour at La Cumbre Taqueria",
+    "start": "2027-01-01T14:00:00-07:00",
+    "end": "2027-01-01T16:00:00-07:00",
+    "allDay": false,
+    "venue": "Bogus Basin",
+    "venueKey": "bogus-basin",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://bogusbasin.org/event/la-cumbre-happy-hour-friday/2027-01-01/",
+    "description": "Happy Hour at La Cumbre Taqueria Head up to La Cumbre Taqueria, located on the 3rd floor of the Pioneer Lodge, for Happy Hour! @ About Bogus Basin Bogus Basin Mountain Recreation Area is a 501(C)(3) organization dedicated to engaging the community to provide accessible, affordable, and fun year-r...",
+    "sources": [
+      {
+        "name": "bogus-basin",
+        "url": "https://bogusbasin.org/event/la-cumbre-happy-hour-friday/2027-01-01/",
+        "fetchedAt": "2026-12-24T07:00:21Z"
+      }
+    ]
+  },
+  {
+    "id": "c1bef2d2f3c5",
+    "title": "Après MuSic Series – Featuring Andy Crosby",
+    "start": "2027-01-01T15:00:00-07:00",
+    "end": "2027-01-01T17:00:00-07:00",
+    "allDay": false,
+    "venue": "Brundage Mountain",
+    "venueKey": "brundage-mountain",
+    "city": "Valley County",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "S",
+    "url": "https://brundage.com/event/apres-music-series-featuring-andy-crosby-2/",
+    "description": "Not quite ready to call it a ski day? Head up to the Upper Lot for live music from 3pm – 5pm , grab a cold drink, and hang out with friends. Ski boots and all, come as you are and keep the good times going a little longer! Join us in welcoming Andy Crosby! @ Add to calendar Google Calendar iCalen...",
+    "sources": [
+      {
+        "name": "brundage-mountain",
+        "url": "https://brundage.com/event/apres-music-series-featuring-andy-crosby-2/",
+        "fetchedAt": "2026-12-16T07:04:55Z"
+      },
+      {
+        "name": "visit-mccall",
+        "url": "https://visitmccall.org/event/apres-music-series-featuring-andy-crosby/",
+        "fetchedAt": "2026-12-30T07:00:24Z"
+      }
+    ]
+  },
+  {
+    "id": "6fa323cf38f2",
+    "title": "DJ Nights on the Ice with DJ Mateo & Friends",
+    "start": "2027-01-01T16:00:00-07:00",
+    "end": "2027-01-01T20:00:00-07:00",
+    "allDay": false,
+    "venue": "The Village",
+    "venueKey": "the-village",
+    "city": "Meridian",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/dj-nights-on-the-ice-with-dj-mateo-friends/2027-01-01/",
+    "description": "DJ Nites on the Ice with DJ Mateo & Friends Friday Nights | 4–8 PM | The Village at Meridian Friday nights just got a whole lot cooler! Lace up your skates and join us for DJ Nites on the Ice featuring DJ Mateo & Friends! Each week brings a new themed skating experience filled with great music, f...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/dj-nights-on-the-ice-with-dj-mateo-friends/2027-01-01/",
+        "fetchedAt": "2026-11-06T07:04:43Z"
+      }
+    ]
+  },
+  {
+    "id": "9821a97f030c",
+    "title": "Après at The Outpost",
+    "start": "2027-01-01T16:00:00-07:00",
+    "end": "2027-01-01T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Bogus Basin",
+    "venueKey": "bogus-basin",
+    "city": "Boise",
+    "category": "outdoors-recreation",
+    "tags": [],
+    "size": "M",
+    "costTier": "$",
+    "url": "https://bogusbasin.org/event/apres-at-the-outpost/2027-01-01/",
+    "description": "Après at the outpost @ Come après in The Outpost at the Pioneer Lodge! Opened in 1942, Bogus Basin offers 2,600 acres of daytime skiable terrain and 200 acres for night skiing, seven chairlifts and three conveyor lifts, and an 800-foot tubing hil l. The Nordic Center offers 37 kilometers of groom...",
+    "sources": [
+      {
+        "name": "bogus-basin",
+        "url": "https://bogusbasin.org/event/apres-at-the-outpost/2027-01-01/",
+        "fetchedAt": "2026-12-24T07:00:21Z"
+      }
+    ]
+  },
+  {
+    "id": "292c49535247",
+    "title": "Magic the Gathering: Commander League | Fridays At ABU Games",
+    "start": "2027-01-01T17:00:00-07:00",
+    "end": "2027-01-01T21:00:00-07:00",
+    "allDay": false,
+    "venue": "ABU Games",
+    "venueKey": "abu-games",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [
+      "board-games"
+    ],
+    "size": "S",
+    "url": "https://www.meetup.com/abu-games-events/events/317805086/",
+    "description": "Welcome to Friday Night Commander League at ABU Games! A Magic the Gathering event devoted entirely to Commander Format! Prize support uses a raffle system where you earn up to three tickets in the evening. One ticket is automatically earned for registering. Additional tickets are earned through...",
+    "sources": [
+      {
+        "name": "meetup-abu-games-events",
+        "url": "https://www.meetup.com/abu-games-events/events/317805086/",
+        "fetchedAt": "2026-12-31T07:00:24Z"
+      }
+    ]
+  },
+  {
+    "id": "7b4635a2754d",
+    "title": "Christmas in Color",
+    "start": "2027-01-01T17:00:00-07:00",
+    "end": "2027-01-01T22:00:00-07:00",
+    "allDay": false,
+    "venue": "Roaring Springs",
+    "venueKey": "roaring-springs",
+    "city": "Meridian",
+    "category": "holiday-seasonal",
+    "tags": [
+      "christmas-lights",
+      "family-friendly",
+      "holiday-event"
+    ],
+    "size": "M",
+    "url": "https://boisemom.com/event/christmas-in-color-2/2027-01-01/",
+    "description": "Christmas in Color is a popular, family-friendly drive-thru holiday light show located in the Boise area (at Roaring Springs Water Park in nearby Meridian, after previously running at Expo Idaho). Synchronized Lights & Music: Millions of colorful lights, giant candy canes, snowmen, and glowing ar...",
+    "sources": [
+      {
+        "name": "boise-mom",
+        "url": "https://boisemom.com/event/christmas-in-color-2/2027-01-01/",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "3b3d16beb052",
+    "title": "College of Idaho Women's Basketball vs The Evergreen State College",
+    "start": "2027-01-01T17:30:00-07:00",
+    "end": "2027-01-01T19:30:00-07:00",
+    "allDay": false,
+    "venue": "J.A. Albertson Activities Center",
+    "venueKey": "j-a-albertson-activities-center",
+    "city": "Caldwell",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://www.yoteathletics.com/calendar.aspx?game_id=8398&sport_id=11",
+    "description": "W 95-51 Streaming Video: https://www.cascadesportsnetwork.com/collegeofidaho/",
+    "sources": [
+      {
+        "name": "college-of-idaho-athletics",
+        "url": "https://www.yoteathletics.com/calendar.aspx?game_id=8398&sport_id=11",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "ed71c530ee70",
+    "title": "Y12SR Yoga of 12 Step Recovery Meeting",
+    "start": "2027-01-01T17:30:00-07:00",
+    "end": "2027-01-01T19:00:00-07:00",
+    "allDay": false,
+    "venue": "Yoga Tree of Boise",
+    "venueKey": "yoga-tree-of-boise",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/y12sr-45-min-12-step-meeting-with-45-min-yoga-practices/events/317933630/",
+    "description": "Location: Yoga Tree of Boise, 1674 W Hill Rd, Boise, ID 83702 Y12SR Yoga is a 12-step recovery based discussion and yoga practice that is open to anyone and everyone dealing with their own addictive behavior or affected by the addictive behavior of others. This is an open and inclusive group. All...",
+    "sources": [
+      {
+        "name": "meetup-y12sr-45-min-12-step-meeting-with-45-min-yoga-practices",
+        "url": "https://www.meetup.com/y12sr-45-min-12-step-meeting-with-45-min-yoga-practices/events/317933630/",
+        "fetchedAt": "2026-12-24T07:00:21Z"
+      }
+    ]
+  },
+  {
+    "id": "4c4ffc3ab4d3",
+    "title": "Birthday Dinner & 2027 Adventure brainstorming!",
+    "start": "2027-01-01T18:30:00-07:00",
+    "end": "2027-01-01T20:00:00-07:00",
+    "allDay": false,
+    "venue": "Idaho Hikers & Backpackers - Where Friends and Nature Meet",
+    "venueKey": "idaho-hikers-and-backpackers-where-friends-and-nature-meet",
+    "city": "Boise",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "url": "https://www.meetup.com/idaho-hikers-backpackers/events/317962744/",
+    "description": "## What: January 1st is my birthday, and I'd love to celebrate by getting together with some fellow Idaho Hikers & Backpackers! Let's enjoy some good food, catch up, and talk about hiking and backpacking adventures for the year ahead. It's a great opportunity to share trip ideas, discuss destinat...",
+    "sources": [
+      {
+        "name": "meetup-idaho-hikers-backpackers",
+        "url": "https://www.meetup.com/idaho-hikers-backpackers/events/317962744/",
+        "fetchedAt": "2026-12-26T07:00:19Z"
+      }
+    ]
+  },
+  {
+    "id": "66f6b3bf70a8",
+    "title": "Country Swing Dancing At the Farm",
+    "start": "2027-01-01T19:00:00-07:00",
+    "end": "2027-01-01T23:59:00-07:00",
+    "allDay": false,
+    "venue": "The Farm",
+    "venueKey": "the-farm",
+    "city": "Garden City",
+    "category": "nightlife-social",
+    "tags": [],
+    "size": "S",
+    "costTier": "$",
+    "url": "https://www.meetup.com/boise-country-dancers/events/317806198/",
+    "description": "Join us for Country Swing Dancing every Friday at Boise Largest ALL AGE Dance Hub!! Doors Open at 7pm Lesson starts at 7:30pm with Dirt Road Dancing Social dancing from 9pm to Midnight. No experience/partner necessary. Learn a few basics for beginners then how to up your dance game with a cool mo...",
+    "sources": [
+      {
+        "name": "meetup-boise-country-dancers",
+        "url": "https://www.meetup.com/boise-country-dancers/events/317806198/",
+        "fetchedAt": "2026-12-28T07:00:20Z"
+      }
+    ]
+  },
+  {
+    "id": "ea543233bc81",
+    "title": "Dune - Part Three",
+    "start": "2027-01-01T19:00:00-07:00",
+    "allDay": false,
+    "venue": "The Egyptian Theatre",
+    "venueKey": "the-egyptian-theatre",
+    "city": "Boise",
+    "category": "music",
+    "tags": [],
+    "size": "M",
+    "url": "https://www.vividseats.com/dune---film-tickets-boise-egyptian-theatre---id-1-1-2027/production/8086255",
+    "sources": [
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/dune---film-tickets-boise-egyptian-theatre---id-1-1-2027/production/8086255",
+        "fetchedAt": "2026-12-24T07:00:21Z"
+      }
+    ]
+  },
+  {
+    "id": "3f0a0b2443ce",
+    "title": "Idaho Steelheads vs. New Mexico Goatheads",
+    "start": "2027-01-01T19:10:00-07:00",
+    "end": "2027-01-01T21:40:00-07:00",
+    "allDay": false,
+    "venue": "Idaho Central Arena",
+    "venueKey": "idaho-central-arena",
+    "city": "Boise",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://www.mikebrowngroup.com/event/idaho-steelheads-vs-new-mexico-goatheads-2/",
+    "description": "Ring in 2027 with ECHL hockey as the Idaho Steelheads host the New Mexico Goatheads at Idaho Central Arena in downtown Boise on Friday, January 1. It’s the first of back-to-back games against New Mexico. Doors open at 6:15 p.m. and puck drop is at 7:10 p.m.",
+    "sources": [
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/idaho-steelheads-vs-new-mexico-goatheads-2/",
+        "fetchedAt": "2026-12-15T07:06:57Z"
+      }
+    ]
+  },
+  {
+    "id": "b2f5fbe3c1ca",
+    "title": "New Mexico Goatheads @ Idaho Steelheads",
+    "start": "2027-01-01T19:10:00-07:00",
+    "end": "2027-01-01T22:10:00-07:00",
+    "allDay": false,
+    "venue": "Idaho Central Arena",
+    "venueKey": "idaho-central-arena",
+    "city": "Boise",
+    "category": "sports",
+    "tags": [
+      "hockey"
+    ],
+    "size": "L",
+    "url": "https://idahosteelheads.com/games/2027/01/01/new-mexico-goatheads",
+    "sources": [
+      {
+        "name": "idaho-steelheads",
+        "url": "https://idahosteelheads.com/games/2027/01/01/new-mexico-goatheads",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      },
+      {
+        "name": "mike-brown-group",
+        "url": "https://www.mikebrowngroup.com/event/idaho-steelheads-vs-new-mexico-goatheads-2/",
+        "fetchedAt": "2026-12-15T07:06:57Z"
+      },
+      {
+        "name": "vividseats-boise",
+        "url": "https://www.vividseats.com/idaho-steelheads-tickets-boise-idaho-central-arena-1-1-2027/production/7042820",
+        "fetchedAt": "2026-12-31T07:00:24Z"
+      }
+    ],
+    "description": "Ring in 2027 with ECHL hockey as the Idaho Steelheads host the New Mexico Goatheads at Idaho Central Arena in downtown Boise on Friday, January 1. It’s the first of back-to-back games against New Mexico. Doors open at 6:15 p.m. and puck drop is at 7:10 p.m."
+  },
+  {
+    "id": "604faf754138",
+    "title": "College of Idaho Men's Basketball vs The Evergreen State College",
+    "start": "2027-01-01T19:30:00-07:00",
+    "end": "2027-01-01T21:30:00-07:00",
+    "allDay": false,
+    "venue": "J.A. Albertson Activities Center",
+    "venueKey": "j-a-albertson-activities-center",
+    "city": "Caldwell",
+    "category": "sports",
+    "tags": [
+      "college-sports"
+    ],
+    "size": "M",
+    "url": "https://www.yoteathletics.com/calendar.aspx?game_id=8378&sport_id=3",
+    "description": "W 98-75 Streaming Video: https://www.cascadesportsnetwork.com/collegeofidaho/",
+    "sources": [
+      {
+        "name": "college-of-idaho-athletics",
+        "url": "https://www.yoteathletics.com/calendar.aspx?game_id=8378&sport_id=3",
+        "fetchedAt": "2026-11-02T21:24:51Z"
+      }
+    ]
+  },
+  {
+    "id": "a7e5797dc25e",
+    "title": "Musical Mischief",
+    "start": "2027-01-01T19:30:00-07:00",
+    "allDay": false,
+    "venue": "The Green Room",
+    "venueKey": "the-green-room",
+    "city": "Boise",
+    "category": "performing-arts",
+    "tags": [
+      "family-friendly",
+      "musical"
+    ],
+    "size": "M",
+    "costTier": "$$",
+    "url": "https://crowdwork.com/e/musical-mischief",
+    "description": "An Improvised Musical Boise’s critically-acclaimed improv show MUSICAL MISCHIEF returns every first Friday of the month at The Green Room! Athena Hoxsey and Daniel Maggard, joined by Dylan Olsen live on keys, create a completely original musical on the spot. No script. No pre-written songs. No id...",
+    "sources": [
+      {
+        "name": "comedysportz-boise",
+        "url": "https://crowdwork.com/e/musical-mischief",
+        "fetchedAt": "2026-12-24T22:55:19Z"
+      }
+    ]
+  },
+  {
+    "id": "a166e50fa1e7",
+    "title": "Karoake Friday",
+    "start": "2027-01-01T20:00:00-07:00",
+    "end": "2027-01-01T23:30:00-07:00",
+    "allDay": false,
+    "venue": "Helina Marie's",
+    "venueKey": "helina-maries",
+    "city": "Star",
+    "category": "community-civic",
+    "tags": [],
+    "size": "S",
+    "url": "https://staridahochamber.com/events/details/karoake-friday-helina-marie-s-01-01-2027-4825",
+    "description": "Ready to have some end of the week fun??? Bring friends to attend Karaoke Night at Helina Marie’s. Enjoy all kinds of beverages, drink specials, fine wines, beers and cocktails. Groups, duos, solos welcome to sing or just sit back, relax and enjoy the entertainment. Call to reserve table for grou...",
+    "sources": [
+      {
+        "name": "star-chamber",
+        "url": "https://staridahochamber.com/events/details/karoake-friday-helina-marie-s-01-01-2027-4825",
+        "fetchedAt": "2026-11-10T04:59:00Z"
       }
     ]
   }
